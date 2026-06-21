@@ -1772,3 +1772,96 @@ Hibernate: select cm1_0.id,cm1_0.email,cm1_0.message,cm1_0.name,cm1_0.sent_at fr
 2026-06-21T16:47:47.397+05:30 DEBUG 5060 --- [nio-8080-exec-7] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.college.controller.ContactController#contactForm(Model)
 2026-06-21T16:47:47.398+05:30 DEBUG 5060 --- [nio-8080-exec-7] o.s.w.s.v.ContentNegotiatingViewResolver : Selected 'text/html' given [text/html, application/xhtml+xml, image/avif, image/webp, image/apng, application/xml;q=0.9, */*;q=0.8, application/signed-exchange;v=b3;q=0.7]
 2026-06-21T16:47:47.416+05:30 DEBUG 5060 --- [nio-8080-exec-7] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-06-21T17:29:21.835+05:30 DEBUG 5060 --- [io-8080-exec-10] o.s.web.servlet.DispatcherServlet        : GET "/", parameters={}
+2026-06-21T17:29:21.838+05:30 DEBUG 5060 --- [io-8080-exec-10] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.college.controller.HomeController#home(Model)
+2026-06-21T17:29:21.856+05:30 DEBUG 5060 --- [io-8080-exec-10] org.hibernate.SQL                        : select c1_0.id,c1_0.description,c1_0.duration_months,c1_0.name from course c1_0
+Hibernate: select c1_0.id,c1_0.description,c1_0.duration_months,c1_0.name from course c1_0
+2026-06-21T17:29:21.856+05:30 DEBUG 5060 --- [io-8080-exec-10] org.hibernate.SQL                        : select n1_0.id,n1_0.content,n1_0.date,n1_0.title from notice n1_0 order by n1_0.date desc
+Hibernate: select n1_0.id,n1_0.content,n1_0.date,n1_0.title from notice n1_0 order by n1_0.date desc
+2026-06-21T17:29:21.856+05:30 DEBUG 5060 --- [io-8080-exec-10] org.hibernate.SQL                        : select g1_0.id,g1_0.title,g1_0.type,g1_0.uploaded_at,g1_0.url from gallery g1_0
+Hibernate: select g1_0.id,g1_0.title,g1_0.type,g1_0.uploaded_at,g1_0.url from gallery g1_0
+2026-06-21T17:29:21.872+05:30 DEBUG 5060 --- [io-8080-exec-10] o.s.w.s.v.ContentNegotiatingViewResolver : Selected 'text/html' given [text/html, application/xhtml+xml, image/avif, image/webp, image/apng, application/xml;q=0.9, */*;q=0.8, application/signed-exchange;v=b3;q=0.7]
+2026-06-21T17:29:21.887+05:30 DEBUG 5060 --- [io-8080-exec-10] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-06-21T17:29:21.887+05:30 DEBUG 5060 --- [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : GET "/css/style.css", parameters={}
+2026-06-21T17:29:21.887+05:30 DEBUG 5060 --- [nio-8080-exec-1] o.s.w.s.handler.SimpleUrlHandlerMapping  : Mapped to ResourceHttpRequestHandler [classpath [META-INF/resources/], classpath [resources/], classpath [static/], classpath [public/], ServletContext [/]]
+2026-06-21T17:29:21.903+05:30 DEBUG 5060 --- [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed 304 NOT_MODIFIED
+2026-06-21T17:29:43.822+05:30 DEBUG 5060 --- [nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : GET "/", parameters={}
+2026-06-21T17:29:43.822+05:30 DEBUG 5060 --- [nio-8080-exec-2] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.college.controller.HomeController#home(Model)
+2026-06-21T17:29:43.822+05:30 DEBUG 5060 --- [nio-8080-exec-2] org.hibernate.SQL                        : select c1_0.id,c1_0.description,c1_0.duration_months,c1_0.name from course c1_0
+Hibernate: select c1_0.id,c1_0.description,c1_0.duration_months,c1_0.name from course c1_0
+2026-06-21T17:29:43.838+05:30 DEBUG 5060 --- [nio-8080-exec-2] org.hibernate.SQL                        : select n1_0.id,n1_0.content,n1_0.date,n1_0.title from notice n1_0 order by n1_0.date desc
+Hibernate: select n1_0.id,n1_0.content,n1_0.date,n1_0.title from notice n1_0 order by n1_0.date desc
+2026-06-21T17:29:43.838+05:30 DEBUG 5060 --- [nio-8080-exec-2] org.hibernate.SQL                        : select g1_0.id,g1_0.title,g1_0.type,g1_0.uploaded_at,g1_0.url from gallery g1_0
+Hibernate: select g1_0.id,g1_0.title,g1_0.type,g1_0.uploaded_at,g1_0.url from gallery g1_0
+2026-06-21T17:29:43.838+05:30 DEBUG 5060 --- [nio-8080-exec-2] o.s.w.s.v.ContentNegotiatingViewResolver : Selected 'text/html' given [text/html, application/xhtml+xml, image/avif, image/webp, image/apng, application/xml;q=0.9, */*;q=0.8, application/signed-exchange;v=b3;q=0.7]
+2026-06-21T17:29:43.856+05:30 DEBUG 5060 --- [nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-06-21T17:29:43.921+05:30 DEBUG 5060 --- [nio-8080-exec-4] o.s.web.servlet.DispatcherServlet        : GET "/images/site/school-garden-play-area.png", parameters={}
+2026-06-21T17:29:43.936+05:30 DEBUG 5060 --- [nio-8080-exec-4] o.s.w.s.handler.SimpleUrlHandlerMapping  : Mapped to ResourceHttpRequestHandler [classpath [META-INF/resources/], classpath [resources/], classpath [static/], classpath [public/], ServletContext [/]]
+2026-06-21T17:29:43.938+05:30 DEBUG 5060 --- [nio-8080-exec-4] o.s.web.servlet.DispatcherServlet        : Completed 304 NOT_MODIFIED
+2026-06-21T17:29:43.938+05:30 DEBUG 5060 --- [nio-8080-exec-5] o.s.web.servlet.DispatcherServlet        : GET "/images/site/school-library.png", parameters={}
+2026-06-21T17:29:43.938+05:30 DEBUG 5060 --- [nio-8080-exec-5] o.s.w.s.handler.SimpleUrlHandlerMapping  : Mapped to ResourceHttpRequestHandler [classpath [META-INF/resources/], classpath [resources/], classpath [static/], classpath [public/], ServletContext [/]]
+2026-06-21T17:29:43.941+05:30 DEBUG 5060 --- [nio-8080-exec-5] o.s.web.servlet.DispatcherServlet        : Completed 304 NOT_MODIFIED
+2026-06-21T17:52:44.759+05:30 DEBUG 5060 --- [nio-8080-exec-8] o.s.web.servlet.DispatcherServlet        : GET "/login", parameters={}
+2026-06-21T17:52:44.760+05:30 DEBUG 5060 --- [nio-8080-exec-8] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.college.controller.HomeController#login(Model)
+2026-06-21T17:52:44.761+05:30 DEBUG 5060 --- [nio-8080-exec-8] o.s.w.s.v.ContentNegotiatingViewResolver : Selected 'text/html' given [text/html, application/xhtml+xml, image/avif, image/webp, image/apng, application/xml;q=0.9, */*;q=0.8, application/signed-exchange;v=b3;q=0.7]
+2026-06-21T17:52:44.769+05:30 DEBUG 5060 --- [nio-8080-exec-8] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-06-21T17:52:44.809+05:30 DEBUG 5060 --- [nio-8080-exec-9] o.s.web.servlet.DispatcherServlet        : GET "/images/site/school-modern-campus.png", parameters={}
+2026-06-21T17:52:44.809+05:30 DEBUG 5060 --- [nio-8080-exec-9] o.s.w.s.handler.SimpleUrlHandlerMapping  : Mapped to ResourceHttpRequestHandler [classpath [META-INF/resources/], classpath [resources/], classpath [static/], classpath [public/], ServletContext [/]]
+2026-06-21T17:52:44.811+05:30 DEBUG 5060 --- [nio-8080-exec-9] o.s.web.servlet.DispatcherServlet        : Completed 304 NOT_MODIFIED
+2026-06-21T17:52:47.970+05:30 DEBUG 5060 --- [io-8080-exec-10] org.hibernate.SQL                        : select a1_0.id,a1_0.password,a1_0.role,a1_0.username from admin a1_0 where a1_0.username=?
+Hibernate: select a1_0.id,a1_0.password,a1_0.role,a1_0.username from admin a1_0 where a1_0.username=?
+2026-06-21T17:52:48.070+05:30 DEBUG 5060 --- [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : GET "/admin/dashboard", parameters={}
+2026-06-21T17:52:48.070+05:30 DEBUG 5060 --- [nio-8080-exec-1] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.college.controller.AdminController#dashboard()
+2026-06-21T17:52:48.070+05:30 DEBUG 5060 --- [nio-8080-exec-1] o.s.w.s.v.ContentNegotiatingViewResolver : Selected 'text/html' given [text/html, application/xhtml+xml, image/avif, image/webp, image/apng, application/xml;q=0.9, */*;q=0.8, application/signed-exchange;v=b3;q=0.7]
+2026-06-21T17:52:48.087+05:30 DEBUG 5060 --- [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-06-21T17:52:48.101+05:30 DEBUG 5060 --- [nio-8080-exec-3] o.s.web.servlet.DispatcherServlet        : GET "/images/site/school-garden-play-area.png", parameters={}
+2026-06-21T17:52:48.101+05:30 DEBUG 5060 --- [nio-8080-exec-3] o.s.w.s.handler.SimpleUrlHandlerMapping  : Mapped to ResourceHttpRequestHandler [classpath [META-INF/resources/], classpath [resources/], classpath [static/], classpath [public/], ServletContext [/]]
+2026-06-21T17:52:48.101+05:30 DEBUG 5060 --- [nio-8080-exec-3] o.s.web.servlet.DispatcherServlet        : Completed 304 NOT_MODIFIED
+2026-06-21T17:52:50.568+05:30 DEBUG 5060 --- [nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : GET "/admin/messages", parameters={}
+2026-06-21T17:52:50.568+05:30 DEBUG 5060 --- [nio-8080-exec-2] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.college.controller.AdminMessageController#list(Model)
+2026-06-21T17:52:50.568+05:30 DEBUG 5060 --- [nio-8080-exec-2] org.hibernate.SQL                        : select cm1_0.id,cm1_0.email,cm1_0.message,cm1_0.name,cm1_0.sent_at from contact_message cm1_0 order by cm1_0.sent_at desc
+Hibernate: select cm1_0.id,cm1_0.email,cm1_0.message,cm1_0.name,cm1_0.sent_at from contact_message cm1_0 order by cm1_0.sent_at desc
+2026-06-21T17:52:50.568+05:30 DEBUG 5060 --- [nio-8080-exec-2] o.s.w.s.v.ContentNegotiatingViewResolver : Selected 'text/html' given [text/html, application/xhtml+xml, image/avif, image/webp, image/apng, application/xml;q=0.9, */*;q=0.8, application/signed-exchange;v=b3;q=0.7]
+2026-06-21T17:52:50.585+05:30 DEBUG 5060 --- [nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-06-21T17:52:50.610+05:30 DEBUG 5060 --- [nio-8080-exec-4] o.s.web.servlet.DispatcherServlet        : GET "/images/site/school-library.png", parameters={}
+2026-06-21T17:52:50.611+05:30 DEBUG 5060 --- [nio-8080-exec-4] o.s.w.s.handler.SimpleUrlHandlerMapping  : Mapped to ResourceHttpRequestHandler [classpath [META-INF/resources/], classpath [resources/], classpath [static/], classpath [public/], ServletContext [/]]
+2026-06-21T17:52:50.612+05:30 DEBUG 5060 --- [nio-8080-exec-4] o.s.web.servlet.DispatcherServlet        : Completed 304 NOT_MODIFIED
+2026-06-21T18:00:03.473+05:30 DEBUG 5060 --- [nio-8080-exec-6] o.s.web.servlet.DispatcherServlet        : GET "/login", parameters={}
+2026-06-21T18:00:03.473+05:30 DEBUG 5060 --- [nio-8080-exec-6] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.college.controller.HomeController#login(Model)
+2026-06-21T18:00:03.474+05:30 DEBUG 5060 --- [nio-8080-exec-6] o.s.w.s.v.ContentNegotiatingViewResolver : Selected 'text/html' given [text/html, application/xhtml+xml, image/avif, image/webp, image/apng, application/xml;q=0.9, */*;q=0.8, application/signed-exchange;v=b3;q=0.7]
+2026-06-21T18:00:03.474+05:30 DEBUG 5060 --- [nio-8080-exec-6] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-06-21T18:00:07.980+05:30 DEBUG 5060 --- [nio-8080-exec-8] org.hibernate.SQL                        : select a1_0.id,a1_0.password,a1_0.role,a1_0.username from admin a1_0 where a1_0.username=?
+Hibernate: select a1_0.id,a1_0.password,a1_0.role,a1_0.username from admin a1_0 where a1_0.username=?
+2026-06-21T18:00:08.071+05:30 DEBUG 5060 --- [nio-8080-exec-9] o.s.web.servlet.DispatcherServlet        : GET "/admin/dashboard", parameters={}
+2026-06-21T18:00:08.071+05:30 DEBUG 5060 --- [nio-8080-exec-9] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.college.controller.AdminController#dashboard()
+2026-06-21T18:00:08.071+05:30 DEBUG 5060 --- [nio-8080-exec-9] o.s.w.s.v.ContentNegotiatingViewResolver : Selected 'text/html' given [text/html, application/xhtml+xml, image/avif, image/webp, image/apng, application/xml;q=0.9, */*;q=0.8, application/signed-exchange;v=b3;q=0.7]
+2026-06-21T18:00:08.087+05:30 DEBUG 5060 --- [nio-8080-exec-9] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-06-21T18:00:10.621+05:30 DEBUG 5060 --- [io-8080-exec-10] o.s.web.servlet.DispatcherServlet        : GET "/admin/messages", parameters={}
+2026-06-21T18:00:10.621+05:30 DEBUG 5060 --- [io-8080-exec-10] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.college.controller.AdminMessageController#list(Model)
+2026-06-21T18:00:10.636+05:30 DEBUG 5060 --- [io-8080-exec-10] org.hibernate.SQL                        : select cm1_0.id,cm1_0.email,cm1_0.message,cm1_0.name,cm1_0.sent_at from contact_message cm1_0 order by cm1_0.sent_at desc
+Hibernate: select cm1_0.id,cm1_0.email,cm1_0.message,cm1_0.name,cm1_0.sent_at from contact_message cm1_0 order by cm1_0.sent_at desc
+2026-06-21T18:00:10.636+05:30 DEBUG 5060 --- [io-8080-exec-10] o.s.w.s.v.ContentNegotiatingViewResolver : Selected 'text/html' given [text/html, application/xhtml+xml, image/avif, image/webp, image/apng, application/xml;q=0.9, */*;q=0.8, application/signed-exchange;v=b3;q=0.7]
+2026-06-21T18:00:10.652+05:30 DEBUG 5060 --- [io-8080-exec-10] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-06-21T18:00:14.416+05:30 DEBUG 5060 --- [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : GET "/contact", parameters={}
+2026-06-21T18:00:14.416+05:30 DEBUG 5060 --- [nio-8080-exec-1] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.college.controller.ContactController#contactForm(Model)
+2026-06-21T18:00:14.418+05:30 DEBUG 5060 --- [nio-8080-exec-1] o.s.w.s.v.ContentNegotiatingViewResolver : Selected 'text/html' given [text/html, application/xhtml+xml, image/avif, image/webp, image/apng, application/xml;q=0.9, */*;q=0.8, application/signed-exchange;v=b3;q=0.7]
+2026-06-21T18:00:14.418+05:30 DEBUG 5060 --- [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-06-21T18:01:01.247+05:30 DEBUG 5060 --- [nio-8080-exec-3] o.s.web.servlet.DispatcherServlet        : POST "/contact/send", parameters={masked}
+2026-06-21T18:01:01.247+05:30 DEBUG 5060 --- [nio-8080-exec-3] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.college.controller.ContactController#send(ContactMessage, BindingResult)
+2026-06-21T18:01:01.250+05:30 DEBUG 5060 --- [nio-8080-exec-3] o.s.web.method.HandlerMethod             : Could not resolve parameter [0] in public java.lang.String com.college.controller.ContactController.send(com.college.model.ContactMessage,org.springframework.validation.BindingResult): Failed to convert value of type 'java.lang.String' to required type 'com.college.model.ContactMessage'; Failed to convert from type [java.lang.String] to type [java.lang.Long] for value [today is holiday ]
+2026-06-21T18:01:01.250+05:30  WARN 5060 --- [nio-8080-exec-3] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.beans.TypeMismatchException: Failed to convert value of type 'java.lang.String' to required type 'com.college.model.ContactMessage'; Failed to convert from type [java.lang.String] to type [java.lang.Long] for value [today is holiday ]]
+2026-06-21T18:01:01.250+05:30 DEBUG 5060 --- [nio-8080-exec-3] o.s.web.servlet.DispatcherServlet        : Completed 400 BAD_REQUEST
+2026-06-21T18:01:01.262+05:30 DEBUG 5060 --- [nio-8080-exec-3] o.s.web.servlet.DispatcherServlet        : "ERROR" dispatch for POST "/error", parameters={masked}
+2026-06-21T18:01:01.263+05:30 DEBUG 5060 --- [nio-8080-exec-3] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to org.springframework.boot.autoconfigure.web.servlet.error.BasicErrorController#errorHtml(HttpServletRequest, HttpServletResponse)
+2026-06-21T18:01:01.263+05:30 DEBUG 5060 --- [nio-8080-exec-3] o.s.w.s.v.ContentNegotiatingViewResolver : Selected 'text/html' given [text/html, text/html;q=0.8]
+2026-06-21T18:01:01.263+05:30 DEBUG 5060 --- [nio-8080-exec-3] o.s.web.servlet.DispatcherServlet        : Exiting from "ERROR" dispatch, status 400
+2026-06-21T18:01:01.296+05:30 DEBUG 5060 --- [nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : GET "/favicon.ico", parameters={}
+2026-06-21T18:01:01.296+05:30 DEBUG 5060 --- [nio-8080-exec-2] o.s.w.s.handler.SimpleUrlHandlerMapping  : Mapped to ResourceHttpRequestHandler [classpath [META-INF/resources/], classpath [resources/], classpath [static/], classpath [public/], ServletContext [/]]
+2026-06-21T18:01:01.296+05:30 DEBUG 5060 --- [nio-8080-exec-2] o.s.w.s.r.ResourceHttpRequestHandler     : Resource not found
+2026-06-21T18:01:01.296+05:30 DEBUG 5060 --- [nio-8080-exec-2] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.web.servlet.resource.NoResourceFoundException: No static resource favicon.ico.]
+2026-06-21T18:01:01.296+05:30 DEBUG 5060 --- [nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Completed 404 NOT_FOUND
+2026-06-21T18:01:01.296+05:30 DEBUG 5060 --- [nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : "ERROR" dispatch for GET "/error", parameters={}
+2026-06-21T18:01:01.296+05:30 DEBUG 5060 --- [nio-8080-exec-2] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to org.springframework.boot.autoconfigure.web.servlet.error.BasicErrorController#error(HttpServletRequest)
+2026-06-21T18:01:01.296+05:30 DEBUG 5060 --- [nio-8080-exec-2] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json;q=0.8', given [image/avif, image/webp, image/apng, image/svg+xml, image/*, */*;q=0.8] and supported [application/json, application/*+json]
+2026-06-21T18:01:01.296+05:30 DEBUG 5060 --- [nio-8080-exec-2] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [{timestamp=Sun Jun 21 18:01:01 IST 2026, status=404, error=Not Found, path=/favicon.ico}]
+2026-06-21T18:01:01.296+05:30 DEBUG 5060 --- [nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Exiting from "ERROR" dispatch, status 404
