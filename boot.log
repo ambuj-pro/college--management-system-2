@@ -1,0 +1,1774 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] --------------------< com.college:college-website >---------------------
+[INFO] Building college-website 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> spring-boot:3.3.6:run (default-cli) > test-compile @ college-website >>>
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ college-website ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 50 resources from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ college-website ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ college-website ---
+[INFO] skip non existing resourceDirectory C:\Users\hpj\Desktop\LFCS\LITTLE FLOWER CHILDREN SCHOOL\college-website\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.11.0:testCompile (default-testCompile) @ college-website ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] <<< spring-boot:3.3.6:run (default-cli) < test-compile @ college-website <<<
+[INFO] 
+[INFO] 
+[INFO] --- spring-boot:3.3.6:run (default-cli) @ college-website ---
+[INFO] Attaching agents: []
+DatabaseCreator: ensured database exists: college_db
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.3.6)
+
+2026-06-21T15:44:36.651+05:30  INFO 5060 --- [           main] com.college.CollegeWebsiteApplication    : Starting CollegeWebsiteApplication using Java 21.0.2 with PID 5060 (C:\Users\hpj\Desktop\LFCS\LITTLE FLOWER CHILDREN SCHOOL\college-website\target\classes started by hpj in C:\Users\hpj\Desktop\LFCS\LITTLE FLOWER CHILDREN SCHOOL\college-website)
+2026-06-21T15:44:36.656+05:30  INFO 5060 --- [           main] com.college.CollegeWebsiteApplication    : No active profile set, falling back to 1 default profile: "default"
+2026-06-21T15:44:36.657+05:30 DEBUG 5060 --- [           main] o.s.boot.SpringApplication               : Loading source class com.college.CollegeWebsiteApplication
+2026-06-21T15:44:36.740+05:30 DEBUG 5060 --- [           main] ConfigServletWebServerApplicationContext : Refreshing org.springframework.boot.web.servlet.context.AnnotationConfigServletWebServerApplicationContext@6273c5a4
+2026-06-21T15:44:38.481+05:30  INFO 5060 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-06-21T15:44:38.518+05:30 DEBUG 5060 --- [           main] o.s.b.a.AutoConfigurationPackages        : @EnableAutoConfiguration was declared on a class in the package 'com.college'. Automatic @Repository and @Entity scanning is enabled.
+2026-06-21T15:44:38.644+05:30  INFO 5060 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 147 ms. Found 12 JPA repository interfaces.
+2026-06-21T15:44:39.762+05:30 DEBUG 5060 --- [           main] .s.b.w.e.t.TomcatServletWebServerFactory : Code archive: C:\Users\hpj\.m2\repository\org\springframework\boot\spring-boot\3.3.6\spring-boot-3.3.6.jar
+2026-06-21T15:44:39.763+05:30 DEBUG 5060 --- [           main] .s.b.w.e.t.TomcatServletWebServerFactory : Code archive: C:\Users\hpj\.m2\repository\org\springframework\boot\spring-boot\3.3.6\spring-boot-3.3.6.jar
+2026-06-21T15:44:39.764+05:30 DEBUG 5060 --- [           main] .s.b.w.e.t.TomcatServletWebServerFactory : None of the document roots [src/main/webapp, public, static] point to a directory and will be ignored.
+2026-06-21T15:44:39.805+05:30  INFO 5060 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-06-21T15:44:39.834+05:30  INFO 5060 --- [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-06-21T15:44:39.834+05:30  INFO 5060 --- [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.33]
+2026-06-21T15:44:39.981+05:30  INFO 5060 --- [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-06-21T15:44:39.982+05:30 DEBUG 5060 --- [           main] w.s.c.ServletWebServerApplicationContext : Published root WebApplicationContext as ServletContext attribute with name [org.springframework.web.context.WebApplicationContext.ROOT]
+2026-06-21T15:44:39.984+05:30  INFO 5060 --- [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 3242 ms
+2026-06-21T15:44:40.020+05:30 DEBUG 5060 --- [           main] o.s.b.w.s.ServletContextInitializerBeans : Mapping filters: springSecurityFilterChain urls=[/*] order=-100, characterEncodingFilter urls=[/*] order=-2147483648, formContentFilter urls=[/*] order=-9900, requestContextFilter urls=[/*] order=-105
+2026-06-21T15:44:40.021+05:30 DEBUG 5060 --- [           main] o.s.b.w.s.ServletContextInitializerBeans : Mapping servlets: dispatcherServlet urls=[/]
+2026-06-21T15:44:40.075+05:30 DEBUG 5060 --- [           main] o.s.b.w.s.f.OrderedRequestContextFilter  : Filter 'requestContextFilter' configured for use
+2026-06-21T15:44:40.079+05:30 DEBUG 5060 --- [           main] s.b.w.s.f.OrderedCharacterEncodingFilter : Filter 'characterEncodingFilter' configured for use
+2026-06-21T15:44:40.086+05:30 DEBUG 5060 --- [           main] .DelegatingFilterProxyRegistrationBean$1 : Filter 'springSecurityFilterChain' configured for use
+2026-06-21T15:44:40.087+05:30 DEBUG 5060 --- [           main] o.s.b.w.s.f.OrderedFormContentFilter     : Filter 'formContentFilter' configured for use
+2026-06-21T15:44:40.106+05:30 DEBUG 5060 --- [           main] ySourcesPropertyResolver$DefaultResolver : Found key 'DB_PASSWORD' in PropertySource 'systemEnvironment' with value of type String
+2026-06-21T15:44:40.107+05:30 DEBUG 5060 --- [           main] ySourcesPropertyResolver$DefaultResolver : Found key 'DB_USERNAME' in PropertySource 'systemEnvironment' with value of type String
+2026-06-21T15:44:40.278+05:30  INFO 5060 --- [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-06-21T15:44:40.386+05:30  INFO 5060 --- [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.5.3.Final
+2026-06-21T15:44:40.464+05:30  INFO 5060 --- [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-06-21T15:44:41.180+05:30  INFO 5060 --- [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-06-21T15:44:41.248+05:30  INFO 5060 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-06-21T15:44:41.278+05:30  INFO 5060 --- [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@22aefae0
+2026-06-21T15:44:41.283+05:30  INFO 5060 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-06-21T15:44:41.375+05:30  WARN 5060 --- [           main] org.hibernate.orm.deprecation            : HHH90000025: MySQL8Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-06-21T15:44:41.380+05:30  WARN 5060 --- [           main] org.hibernate.orm.deprecation            : HHH90000026: MySQL8Dialect has been deprecated; use org.hibernate.dialect.MySQLDialect instead
+2026-06-21T15:44:43.803+05:30  INFO 5060 --- [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-06-21T15:44:43.900+05:30 DEBUG 5060 --- [           main] org.hibernate.SQL                        : alter table admin modify column password varchar(100) not null
+Hibernate: alter table admin modify column password varchar(100) not null
+2026-06-21T15:44:43.991+05:30 DEBUG 5060 --- [           main] org.hibernate.SQL                        : alter table admin add column role varchar(30) not null
+Hibernate: alter table admin add column role varchar(30) not null
+2026-06-21T15:44:44.045+05:30 DEBUG 5060 --- [           main] org.hibernate.SQL                        : alter table result add constraint FK952u5w97magsligxcxohuwf5f foreign key (student_id) references student (id)
+Hibernate: alter table result add constraint FK952u5w97magsligxcxohuwf5f foreign key (student_id) references student (id)
+2026-06-21T15:44:44.183+05:30  INFO 5060 --- [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-06-21T15:44:45.348+05:30  WARN 5060 --- [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-06-21T15:44:45.435+05:30  INFO 5060 --- [           main] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name databaseUserDetailsService
+2026-06-21T15:44:45.757+05:30 DEBUG 5060 --- [           main] s.w.s.m.m.a.RequestMappingHandlerMapping : 65 mappings in 'requestMappingHandlerMapping'
+2026-06-21T15:44:45.911+05:30 DEBUG 5060 --- [           main] o.s.w.s.handler.SimpleUrlHandlerMapping  : Patterns [/webjars/**, /**] in 'resourceHandlerMapping'
+2026-06-21T15:44:46.154+05:30 DEBUG 5060 --- [           main] s.w.s.m.m.a.RequestMappingHandlerAdapter : ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 1 RequestBodyAdvice, 1 ResponseBodyAdvice
+2026-06-21T15:44:46.273+05:30 DEBUG 5060 --- [           main] .m.m.a.ExceptionHandlerExceptionResolver : ControllerAdvice beans: 0 @ExceptionHandler, 1 ResponseBodyAdvice
+2026-06-21T15:44:46.844+05:30  INFO 5060 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2026-06-21T15:44:46.889+05:30 DEBUG 5060 --- [           main] .s.b.a.l.ConditionEvaluationReportLogger : 
+
+
+============================
+CONDITIONS EVALUATION REPORT
+============================
+
+
+Positive matches:
+-----------------
+
+   AopAutoConfiguration matched:
+      - @ConditionalOnProperty (spring.aop.auto=true) matched (OnPropertyCondition)
+
+   AopAutoConfiguration.AspectJAutoProxyingConfiguration matched:
+      - @ConditionalOnClass found required class 'org.aspectj.weaver.Advice' (OnClassCondition)
+
+   AopAutoConfiguration.AspectJAutoProxyingConfiguration.CglibAutoProxyConfiguration matched:
+      - @ConditionalOnProperty (spring.aop.proxy-target-class=true) matched (OnPropertyCondition)
+
+   ApplicationAvailabilityAutoConfiguration#applicationAvailability matched:
+      - @ConditionalOnMissingBean (types: org.springframework.boot.availability.ApplicationAvailability; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   DataSourceAutoConfiguration matched:
+      - @ConditionalOnClass found required classes 'javax.sql.DataSource', 'org.springframework.jdbc.datasource.embedded.EmbeddedDatabaseType' (OnClassCondition)
+      - @ConditionalOnMissingBean (types: io.r2dbc.spi.ConnectionFactory; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   DataSourceAutoConfiguration.PooledDataSourceConfiguration matched:
+      - AnyNestedCondition 1 matched 1 did not; NestedCondition on DataSourceAutoConfiguration.PooledDataSourceCondition.PooledDataSourceAvailable PooledDataSource found supported DataSource; NestedCondition on DataSourceAutoConfiguration.PooledDataSourceCondition.ExplicitType @ConditionalOnProperty (spring.datasource.type) did not find property 'type' (DataSourceAutoConfiguration.PooledDataSourceCondition)
+      - @ConditionalOnMissingBean (types: javax.sql.DataSource,javax.sql.XADataSource; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   DataSourceAutoConfiguration.PooledDataSourceConfiguration#jdbcConnectionDetails matched:
+      - @ConditionalOnMissingBean (types: org.springframework.boot.autoconfigure.jdbc.JdbcConnectionDetails; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   DataSourceConfiguration.Hikari matched:
+      - @ConditionalOnClass found required class 'com.zaxxer.hikari.HikariDataSource' (OnClassCondition)
+      - @ConditionalOnProperty (spring.datasource.type=com.zaxxer.hikari.HikariDataSource) matched (OnPropertyCondition)
+      - @ConditionalOnMissingBean (types: javax.sql.DataSource; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   DataSourceInitializationConfiguration matched:
+      - @ConditionalOnClass found required class 'org.springframework.jdbc.datasource.init.DatabasePopulator' (OnClassCondition)
+      - @ConditionalOnSingleCandidate (types: javax.sql.DataSource; SearchStrategy: all) found a single bean 'dataSource'; @ConditionalOnMissingBean (types: org.springframework.boot.autoconfigure.sql.init.SqlDataSourceScriptDatabaseInitializer,org.springframework.boot.autoconfigure.sql.init.SqlR2dbcScriptDatabaseInitializer; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   DataSourceJmxConfiguration matched:
+      - @ConditionalOnProperty (spring.jmx.enabled=true) matched (OnPropertyCondition)
+
+   DataSourceJmxConfiguration.Hikari matched:
+      - @ConditionalOnClass found required class 'com.zaxxer.hikari.HikariDataSource' (OnClassCondition)
+      - @ConditionalOnSingleCandidate (types: javax.sql.DataSource; SearchStrategy: all) found a single bean 'dataSource' (OnBeanCondition)
+
+   DataSourcePoolMetadataProvidersConfiguration.HikariPoolDataSourceMetadataProviderConfiguration matched:
+      - @ConditionalOnClass found required class 'com.zaxxer.hikari.HikariDataSource' (OnClassCondition)
+
+   DataSourceTransactionManagerAutoConfiguration matched:
+      - @ConditionalOnClass found required classes 'javax.sql.DataSource', 'org.springframework.jdbc.core.JdbcTemplate', 'org.springframework.transaction.TransactionManager' (OnClassCondition)
+
+   DataSourceTransactionManagerAutoConfiguration.JdbcTransactionManagerConfiguration matched:
+      - @ConditionalOnSingleCandidate (types: javax.sql.DataSource; SearchStrategy: all) found a single bean 'dataSource' (OnBeanCondition)
+
+   DispatcherServletAutoConfiguration matched:
+      - @ConditionalOnClass found required class 'org.springframework.web.servlet.DispatcherServlet' (OnClassCondition)
+      - found 'session' scope (OnWebApplicationCondition)
+
+   DispatcherServletAutoConfiguration.DispatcherServletConfiguration matched:
+      - @ConditionalOnClass found required class 'jakarta.servlet.ServletRegistration' (OnClassCondition)
+      - Default DispatcherServlet did not find dispatcher servlet beans (DispatcherServletAutoConfiguration.DefaultDispatcherServletCondition)
+
+   DispatcherServletAutoConfiguration.DispatcherServletRegistrationConfiguration matched:
+      - @ConditionalOnClass found required class 'jakarta.servlet.ServletRegistration' (OnClassCondition)
+      - DispatcherServlet Registration did not find servlet registration bean (DispatcherServletAutoConfiguration.DispatcherServletRegistrationCondition)
+
+   DispatcherServletAutoConfiguration.DispatcherServletRegistrationConfiguration#dispatcherServletRegistration matched:
+      - @ConditionalOnBean (names: dispatcherServlet types: org.springframework.web.servlet.DispatcherServlet; SearchStrategy: all) found bean 'dispatcherServlet' (OnBeanCondition)
+
+   EmbeddedWebServerFactoryCustomizerAutoConfiguration matched:
+      - @ConditionalOnWebApplication (required) found 'session' scope (OnWebApplicationCondition)
+      - @ConditionalOnWarDeployment the application is not deployed as a WAR file. (OnWarDeploymentCondition)
+
+   EmbeddedWebServerFactoryCustomizerAutoConfiguration.TomcatWebServerFactoryCustomizerConfiguration matched:
+      - @ConditionalOnClass found required classes 'org.apache.catalina.startup.Tomcat', 'org.apache.coyote.UpgradeProtocol' (OnClassCondition)
+
+   ErrorMvcAutoConfiguration matched:
+      - @ConditionalOnClass found required classes 'jakarta.servlet.Servlet', 'org.springframework.web.servlet.DispatcherServlet' (OnClassCondition)
+      - found 'session' scope (OnWebApplicationCondition)
+
+   ErrorMvcAutoConfiguration#basicErrorController matched:
+      - @ConditionalOnMissingBean (types: org.springframework.boot.web.servlet.error.ErrorController; SearchStrategy: current) did not find any beans (OnBeanCondition)
+
+   ErrorMvcAutoConfiguration#errorAttributes matched:
+      - @ConditionalOnMissingBean (types: org.springframework.boot.web.servlet.error.ErrorAttributes; SearchStrategy: current) did not find any beans (OnBeanCondition)
+
+   ErrorMvcAutoConfiguration.DefaultErrorViewResolverConfiguration#conventionErrorViewResolver matched:
+      - @ConditionalOnBean (types: org.springframework.web.servlet.DispatcherServlet; SearchStrategy: all) found bean 'dispatcherServlet'; @ConditionalOnMissingBean (types: org.springframework.boot.autoconfigure.web.servlet.error.ErrorViewResolver; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   ErrorMvcAutoConfiguration.WhitelabelErrorViewConfiguration matched:
+      - @ConditionalOnProperty (server.error.whitelabel.enabled) matched (OnPropertyCondition)
+      - ErrorTemplate Missing did not find error template view (ErrorMvcAutoConfiguration.ErrorTemplateMissingCondition)
+
+   ErrorMvcAutoConfiguration.WhitelabelErrorViewConfiguration#beanNameViewResolver matched:
+      - @ConditionalOnMissingBean (types: org.springframework.web.servlet.view.BeanNameViewResolver; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   ErrorMvcAutoConfiguration.WhitelabelErrorViewConfiguration#defaultErrorView matched:
+      - @ConditionalOnMissingBean (names: error; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   GenericCacheConfiguration matched:
+      - Cache org.springframework.boot.autoconfigure.cache.GenericCacheConfiguration automatic cache type (CacheCondition)
+
+   HibernateJpaAutoConfiguration matched:
+      - @ConditionalOnClass found required classes 'org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean', 'jakarta.persistence.EntityManager', 'org.hibernate.engine.spi.SessionImplementor' (OnClassCondition)
+
+   HibernateJpaConfiguration matched:
+      - @ConditionalOnSingleCandidate (types: javax.sql.DataSource; SearchStrategy: all) found a single bean 'dataSource' (OnBeanCondition)
+
+   HttpEncodingAutoConfiguration matched:
+      - @ConditionalOnClass found required class 'org.springframework.web.filter.CharacterEncodingFilter' (OnClassCondition)
+      - found 'session' scope (OnWebApplicationCondition)
+      - @ConditionalOnProperty (server.servlet.encoding.enabled) matched (OnPropertyCondition)
+
+   HttpEncodingAutoConfiguration#characterEncodingFilter matched:
+      - @ConditionalOnMissingBean (types: org.springframework.web.filter.CharacterEncodingFilter; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   HttpMessageConvertersAutoConfiguration matched:
+      - @ConditionalOnClass found required class 'org.springframework.http.converter.HttpMessageConverter' (OnClassCondition)
+      - NoneNestedConditions 0 matched 1 did not; NestedCondition on HttpMessageConvertersAutoConfiguration.NotReactiveWebApplicationCondition.ReactiveWebApplication did not find reactive web application classes (HttpMessageConvertersAutoConfiguration.NotReactiveWebApplicationCondition)
+
+   HttpMessageConvertersAutoConfiguration#messageConverters matched:
+      - @ConditionalOnMissingBean (types: org.springframework.boot.autoconfigure.http.HttpMessageConverters; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   HttpMessageConvertersAutoConfiguration.StringHttpMessageConverterConfiguration matched:
+      - @ConditionalOnClass found required class 'org.springframework.http.converter.StringHttpMessageConverter' (OnClassCondition)
+
+   HttpMessageConvertersAutoConfiguration.StringHttpMessageConverterConfiguration#stringHttpMessageConverter matched:
+      - @ConditionalOnMissingBean (types: org.springframework.http.converter.StringHttpMessageConverter; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   JacksonAutoConfiguration matched:
+      - @ConditionalOnClass found required class 'com.fasterxml.jackson.databind.ObjectMapper' (OnClassCondition)
+
+   JacksonAutoConfiguration.Jackson2ObjectMapperBuilderCustomizerConfiguration matched:
+      - @ConditionalOnClass found required class 'org.springframework.http.converter.json.Jackson2ObjectMapperBuilder' (OnClassCondition)
+
+   JacksonAutoConfiguration.JacksonObjectMapperBuilderConfiguration matched:
+      - @ConditionalOnClass found required class 'org.springframework.http.converter.json.Jackson2ObjectMapperBuilder' (OnClassCondition)
+
+   JacksonAutoConfiguration.JacksonObjectMapperBuilderConfiguration#jacksonObjectMapperBuilder matched:
+      - @ConditionalOnMissingBean (types: org.springframework.http.converter.json.Jackson2ObjectMapperBuilder; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   JacksonAutoConfiguration.JacksonObjectMapperConfiguration matched:
+      - @ConditionalOnClass found required class 'org.springframework.http.converter.json.Jackson2ObjectMapperBuilder' (OnClassCondition)
+
+   JacksonAutoConfiguration.JacksonObjectMapperConfiguration#jacksonObjectMapper matched:
+      - @ConditionalOnMissingBean (types: com.fasterxml.jackson.databind.ObjectMapper; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   JacksonAutoConfiguration.ParameterNamesModuleConfiguration matched:
+      - @ConditionalOnClass found required class 'com.fasterxml.jackson.module.paramnames.ParameterNamesModule' (OnClassCondition)
+
+   JacksonAutoConfiguration.ParameterNamesModuleConfiguration#parameterNamesModule matched:
+      - @ConditionalOnMissingBean (types: com.fasterxml.jackson.module.paramnames.ParameterNamesModule; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   JacksonHttpMessageConvertersConfiguration.MappingJackson2HttpMessageConverterConfiguration matched:
+      - @ConditionalOnClass found required class 'com.fasterxml.jackson.databind.ObjectMapper' (OnClassCondition)
+      - @ConditionalOnProperty (spring.mvc.converters.preferred-json-mapper=jackson) matched (OnPropertyCondition)
+      - @ConditionalOnBean (types: com.fasterxml.jackson.databind.ObjectMapper; SearchStrategy: all) found bean 'jacksonObjectMapper' (OnBeanCondition)
+
+   JacksonHttpMessageConvertersConfiguration.MappingJackson2HttpMessageConverterConfiguration#mappingJackson2HttpMessageConverter matched:
+      - @ConditionalOnMissingBean (types: org.springframework.http.converter.json.MappingJackson2HttpMessageConverter ignored: org.springframework.hateoas.server.mvc.TypeConstrainedMappingJackson2HttpMessageConverter,org.springframework.data.rest.webmvc.alps.AlpsJsonHttpMessageConverter; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   JdbcClientAutoConfiguration matched:
+      - @ConditionalOnSingleCandidate (types: org.springframework.jdbc.core.namedparam.NamedParameterJdbcTemplate; SearchStrategy: all) found a single bean 'namedParameterJdbcTemplate'; @ConditionalOnMissingBean (types: org.springframework.jdbc.core.simple.JdbcClient; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   JdbcTemplateAutoConfiguration matched:
+      - @ConditionalOnClass found required classes 'javax.sql.DataSource', 'org.springframework.jdbc.core.JdbcTemplate' (OnClassCondition)
+      - @ConditionalOnSingleCandidate (types: javax.sql.DataSource; SearchStrategy: all) found a single bean 'dataSource' (OnBeanCondition)
+
+   JdbcTemplateConfiguration matched:
+      - @ConditionalOnMissingBean (types: org.springframework.jdbc.core.JdbcOperations; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   JpaBaseConfiguration#entityManagerFactory matched:
+      - @ConditionalOnMissingBean (types: org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean,jakarta.persistence.EntityManagerFactory; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   JpaBaseConfiguration#entityManagerFactoryBuilder matched:
+      - @ConditionalOnMissingBean (types: org.springframework.boot.orm.jpa.EntityManagerFactoryBuilder; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   JpaBaseConfiguration#jpaVendorAdapter matched:
+      - @ConditionalOnMissingBean (types: org.springframework.orm.jpa.JpaVendorAdapter; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   JpaBaseConfiguration#transactionManager matched:
+      - @ConditionalOnMissingBean (types: org.springframework.transaction.TransactionManager; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   JpaBaseConfiguration.JpaWebConfiguration matched:
+      - @ConditionalOnClass found required class 'org.springframework.web.servlet.config.annotation.WebMvcConfigurer' (OnClassCondition)
+      - found 'session' scope (OnWebApplicationCondition)
+      - @ConditionalOnProperty (spring.jpa.open-in-view=true) matched (OnPropertyCondition)
+      - @ConditionalOnMissingBean (types: org.springframework.orm.jpa.support.OpenEntityManagerInViewInterceptor,org.springframework.orm.jpa.support.OpenEntityManagerInViewFilter; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   JpaBaseConfiguration.PersistenceManagedTypesConfiguration matched:
+      - @ConditionalOnMissingBean (types: org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean,jakarta.persistence.EntityManagerFactory; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   JpaBaseConfiguration.PersistenceManagedTypesConfiguration#persistenceManagedTypes matched:
+      - @ConditionalOnMissingBean (types: org.springframework.orm.jpa.persistenceunit.PersistenceManagedTypes; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   JpaRepositoriesAutoConfiguration matched:
+      - @ConditionalOnClass found required class 'org.springframework.data.jpa.repository.JpaRepository' (OnClassCondition)
+      - @ConditionalOnProperty (spring.data.jpa.repositories.enabled=true) matched (OnPropertyCondition)
+      - @ConditionalOnBean (types: javax.sql.DataSource; SearchStrategy: all) found bean 'dataSource'; @ConditionalOnMissingBean (types: org.springframework.data.jpa.repository.support.JpaRepositoryFactoryBean,org.springframework.data.jpa.repository.config.JpaRepositoryConfigExtension; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   JtaAutoConfiguration matched:
+      - @ConditionalOnClass found required class 'jakarta.transaction.Transaction' (OnClassCondition)
+      - @ConditionalOnProperty (spring.jta.enabled) matched (OnPropertyCondition)
+
+   LifecycleAutoConfiguration#defaultLifecycleProcessor matched:
+      - @ConditionalOnMissingBean (names: lifecycleProcessor; SearchStrategy: current) did not find any beans (OnBeanCondition)
+
+   MultipartAutoConfiguration matched:
+      - @ConditionalOnClass found required classes 'jakarta.servlet.Servlet', 'org.springframework.web.multipart.support.StandardServletMultipartResolver', 'jakarta.servlet.MultipartConfigElement' (OnClassCondition)
+      - found 'session' scope (OnWebApplicationCondition)
+      - @ConditionalOnProperty (spring.servlet.multipart.enabled) matched (OnPropertyCondition)
+
+   MultipartAutoConfiguration#multipartConfigElement matched:
+      - @ConditionalOnMissingBean (types: jakarta.servlet.MultipartConfigElement; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   MultipartAutoConfiguration#multipartResolver matched:
+      - @ConditionalOnMissingBean (types: org.springframework.web.multipart.MultipartResolver; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   NamedParameterJdbcTemplateConfiguration matched:
+      - @ConditionalOnSingleCandidate (types: org.springframework.jdbc.core.JdbcTemplate; SearchStrategy: all) found a single bean 'jdbcTemplate'; @ConditionalOnMissingBean (types: org.springframework.jdbc.core.namedparam.NamedParameterJdbcOperations; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   NoOpCacheConfiguration matched:
+      - Cache org.springframework.boot.autoconfigure.cache.NoOpCacheConfiguration automatic cache type (CacheCondition)
+
+   PersistenceExceptionTranslationAutoConfiguration matched:
+      - @ConditionalOnClass found required class 'org.springframework.dao.annotation.PersistenceExceptionTranslationPostProcessor' (OnClassCondition)
+
+   PersistenceExceptionTranslationAutoConfiguration#persistenceExceptionTranslationPostProcessor matched:
+      - @ConditionalOnProperty (spring.dao.exceptiontranslation.enabled) matched (OnPropertyCondition)
+      - @ConditionalOnMissingBean (types: org.springframework.dao.annotation.PersistenceExceptionTranslationPostProcessor; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   PropertyPlaceholderAutoConfiguration#propertySourcesPlaceholderConfigurer matched:
+      - @ConditionalOnMissingBean (types: org.springframework.context.support.PropertySourcesPlaceholderConfigurer; SearchStrategy: current) did not find any beans (OnBeanCondition)
+
+   RestClientAutoConfiguration matched:
+      - @ConditionalOnClass found required class 'org.springframework.web.client.RestClient' (OnClassCondition)
+      - NoneNestedConditions 0 matched 1 did not; NestedCondition on NotReactiveWebApplicationCondition.ReactiveWebApplication did not find reactive web application classes (NotReactiveWebApplicationCondition)
+
+   RestClientAutoConfiguration#httpMessageConvertersRestClientCustomizer matched:
+      - @ConditionalOnMissingBean (types: org.springframework.boot.autoconfigure.web.client.HttpMessageConvertersRestClientCustomizer; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   RestClientAutoConfiguration#restClientBuilder matched:
+      - @ConditionalOnMissingBean (types: org.springframework.web.client.RestClient$Builder; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   RestClientAutoConfiguration#restClientBuilderConfigurer matched:
+      - @ConditionalOnMissingBean (types: org.springframework.boot.autoconfigure.web.client.RestClientBuilderConfigurer; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   RestClientAutoConfiguration#restClientSsl matched:
+      - @ConditionalOnBean (types: org.springframework.boot.ssl.SslBundles; SearchStrategy: all) found bean 'sslBundleRegistry'; @ConditionalOnMissingBean (types: org.springframework.boot.autoconfigure.web.client.RestClientSsl; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   RestTemplateAutoConfiguration matched:
+      - @ConditionalOnClass found required class 'org.springframework.web.client.RestTemplate' (OnClassCondition)
+      - NoneNestedConditions 0 matched 1 did not; NestedCondition on NotReactiveWebApplicationCondition.ReactiveWebApplication did not find reactive web application classes (NotReactiveWebApplicationCondition)
+
+   RestTemplateAutoConfiguration#restTemplateBuilder matched:
+      - @ConditionalOnMissingBean (types: org.springframework.boot.web.client.RestTemplateBuilder; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   SecurityAutoConfiguration matched:
+      - @ConditionalOnClass found required class 'org.springframework.security.authentication.DefaultAuthenticationEventPublisher' (OnClassCondition)
+
+   SecurityAutoConfiguration#authenticationEventPublisher matched:
+      - @ConditionalOnMissingBean (types: org.springframework.security.authentication.AuthenticationEventPublisher; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   SecurityFilterAutoConfiguration matched:
+      - @ConditionalOnClass found required classes 'org.springframework.security.web.context.AbstractSecurityWebApplicationInitializer', 'org.springframework.security.config.http.SessionCreationPolicy' (OnClassCondition)
+      - found 'session' scope (OnWebApplicationCondition)
+
+   SecurityFilterAutoConfiguration#securityFilterChainRegistration matched:
+      - @ConditionalOnBean (names: springSecurityFilterChain; SearchStrategy: all) found bean 'springSecurityFilterChain' (OnBeanCondition)
+
+   ServletWebServerFactoryAutoConfiguration matched:
+      - @ConditionalOnClass found required class 'jakarta.servlet.ServletRequest' (OnClassCondition)
+      - found 'session' scope (OnWebApplicationCondition)
+
+   ServletWebServerFactoryAutoConfiguration#tomcatServletWebServerFactoryCustomizer matched:
+      - @ConditionalOnClass found required class 'org.apache.catalina.startup.Tomcat' (OnClassCondition)
+
+   ServletWebServerFactoryConfiguration.EmbeddedTomcat matched:
+      - @ConditionalOnClass found required classes 'jakarta.servlet.Servlet', 'org.apache.catalina.startup.Tomcat', 'org.apache.coyote.UpgradeProtocol' (OnClassCondition)
+      - @ConditionalOnMissingBean (types: org.springframework.boot.web.servlet.server.ServletWebServerFactory; SearchStrategy: current) did not find any beans (OnBeanCondition)
+
+   SimpleCacheConfiguration matched:
+      - Cache org.springframework.boot.autoconfigure.cache.SimpleCacheConfiguration automatic cache type (CacheCondition)
+
+   SpringBootWebSecurityConfiguration matched:
+      - found 'session' scope (OnWebApplicationCondition)
+
+   SpringBootWebSecurityConfiguration.WebSecurityEnablerConfiguration matched:
+      - @ConditionalOnClass found required class 'org.springframework.security.config.annotation.web.configuration.EnableWebSecurity' (OnClassCondition)
+      - @ConditionalOnMissingBean (names: springSecurityFilterChain; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   SpringDataWebAutoConfiguration matched:
+      - @ConditionalOnClass found required classes 'org.springframework.data.web.PageableHandlerMethodArgumentResolver', 'org.springframework.web.servlet.config.annotation.WebMvcConfigurer' (OnClassCondition)
+      - found 'session' scope (OnWebApplicationCondition)
+      - @ConditionalOnMissingBean (types: org.springframework.data.web.PageableHandlerMethodArgumentResolver; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   SpringDataWebAutoConfiguration#pageableCustomizer matched:
+      - @ConditionalOnMissingBean (types: org.springframework.data.web.config.PageableHandlerMethodArgumentResolverCustomizer; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   SpringDataWebAutoConfiguration#sortCustomizer matched:
+      - @ConditionalOnMissingBean (types: org.springframework.data.web.config.SortHandlerMethodArgumentResolverCustomizer; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   SqlInitializationAutoConfiguration matched:
+      - @ConditionalOnProperty (spring.sql.init.enabled) matched (OnPropertyCondition)
+      - NoneNestedConditions 0 matched 1 did not; NestedCondition on SqlInitializationAutoConfiguration.SqlInitializationModeCondition.ModeIsNever @ConditionalOnProperty (spring.sql.init.mode=never) did not find property 'mode' (SqlInitializationAutoConfiguration.SqlInitializationModeCondition)
+
+   SslAutoConfiguration#sslBundleRegistry matched:
+      - @ConditionalOnMissingBean (types: org.springframework.boot.ssl.SslBundleRegistry,org.springframework.boot.ssl.SslBundles; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   TaskExecutionAutoConfiguration matched:
+      - @ConditionalOnClass found required class 'org.springframework.scheduling.concurrent.ThreadPoolTaskExecutor' (OnClassCondition)
+
+   TaskExecutorConfigurations.SimpleAsyncTaskExecutorBuilderConfiguration#simpleAsyncTaskExecutorBuilder matched:
+      - @ConditionalOnMissingBean (types: org.springframework.boot.task.SimpleAsyncTaskExecutorBuilder; SearchStrategy: all) did not find any beans (OnBeanCondition)
+      - @ConditionalOnThreading found PLATFORM (OnThreadingCondition)
+
+   TaskExecutorConfigurations.TaskExecutorBuilderConfiguration#taskExecutorBuilder matched:
+      - @ConditionalOnMissingBean (types: org.springframework.boot.task.TaskExecutorBuilder; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   TaskExecutorConfigurations.TaskExecutorConfiguration matched:
+      - @ConditionalOnMissingBean (types: java.util.concurrent.Executor; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   TaskExecutorConfigurations.TaskExecutorConfiguration#applicationTaskExecutor matched:
+      - @ConditionalOnThreading found PLATFORM (OnThreadingCondition)
+
+   TaskExecutorConfigurations.ThreadPoolTaskExecutorBuilderConfiguration#threadPoolTaskExecutorBuilder matched:
+      - @ConditionalOnMissingBean (types: org.springframework.boot.task.TaskExecutorBuilder,org.springframework.boot.task.ThreadPoolTaskExecutorBuilder; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   TaskSchedulingAutoConfiguration matched:
+      - @ConditionalOnClass found required class 'org.springframework.scheduling.concurrent.ThreadPoolTaskScheduler' (OnClassCondition)
+
+   TaskSchedulingConfigurations.SimpleAsyncTaskSchedulerBuilderConfiguration#simpleAsyncTaskSchedulerBuilder matched:
+      - @ConditionalOnMissingBean (types: org.springframework.boot.task.SimpleAsyncTaskSchedulerBuilder; SearchStrategy: all) did not find any beans (OnBeanCondition)
+      - @ConditionalOnThreading found PLATFORM (OnThreadingCondition)
+
+   TaskSchedulingConfigurations.TaskSchedulerBuilderConfiguration#taskSchedulerBuilder matched:
+      - @ConditionalOnMissingBean (types: org.springframework.boot.task.TaskSchedulerBuilder; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   TaskSchedulingConfigurations.ThreadPoolTaskSchedulerBuilderConfiguration#threadPoolTaskSchedulerBuilder matched:
+      - @ConditionalOnMissingBean (types: org.springframework.boot.task.TaskSchedulerBuilder,org.springframework.boot.task.ThreadPoolTaskSchedulerBuilder; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   TemplateEngineConfigurations.DefaultTemplateEngineConfiguration#templateEngine matched:
+      - @ConditionalOnMissingBean (types: org.thymeleaf.spring6.ISpringTemplateEngine; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   ThymeleafAutoConfiguration matched:
+      - @ConditionalOnClass found required classes 'org.thymeleaf.templatemode.TemplateMode', 'org.thymeleaf.spring6.SpringTemplateEngine' (OnClassCondition)
+
+   ThymeleafAutoConfiguration.DefaultTemplateResolverConfiguration matched:
+      - @ConditionalOnMissingBean (names: defaultTemplateResolver; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   ThymeleafAutoConfiguration.ThymeleafWebMvcConfiguration matched:
+      - found 'session' scope (OnWebApplicationCondition)
+      - @ConditionalOnProperty (spring.thymeleaf.enabled) matched (OnPropertyCondition)
+
+   ThymeleafAutoConfiguration.ThymeleafWebMvcConfiguration.ThymeleafViewResolverConfiguration#thymeleafViewResolver matched:
+      - @ConditionalOnMissingBean (names: thymeleafViewResolver; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   TransactionAutoConfiguration matched:
+      - @ConditionalOnClass found required class 'org.springframework.transaction.PlatformTransactionManager' (OnClassCondition)
+
+   TransactionAutoConfiguration.EnableTransactionManagementConfiguration matched:
+      - @ConditionalOnBean (types: org.springframework.transaction.TransactionManager; SearchStrategy: all) found bean 'transactionManager'; @ConditionalOnMissingBean (types: org.springframework.transaction.annotation.AbstractTransactionManagementConfiguration; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   TransactionAutoConfiguration.EnableTransactionManagementConfiguration.CglibAutoProxyConfiguration matched:
+      - @ConditionalOnProperty (spring.aop.proxy-target-class=true) matched (OnPropertyCondition)
+
+   TransactionAutoConfiguration.TransactionTemplateConfiguration matched:
+      - @ConditionalOnSingleCandidate (types: org.springframework.transaction.PlatformTransactionManager; SearchStrategy: all) found a single bean 'transactionManager' (OnBeanCondition)
+
+   TransactionAutoConfiguration.TransactionTemplateConfiguration#transactionTemplate matched:
+      - @ConditionalOnMissingBean (types: org.springframework.transaction.support.TransactionOperations; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   TransactionManagerCustomizationAutoConfiguration matched:
+      - @ConditionalOnClass found required class 'org.springframework.transaction.PlatformTransactionManager' (OnClassCondition)
+
+   TransactionManagerCustomizationAutoConfiguration#platformTransactionManagerCustomizers matched:
+      - @ConditionalOnMissingBean (types: org.springframework.boot.autoconfigure.transaction.TransactionManagerCustomizers; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   ValidationAutoConfiguration matched:
+      - @ConditionalOnClass found required class 'jakarta.validation.executable.ExecutableValidator' (OnClassCondition)
+      - @ConditionalOnResource found location classpath:META-INF/services/jakarta.validation.spi.ValidationProvider (OnResourceCondition)
+
+   ValidationAutoConfiguration#defaultValidator matched:
+      - @ConditionalOnMissingBean (types: jakarta.validation.Validator; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   ValidationAutoConfiguration#methodValidationPostProcessor matched:
+      - @ConditionalOnMissingBean (types: org.springframework.validation.beanvalidation.MethodValidationPostProcessor; SearchStrategy: current) did not find any beans (OnBeanCondition)
+
+   WebMvcAutoConfiguration matched:
+      - @ConditionalOnClass found required classes 'jakarta.servlet.Servlet', 'org.springframework.web.servlet.DispatcherServlet', 'org.springframework.web.servlet.config.annotation.WebMvcConfigurer' (OnClassCondition)
+      - found 'session' scope (OnWebApplicationCondition)
+      - @ConditionalOnMissingBean (types: org.springframework.web.servlet.config.annotation.WebMvcConfigurationSupport; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   WebMvcAutoConfiguration#formContentFilter matched:
+      - @ConditionalOnProperty (spring.mvc.formcontent.filter.enabled) matched (OnPropertyCondition)
+      - @ConditionalOnMissingBean (types: org.springframework.web.filter.FormContentFilter; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   WebMvcAutoConfiguration.EnableWebMvcConfiguration#flashMapManager matched:
+      - @ConditionalOnMissingBean (names: flashMapManager; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   WebMvcAutoConfiguration.EnableWebMvcConfiguration#localeResolver matched:
+      - @ConditionalOnMissingBean (names: localeResolver; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   WebMvcAutoConfiguration.EnableWebMvcConfiguration#themeResolver matched:
+      - @ConditionalOnMissingBean (names: themeResolver; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   WebMvcAutoConfiguration.WebMvcAutoConfigurationAdapter#defaultViewResolver matched:
+      - @ConditionalOnMissingBean (types: org.springframework.web.servlet.view.InternalResourceViewResolver; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   WebMvcAutoConfiguration.WebMvcAutoConfigurationAdapter#requestContextFilter matched:
+      - @ConditionalOnMissingBean (types: org.springframework.web.context.request.RequestContextListener,org.springframework.web.filter.RequestContextFilter; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   WebMvcAutoConfiguration.WebMvcAutoConfigurationAdapter#viewResolver matched:
+      - @ConditionalOnBean (types: org.springframework.web.servlet.ViewResolver; SearchStrategy: all) found beans 'defaultViewResolver', 'beanNameViewResolver', 'mvcViewResolver'; @ConditionalOnMissingBean (names: viewResolver types: org.springframework.web.servlet.view.ContentNegotiatingViewResolver; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   WebSocketServletAutoConfiguration matched:
+      - @ConditionalOnClass found required classes 'jakarta.servlet.Servlet', 'jakarta.websocket.server.ServerContainer' (OnClassCondition)
+      - found 'session' scope (OnWebApplicationCondition)
+
+   WebSocketServletAutoConfiguration.TomcatWebSocketConfiguration matched:
+      - @ConditionalOnClass found required classes 'org.apache.catalina.startup.Tomcat', 'org.apache.tomcat.websocket.server.WsSci' (OnClassCondition)
+
+   WebSocketServletAutoConfiguration.TomcatWebSocketConfiguration#websocketServletWebServerCustomizer matched:
+      - @ConditionalOnMissingBean (names: websocketServletWebServerCustomizer; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+
+Negative matches:
+-----------------
+
+   ActiveMQAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'jakarta.jms.ConnectionFactory' (OnClassCondition)
+
+   AopAutoConfiguration.AspectJAutoProxyingConfiguration.JdkDynamicAutoProxyConfiguration:
+      Did not match:
+         - @ConditionalOnProperty (spring.aop.proxy-target-class=false) did not find property 'proxy-target-class' (OnPropertyCondition)
+
+   AopAutoConfiguration.ClassProxyingConfiguration:
+      Did not match:
+         - @ConditionalOnMissingClass found unwanted class 'org.aspectj.weaver.Advice' (OnClassCondition)
+
+   ArtemisAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'jakarta.jms.ConnectionFactory' (OnClassCondition)
+
+   BatchAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.springframework.batch.core.launch.JobLauncher' (OnClassCondition)
+
+   Cache2kCacheConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.cache2k.Cache2kBuilder' (OnClassCondition)
+
+   CacheAutoConfiguration:
+      Did not match:
+         - @ConditionalOnBean (types: org.springframework.cache.interceptor.CacheAspectSupport; SearchStrategy: all) did not find any beans of type org.springframework.cache.interceptor.CacheAspectSupport (OnBeanCondition)
+      Matched:
+         - @ConditionalOnClass found required class 'org.springframework.cache.CacheManager' (OnClassCondition)
+
+   CacheAutoConfiguration.CacheManagerEntityManagerFactoryDependsOnPostProcessor:
+      Did not match:
+         - Ancestor org.springframework.boot.autoconfigure.cache.CacheAutoConfiguration did not match (ConditionEvaluationReport.AncestorsMatchedCondition)
+      Matched:
+         - @ConditionalOnClass found required class 'org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean' (OnClassCondition)
+
+   CaffeineCacheConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'com.github.benmanes.caffeine.cache.Caffeine' (OnClassCondition)
+
+   CassandraAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'com.datastax.oss.driver.api.core.CqlSession' (OnClassCondition)
+
+   CassandraDataAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'com.datastax.oss.driver.api.core.CqlSession' (OnClassCondition)
+
+   CassandraReactiveDataAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'com.datastax.oss.driver.api.core.CqlSession' (OnClassCondition)
+
+   CassandraReactiveRepositoriesAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.springframework.data.cassandra.ReactiveSession' (OnClassCondition)
+
+   CassandraRepositoriesAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'com.datastax.oss.driver.api.core.CqlSession' (OnClassCondition)
+
+   ClientHttpConnectorAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.springframework.web.reactive.function.client.WebClient' (OnClassCondition)
+
+   CodecsAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.springframework.web.reactive.function.client.WebClient' (OnClassCondition)
+
+   CouchbaseAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'com.couchbase.client.java.Cluster' (OnClassCondition)
+
+   CouchbaseCacheConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'com.couchbase.client.java.Cluster' (OnClassCondition)
+
+   CouchbaseDataAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'com.couchbase.client.java.Bucket' (OnClassCondition)
+
+   CouchbaseReactiveDataAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'com.couchbase.client.java.Cluster' (OnClassCondition)
+
+   CouchbaseReactiveRepositoriesAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'com.couchbase.client.java.Cluster' (OnClassCondition)
+
+   CouchbaseRepositoriesAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'com.couchbase.client.java.Bucket' (OnClassCondition)
+
+   DataSourceAutoConfiguration.EmbeddedDatabaseConfiguration:
+      Did not match:
+         - EmbeddedDataSource spring.datasource.url is set (DataSourceAutoConfiguration.EmbeddedDatabaseCondition)
+
+   DataSourceCheckpointRestoreConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.crac.Resource' (OnClassCondition)
+
+   DataSourceConfiguration.Dbcp2:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.apache.commons.dbcp2.BasicDataSource' (OnClassCondition)
+
+   DataSourceConfiguration.Generic:
+      Did not match:
+         - @ConditionalOnProperty (spring.datasource.type) did not find property 'spring.datasource.type' (OnPropertyCondition)
+
+   DataSourceConfiguration.OracleUcp:
+      Did not match:
+         - @ConditionalOnClass did not find required classes 'oracle.ucp.jdbc.PoolDataSourceImpl', 'oracle.jdbc.OracleConnection' (OnClassCondition)
+
+   DataSourceConfiguration.Tomcat:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.apache.tomcat.jdbc.pool.DataSource' (OnClassCondition)
+
+   DataSourceJmxConfiguration.TomcatDataSourceJmxConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.apache.tomcat.jdbc.pool.DataSourceProxy' (OnClassCondition)
+
+   DataSourcePoolMetadataProvidersConfiguration.CommonsDbcp2PoolDataSourceMetadataProviderConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.apache.commons.dbcp2.BasicDataSource' (OnClassCondition)
+
+   DataSourcePoolMetadataProvidersConfiguration.OracleUcpPoolDataSourceMetadataProviderConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required classes 'oracle.ucp.jdbc.PoolDataSource', 'oracle.jdbc.OracleConnection' (OnClassCondition)
+
+   DataSourcePoolMetadataProvidersConfiguration.TomcatDataSourcePoolMetadataProviderConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.apache.tomcat.jdbc.pool.DataSource' (OnClassCondition)
+
+   DataSourceTransactionManagerAutoConfiguration.JdbcTransactionManagerConfiguration#transactionManager:
+      Did not match:
+         - @ConditionalOnMissingBean (types: org.springframework.transaction.TransactionManager; SearchStrategy: all) found beans of type 'org.springframework.transaction.TransactionManager' transactionManager (OnBeanCondition)
+
+   DispatcherServletAutoConfiguration.DispatcherServletConfiguration#multipartResolver:
+      Did not match:
+         - @ConditionalOnBean (types: org.springframework.web.multipart.MultipartResolver; SearchStrategy: all) did not find any beans of type org.springframework.web.multipart.MultipartResolver (OnBeanCondition)
+
+   ElasticsearchClientAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'co.elastic.clients.elasticsearch.ElasticsearchClient' (OnClassCondition)
+
+   ElasticsearchDataAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.springframework.data.elasticsearch.client.elc.ElasticsearchTemplate' (OnClassCondition)
+
+   ElasticsearchRepositoriesAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.springframework.data.elasticsearch.repository.ElasticsearchRepository' (OnClassCondition)
+
+   ElasticsearchRestClientAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.elasticsearch.client.RestClientBuilder' (OnClassCondition)
+
+   EmbeddedLdapAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'com.unboundid.ldap.listener.InMemoryDirectoryServer' (OnClassCondition)
+
+   EmbeddedWebServerFactoryCustomizerAutoConfiguration.JettyWebServerFactoryCustomizerConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required classes 'org.eclipse.jetty.server.Server', 'org.eclipse.jetty.util.Loader', 'org.eclipse.jetty.ee10.webapp.WebAppContext' (OnClassCondition)
+
+   EmbeddedWebServerFactoryCustomizerAutoConfiguration.NettyWebServerFactoryCustomizerConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'reactor.netty.http.server.HttpServer' (OnClassCondition)
+
+   EmbeddedWebServerFactoryCustomizerAutoConfiguration.TomcatWebServerFactoryCustomizerConfiguration#tomcatVirtualThreadsProtocolHandlerCustomizer:
+      Did not match:
+         - @ConditionalOnThreading did not find VIRTUAL (OnThreadingCondition)
+
+   EmbeddedWebServerFactoryCustomizerAutoConfiguration.UndertowWebServerFactoryCustomizerConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required classes 'io.undertow.Undertow', 'org.xnio.SslClientAuthMode' (OnClassCondition)
+
+   ErrorWebFluxAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.springframework.web.reactive.config.WebFluxConfigurer' (OnClassCondition)
+
+   FlywayAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.flywaydb.core.Flyway' (OnClassCondition)
+
+   FreeMarkerAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'freemarker.template.Configuration' (OnClassCondition)
+
+   GraphQlAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'graphql.GraphQL' (OnClassCondition)
+
+   GraphQlQueryByExampleAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'graphql.GraphQL' (OnClassCondition)
+
+   GraphQlQuerydslAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'com.querydsl.core.Query' (OnClassCondition)
+
+   GraphQlRSocketAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'graphql.GraphQL' (OnClassCondition)
+
+   GraphQlReactiveQueryByExampleAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'graphql.GraphQL' (OnClassCondition)
+
+   GraphQlReactiveQuerydslAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'com.querydsl.core.Query' (OnClassCondition)
+
+   GraphQlWebFluxAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'graphql.GraphQL' (OnClassCondition)
+
+   GraphQlWebFluxSecurityAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'graphql.GraphQL' (OnClassCondition)
+
+   GraphQlWebMvcAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'graphql.GraphQL' (OnClassCondition)
+
+   GraphQlWebMvcSecurityAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'graphql.GraphQL' (OnClassCondition)
+
+   GroovyTemplateAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'groovy.text.markup.MarkupTemplateEngine' (OnClassCondition)
+
+   GsonAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'com.google.gson.Gson' (OnClassCondition)
+
+   GsonHttpMessageConvertersConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'com.google.gson.Gson' (OnClassCondition)
+
+   H2ConsoleAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.h2.server.web.JakartaWebServlet' (OnClassCondition)
+
+   HazelcastAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'com.hazelcast.core.HazelcastInstance' (OnClassCondition)
+
+   HazelcastCacheConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'com.hazelcast.core.HazelcastInstance' (OnClassCondition)
+
+   HazelcastJpaDependencyAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'com.hazelcast.core.HazelcastInstance' (OnClassCondition)
+
+   HttpHandlerAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.springframework.web.reactive.DispatcherHandler' (OnClassCondition)
+
+   HypermediaAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.springframework.hateoas.EntityModel' (OnClassCondition)
+
+   InfinispanCacheConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.infinispan.spring.embedded.provider.SpringEmbeddedCacheManager' (OnClassCondition)
+
+   InfluxDbAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.influxdb.InfluxDB' (OnClassCondition)
+
+   IntegrationAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.springframework.integration.config.EnableIntegration' (OnClassCondition)
+
+   JCacheCacheConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'javax.cache.Caching' (OnClassCondition)
+
+   JacksonHttpMessageConvertersConfiguration.MappingJackson2XmlHttpMessageConverterConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'com.fasterxml.jackson.dataformat.xml.XmlMapper' (OnClassCondition)
+
+   JdbcRepositoriesAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.springframework.data.jdbc.repository.config.AbstractJdbcConfiguration' (OnClassCondition)
+
+   JerseyAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.glassfish.jersey.server.spring.SpringComponentProvider' (OnClassCondition)
+
+   JmsAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'jakarta.jms.Message' (OnClassCondition)
+
+   JmxAutoConfiguration:
+      Did not match:
+         - @ConditionalOnProperty (spring.jmx.enabled=true) did not find property 'enabled' (OnPropertyCondition)
+      Matched:
+         - @ConditionalOnClass found required class 'org.springframework.jmx.export.MBeanExporter' (OnClassCondition)
+
+   JndiConnectionFactoryAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.springframework.jms.core.JmsTemplate' (OnClassCondition)
+
+   JndiDataSourceAutoConfiguration:
+      Did not match:
+         - @ConditionalOnProperty (spring.datasource.jndi-name) did not find property 'jndi-name' (OnPropertyCondition)
+      Matched:
+         - @ConditionalOnClass found required classes 'javax.sql.DataSource', 'org.springframework.jdbc.datasource.embedded.EmbeddedDatabaseType' (OnClassCondition)
+
+   JndiJtaConfiguration:
+      Did not match:
+         - @ConditionalOnJndi JNDI environment is not available (OnJndiCondition)
+      Matched:
+         - @ConditionalOnClass found required class 'org.springframework.transaction.jta.JtaTransactionManager' (OnClassCondition)
+
+   JooqAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.jooq.DSLContext' (OnClassCondition)
+
+   JpaRepositoriesAutoConfiguration#entityManagerFactoryBootstrapExecutorCustomizer:
+      Did not match:
+         - AnyNestedCondition 0 matched 2 did not; NestedCondition on JpaRepositoriesAutoConfiguration.BootstrapExecutorCondition.LazyBootstrapMode @ConditionalOnProperty (spring.data.jpa.repositories.bootstrap-mode=lazy) did not find property 'bootstrap-mode'; NestedCondition on JpaRepositoriesAutoConfiguration.BootstrapExecutorCondition.DeferredBootstrapMode @ConditionalOnProperty (spring.data.jpa.repositories.bootstrap-mode=deferred) did not find property 'bootstrap-mode' (JpaRepositoriesAutoConfiguration.BootstrapExecutorCondition)
+
+   JsonbAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'jakarta.json.bind.Jsonb' (OnClassCondition)
+
+   JsonbHttpMessageConvertersConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'jakarta.json.bind.Jsonb' (OnClassCondition)
+
+   KafkaAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.springframework.kafka.core.KafkaTemplate' (OnClassCondition)
+
+   LdapAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.springframework.ldap.core.ContextSource' (OnClassCondition)
+
+   LdapRepositoriesAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.springframework.data.ldap.repository.LdapRepository' (OnClassCondition)
+
+   LiquibaseAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'liquibase.change.DatabaseChange' (OnClassCondition)
+
+   MailSenderAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'jakarta.mail.internet.MimeMessage' (OnClassCondition)
+
+   MailSenderValidatorAutoConfiguration:
+      Did not match:
+         - @ConditionalOnSingleCandidate did not find required type 'org.springframework.mail.javamail.JavaMailSenderImpl' (OnBeanCondition)
+
+   MessageSourceAutoConfiguration:
+      Did not match:
+         - ResourceBundle did not find bundle with basename messages (MessageSourceAutoConfiguration.ResourceBundleCondition)
+
+   MongoAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'com.mongodb.client.MongoClient' (OnClassCondition)
+
+   MongoDataAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'com.mongodb.client.MongoClient' (OnClassCondition)
+
+   MongoReactiveAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'com.mongodb.reactivestreams.client.MongoClient' (OnClassCondition)
+
+   MongoReactiveDataAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'com.mongodb.reactivestreams.client.MongoClient' (OnClassCondition)
+
+   MongoReactiveRepositoriesAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'com.mongodb.reactivestreams.client.MongoClient' (OnClassCondition)
+
+   MongoRepositoriesAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'com.mongodb.client.MongoClient' (OnClassCondition)
+
+   MustacheAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'com.samskivert.mustache.Mustache' (OnClassCondition)
+
+   Neo4jAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.neo4j.driver.Driver' (OnClassCondition)
+
+   Neo4jDataAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.neo4j.driver.Driver' (OnClassCondition)
+
+   Neo4jReactiveDataAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.neo4j.driver.Driver' (OnClassCondition)
+
+   Neo4jReactiveRepositoriesAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.neo4j.driver.Driver' (OnClassCondition)
+
+   Neo4jRepositoriesAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.neo4j.driver.Driver' (OnClassCondition)
+
+   NettyAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'io.netty.util.NettyRuntime' (OnClassCondition)
+
+   OAuth2AuthorizationServerAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.springframework.security.oauth2.server.authorization.OAuth2Authorization' (OnClassCondition)
+
+   OAuth2AuthorizationServerJwtAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.springframework.security.oauth2.server.authorization.OAuth2Authorization' (OnClassCondition)
+
+   OAuth2ClientAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.springframework.security.oauth2.client.registration.ClientRegistration' (OnClassCondition)
+
+   OAuth2ResourceServerAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.springframework.security.oauth2.server.resource.authentication.BearerTokenAuthenticationToken' (OnClassCondition)
+
+   ProjectInfoAutoConfiguration#buildProperties:
+      Did not match:
+         - @ConditionalOnResource did not find resource '${spring.info.build.location:classpath:META-INF/build-info.properties}' (OnResourceCondition)
+
+   ProjectInfoAutoConfiguration#gitProperties:
+      Did not match:
+         - GitResource did not find git info at classpath:git.properties (ProjectInfoAutoConfiguration.GitResourceAvailableCondition)
+
+   PulsarAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.apache.pulsar.client.api.PulsarClient' (OnClassCondition)
+
+   PulsarReactiveAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.apache.pulsar.client.api.PulsarClient' (OnClassCondition)
+
+   QuartzAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.quartz.Scheduler' (OnClassCondition)
+
+   R2dbcAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'io.r2dbc.spi.ConnectionFactory' (OnClassCondition)
+
+   R2dbcDataAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.springframework.data.r2dbc.core.R2dbcEntityTemplate' (OnClassCondition)
+
+   R2dbcInitializationConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required classes 'io.r2dbc.spi.ConnectionFactory', 'org.springframework.r2dbc.connection.init.DatabasePopulator' (OnClassCondition)
+
+   R2dbcRepositoriesAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'io.r2dbc.spi.ConnectionFactory' (OnClassCondition)
+
+   R2dbcTransactionManagerAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.springframework.r2dbc.connection.R2dbcTransactionManager' (OnClassCondition)
+
+   RSocketGraphQlClientAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'graphql.GraphQL' (OnClassCondition)
+
+   RSocketMessagingAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'io.rsocket.RSocket' (OnClassCondition)
+
+   RSocketRequesterAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'io.rsocket.RSocket' (OnClassCondition)
+
+   RSocketSecurityAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.springframework.security.rsocket.core.SecuritySocketAcceptorInterceptor' (OnClassCondition)
+
+   RSocketServerAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'io.rsocket.core.RSocketServer' (OnClassCondition)
+
+   RSocketStrategiesAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'io.netty.buffer.PooledByteBufAllocator' (OnClassCondition)
+
+   RabbitAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'com.rabbitmq.client.Channel' (OnClassCondition)
+
+   ReactiveElasticsearchClientAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'co.elastic.clients.transport.ElasticsearchTransport' (OnClassCondition)
+
+   ReactiveElasticsearchRepositoriesAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'reactor.core.publisher.Mono' (OnClassCondition)
+
+   ReactiveMultipartAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.springframework.web.reactive.config.WebFluxConfigurer' (OnClassCondition)
+
+   ReactiveOAuth2ClientAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'reactor.core.publisher.Flux' (OnClassCondition)
+
+   ReactiveOAuth2ResourceServerAutoConfiguration:
+      Did not match:
+         - @ConditionalOnWebApplication did not find reactive web application classes (OnWebApplicationCondition)
+
+   ReactiveSecurityAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'reactor.core.publisher.Flux' (OnClassCondition)
+
+   ReactiveUserDetailsServiceAutoConfiguration:
+      Did not match:
+         - AnyNestedCondition 0 matched 2 did not; NestedCondition on ReactiveUserDetailsServiceAutoConfiguration.RSocketEnabledOrReactiveWebApplication.ReactiveWebApplicationCondition did not find reactive web application classes; NestedCondition on ReactiveUserDetailsServiceAutoConfiguration.RSocketEnabledOrReactiveWebApplication.RSocketSecurityEnabledCondition @ConditionalOnBean (types: org.springframework.messaging.rsocket.annotation.support.RSocketMessageHandler; SearchStrategy: all) did not find any beans of type org.springframework.messaging.rsocket.annotation.support.RSocketMessageHandler (ReactiveUserDetailsServiceAutoConfiguration.RSocketEnabledOrReactiveWebApplication)
+      Matched:
+         - @ConditionalOnClass found required class 'org.springframework.security.authentication.ReactiveAuthenticationManager' (OnClassCondition)
+         - AnyNestedCondition 1 matched 2 did not; NestedCondition on ReactiveUserDetailsServiceAutoConfiguration.MissingAlternativeOrUserPropertiesConfigured.PasswordConfigured @ConditionalOnProperty (spring.security.user.password) did not find property 'password'; NestedCondition on ReactiveUserDetailsServiceAutoConfiguration.MissingAlternativeOrUserPropertiesConfigured.NameConfigured @ConditionalOnProperty (spring.security.user.name) did not find property 'name'; NestedCondition on ReactiveUserDetailsServiceAutoConfiguration.MissingAlternativeOrUserPropertiesConfigured.MissingAlternative @ConditionalOnMissingClass did not find unwanted classes 'org.springframework.security.oauth2.client.registration.ClientRegistrationRepository', 'org.springframework.security.oauth2.server.resource.introspection.ReactiveOpaqueTokenIntrospector' (ReactiveUserDetailsServiceAutoConfiguration.MissingAlternativeOrUserPropertiesConfigured)
+
+   ReactiveWebServerFactoryAutoConfiguration:
+      Did not match:
+         - @ConditionalOnWebApplication did not find reactive web application classes (OnWebApplicationCondition)
+
+   ReactorAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'reactor.core.publisher.Hooks' (OnClassCondition)
+
+   RedisAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.springframework.data.redis.core.RedisOperations' (OnClassCondition)
+
+   RedisCacheConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.springframework.data.redis.connection.RedisConnectionFactory' (OnClassCondition)
+
+   RedisReactiveAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'reactor.core.publisher.Flux' (OnClassCondition)
+
+   RedisRepositoriesAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.springframework.data.redis.repository.configuration.EnableRedisRepositories' (OnClassCondition)
+
+   RepositoryRestMvcAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.springframework.data.rest.webmvc.config.RepositoryRestMvcConfiguration' (OnClassCondition)
+
+   Saml2RelyingPartyAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.springframework.security.saml2.provider.service.registration.RelyingPartyRegistrationRepository' (OnClassCondition)
+
+   SecurityDataConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.springframework.security.data.repository.query.SecurityEvaluationContextExtension' (OnClassCondition)
+
+   SendGridAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'com.sendgrid.SendGrid' (OnClassCondition)
+
+   ServletWebServerFactoryAutoConfiguration.ForwardedHeaderFilterConfiguration:
+      Did not match:
+         - @ConditionalOnProperty (server.forward-headers-strategy=framework) did not find property 'server.forward-headers-strategy' (OnPropertyCondition)
+
+   ServletWebServerFactoryConfiguration.EmbeddedJetty:
+      Did not match:
+         - @ConditionalOnClass did not find required classes 'org.eclipse.jetty.server.Server', 'org.eclipse.jetty.util.Loader', 'org.eclipse.jetty.ee10.webapp.WebAppContext' (OnClassCondition)
+
+   ServletWebServerFactoryConfiguration.EmbeddedUndertow:
+      Did not match:
+         - @ConditionalOnClass did not find required classes 'io.undertow.Undertow', 'org.xnio.SslClientAuthMode' (OnClassCondition)
+
+   SessionAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.springframework.session.Session' (OnClassCondition)
+
+   SpringApplicationAdminJmxAutoConfiguration:
+      Did not match:
+         - @ConditionalOnProperty (spring.application.admin.enabled=true) did not find property 'enabled' (OnPropertyCondition)
+
+   SpringBootWebSecurityConfiguration.SecurityFilterChainConfiguration:
+      Did not match:
+         - AllNestedConditions 1 matched 1 did not; NestedCondition on DefaultWebSecurityCondition.Beans @ConditionalOnMissingBean (types: org.springframework.security.web.SecurityFilterChain; SearchStrategy: all) found beans of type 'org.springframework.security.web.SecurityFilterChain' securityFilterChain; NestedCondition on DefaultWebSecurityCondition.Classes @ConditionalOnClass found required classes 'org.springframework.security.web.SecurityFilterChain', 'org.springframework.security.config.annotation.web.builders.HttpSecurity' (DefaultWebSecurityCondition)
+
+   TaskExecutorConfigurations.SimpleAsyncTaskExecutorBuilderConfiguration#simpleAsyncTaskExecutorBuilderVirtualThreads:
+      Did not match:
+         - @ConditionalOnMissingBean (types: org.springframework.boot.task.SimpleAsyncTaskExecutorBuilder; SearchStrategy: all) found beans of type 'org.springframework.boot.task.SimpleAsyncTaskExecutorBuilder' simpleAsyncTaskExecutorBuilder (OnBeanCondition)
+
+   TaskExecutorConfigurations.TaskExecutorConfiguration#applicationTaskExecutorVirtualThreads:
+      Did not match:
+         - @ConditionalOnThreading did not find VIRTUAL (OnThreadingCondition)
+
+   TaskSchedulingAutoConfiguration#scheduledBeanLazyInitializationExcludeFilter:
+      Did not match:
+         - @ConditionalOnBean (names: org.springframework.context.annotation.internalScheduledAnnotationProcessor; SearchStrategy: all) did not find any beans named org.springframework.context.annotation.internalScheduledAnnotationProcessor (OnBeanCondition)
+
+   TaskSchedulingConfigurations.SimpleAsyncTaskSchedulerBuilderConfiguration#simpleAsyncTaskSchedulerBuilderVirtualThreads:
+      Did not match:
+         - @ConditionalOnMissingBean (types: org.springframework.boot.task.SimpleAsyncTaskSchedulerBuilder; SearchStrategy: all) found beans of type 'org.springframework.boot.task.SimpleAsyncTaskSchedulerBuilder' simpleAsyncTaskSchedulerBuilder (OnBeanCondition)
+
+   TaskSchedulingConfigurations.TaskSchedulerConfiguration:
+      Did not match:
+         - @ConditionalOnBean (names: org.springframework.context.annotation.internalScheduledAnnotationProcessor; SearchStrategy: all) did not find any beans named org.springframework.context.annotation.internalScheduledAnnotationProcessor (OnBeanCondition)
+
+   TemplateEngineConfigurations.ReactiveTemplateEngineConfiguration:
+      Did not match:
+         - did not find reactive web application classes (OnWebApplicationCondition)
+
+   ThymeleafAutoConfiguration.DataAttributeDialectConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'com.github.mxab.thymeleaf.extras.dataattribute.dialect.DataAttributeDialect' (OnClassCondition)
+
+   ThymeleafAutoConfiguration.ThymeleafSecurityDialectConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.thymeleaf.extras.springsecurity6.dialect.SpringSecurityDialect' (OnClassCondition)
+
+   ThymeleafAutoConfiguration.ThymeleafWebFluxConfiguration:
+      Did not match:
+         - did not find reactive web application classes (OnWebApplicationCondition)
+
+   ThymeleafAutoConfiguration.ThymeleafWebLayoutConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'nz.net.ultraq.thymeleaf.layoutdialect.LayoutDialect' (OnClassCondition)
+
+   ThymeleafAutoConfiguration.ThymeleafWebMvcConfiguration#resourceUrlEncodingFilter:
+      Did not match:
+         - @ConditionalOnEnabledResourceChain did not find class org.webjars.WebJarAssetLocator (OnEnabledResourceChainCondition)
+
+   TransactionAutoConfiguration#transactionalOperator:
+      Did not match:
+         - @ConditionalOnSingleCandidate (types: org.springframework.transaction.ReactiveTransactionManager; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   TransactionAutoConfiguration.AspectJTransactionManagementConfiguration:
+      Did not match:
+         - @ConditionalOnBean (types: org.springframework.transaction.aspectj.AbstractTransactionAspect; SearchStrategy: all) did not find any beans of type org.springframework.transaction.aspectj.AbstractTransactionAspect (OnBeanCondition)
+
+   TransactionAutoConfiguration.EnableTransactionManagementConfiguration.JdkDynamicAutoProxyConfiguration:
+      Did not match:
+         - @ConditionalOnProperty (spring.aop.proxy-target-class=false) did not find property 'proxy-target-class' (OnPropertyCondition)
+
+   UserDetailsServiceAutoConfiguration:
+      Did not match:
+         - @ConditionalOnMissingBean (types: org.springframework.security.authentication.AuthenticationManager,org.springframework.security.authentication.AuthenticationProvider,org.springframework.security.core.userdetails.UserDetailsService,org.springframework.security.authentication.AuthenticationManagerResolver,org.springframework.security.oauth2.jwt.JwtDecoder; SearchStrategy: all) found beans of type 'org.springframework.security.core.userdetails.UserDetailsService' databaseUserDetailsService (OnBeanCondition)
+      Matched:
+         - @ConditionalOnClass found required class 'org.springframework.security.authentication.AuthenticationManager' (OnClassCondition)
+         - AnyNestedCondition 1 matched 2 did not; NestedCondition on UserDetailsServiceAutoConfiguration.MissingAlternativeOrUserPropertiesConfigured.PasswordConfigured @ConditionalOnProperty (spring.security.user.password) did not find property 'password'; NestedCondition on UserDetailsServiceAutoConfiguration.MissingAlternativeOrUserPropertiesConfigured.NameConfigured @ConditionalOnProperty (spring.security.user.name) did not find property 'name'; NestedCondition on UserDetailsServiceAutoConfiguration.MissingAlternativeOrUserPropertiesConfigured.MissingAlternative @ConditionalOnMissingClass did not find unwanted classes 'org.springframework.security.oauth2.client.registration.ClientRegistrationRepository', 'org.springframework.security.oauth2.server.resource.introspection.OpaqueTokenIntrospector', 'org.springframework.security.saml2.provider.service.registration.RelyingPartyRegistrationRepository' (UserDetailsServiceAutoConfiguration.MissingAlternativeOrUserPropertiesConfigured)
+
+   WebClientAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.springframework.web.reactive.function.client.WebClient' (OnClassCondition)
+
+   WebFluxAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.springframework.web.reactive.config.WebFluxConfigurer' (OnClassCondition)
+
+   WebMvcAutoConfiguration#hiddenHttpMethodFilter:
+      Did not match:
+         - @ConditionalOnProperty (spring.mvc.hiddenmethod.filter.enabled) did not find property 'enabled' (OnPropertyCondition)
+
+   WebMvcAutoConfiguration.ProblemDetailsErrorHandlingConfiguration:
+      Did not match:
+         - @ConditionalOnProperty (spring.mvc.problemdetails.enabled=true) did not find property 'enabled' (OnPropertyCondition)
+
+   WebMvcAutoConfiguration.ResourceChainCustomizerConfiguration:
+      Did not match:
+         - @ConditionalOnEnabledResourceChain did not find class org.webjars.WebJarAssetLocator (OnEnabledResourceChainCondition)
+
+   WebMvcAutoConfiguration.WebMvcAutoConfigurationAdapter#beanNameViewResolver:
+      Did not match:
+         - @ConditionalOnMissingBean (types: org.springframework.web.servlet.view.BeanNameViewResolver; SearchStrategy: all) found beans of type 'org.springframework.web.servlet.view.BeanNameViewResolver' beanNameViewResolver (OnBeanCondition)
+
+   WebServiceTemplateAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.springframework.oxm.Marshaller' (OnClassCondition)
+
+   WebServicesAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.springframework.ws.transport.http.MessageDispatcherServlet' (OnClassCondition)
+
+   WebSessionIdResolverAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'reactor.core.publisher.Mono' (OnClassCondition)
+
+   WebSocketMessagingAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.springframework.web.socket.config.annotation.WebSocketMessageBrokerConfigurer' (OnClassCondition)
+
+   WebSocketReactiveAutoConfiguration:
+      Did not match:
+         - @ConditionalOnWebApplication did not find reactive web application classes (OnWebApplicationCondition)
+
+   WebSocketServletAutoConfiguration.JettyWebSocketConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.eclipse.jetty.ee10.websocket.jakarta.server.config.JakartaWebSocketServletContainerInitializer' (OnClassCondition)
+
+   WebSocketServletAutoConfiguration.UndertowWebSocketConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'io.undertow.websockets.jsr.Bootstrap' (OnClassCondition)
+
+   XADataSourceAutoConfiguration:
+      Did not match:
+         - @ConditionalOnBean (types: org.springframework.boot.jdbc.XADataSourceWrapper; SearchStrategy: all) did not find any beans of type org.springframework.boot.jdbc.XADataSourceWrapper (OnBeanCondition)
+      Matched:
+         - @ConditionalOnClass found required classes 'javax.sql.DataSource', 'jakarta.transaction.TransactionManager', 'org.springframework.jdbc.datasource.embedded.EmbeddedDatabaseType' (OnClassCondition)
+
+
+Exclusions:
+-----------
+
+    None
+
+
+Unconditional classes:
+----------------------
+
+    org.springframework.boot.autoconfigure.context.ConfigurationPropertiesAutoConfiguration
+
+    org.springframework.boot.autoconfigure.ssl.SslAutoConfiguration
+
+    org.springframework.boot.autoconfigure.context.LifecycleAutoConfiguration
+
+    org.springframework.boot.autoconfigure.context.PropertyPlaceholderAutoConfiguration
+
+    org.springframework.boot.autoconfigure.availability.ApplicationAvailabilityAutoConfiguration
+
+    org.springframework.boot.autoconfigure.info.ProjectInfoAutoConfiguration
+
+
+
+2026-06-21T15:44:46.897+05:30  INFO 5060 --- [           main] com.college.CollegeWebsiteApplication    : Started CollegeWebsiteApplication in 12.071 seconds (process running for 12.959)
+2026-06-21T15:44:46.901+05:30 DEBUG 5060 --- [           main] o.s.b.a.ApplicationAvailabilityBean      : Application availability state LivenessState changed to CORRECT
+2026-06-21T15:44:47.575+05:30 DEBUG 5060 --- [           main] org.hibernate.SQL                        : select a1_0.id,a1_0.password,a1_0.role,a1_0.username from admin a1_0 where a1_0.username=?
+Hibernate: select a1_0.id,a1_0.password,a1_0.role,a1_0.username from admin a1_0 where a1_0.username=?
+Existing admin password was converted to BCrypt hash.
+2026-06-21T15:44:48.124+05:30 DEBUG 5060 --- [           main] org.hibernate.SQL                        : select a1_0.id,a1_0.password,a1_0.role,a1_0.username from admin a1_0 where a1_0.id=?
+Hibernate: select a1_0.id,a1_0.password,a1_0.role,a1_0.username from admin a1_0 where a1_0.id=?
+2026-06-21T15:44:48.273+05:30 DEBUG 5060 --- [           main] org.hibernate.SQL                        : update admin set password=?,role=?,username=? where id=?
+Hibernate: update admin set password=?,role=?,username=? where id=?
+2026-06-21T15:44:48.301+05:30 DEBUG 5060 --- [           main] o.s.b.a.ApplicationAvailabilityBean      : Application availability state ReadinessState changed to ACCEPTING_TRAFFIC
+2026-06-21T15:45:34.893+05:30  INFO 5060 --- [nio-8080-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-06-21T15:45:34.894+05:30  INFO 5060 --- [nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-06-21T15:45:34.894+05:30 DEBUG 5060 --- [nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Detected StandardServletMultipartResolver
+2026-06-21T15:45:34.894+05:30 DEBUG 5060 --- [nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Detected AcceptHeaderLocaleResolver
+2026-06-21T15:45:34.894+05:30 DEBUG 5060 --- [nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Detected FixedThemeResolver
+2026-06-21T15:45:34.895+05:30 DEBUG 5060 --- [nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Detected org.springframework.web.servlet.view.DefaultRequestToViewNameTranslator@70736b19
+2026-06-21T15:45:34.895+05:30 DEBUG 5060 --- [nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Detected org.springframework.web.servlet.support.SessionFlashMapManager@3ed2a30c
+2026-06-21T15:45:34.896+05:30 DEBUG 5060 --- [nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : enableLoggingRequestDetails='false': request parameters and headers will be masked to prevent unsafe logging of potentially sensitive data
+2026-06-21T15:45:34.896+05:30  INFO 5060 --- [nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2026-06-21T15:45:34.937+05:30 DEBUG 5060 --- [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : GET "/admin/login", parameters={}
+2026-06-21T15:45:34.937+05:30 DEBUG 5060 --- [nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : GET "/login", parameters={}
+2026-06-21T15:45:34.939+05:30 DEBUG 5060 --- [nio-8080-exec-1] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.college.controller.HomeController#adminLogin()
+2026-06-21T15:45:34.939+05:30 DEBUG 5060 --- [nio-8080-exec-2] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.college.controller.HomeController#login(Model)
+2026-06-21T15:45:34.957+05:30 DEBUG 5060 --- [nio-8080-exec-1] o.s.web.servlet.view.RedirectView        : View name [redirect:], model {}
+2026-06-21T15:45:34.971+05:30 DEBUG 5060 --- [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed 302 FOUND
+2026-06-21T15:45:34.971+05:30 DEBUG 5060 --- [nio-8080-exec-2] o.s.w.s.v.ContentNegotiatingViewResolver : Selected '*/*' given [*/*]
+2026-06-21T15:45:35.712+05:30 DEBUG 5060 --- [nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-06-21T15:46:32.345+05:30 DEBUG 5060 --- [nio-8080-exec-5] o.s.web.servlet.DispatcherServlet        : GET "/login", parameters={}
+2026-06-21T15:46:32.345+05:30 DEBUG 5060 --- [nio-8080-exec-5] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.college.controller.HomeController#login(Model)
+2026-06-21T15:46:32.348+05:30 DEBUG 5060 --- [nio-8080-exec-5] o.s.w.s.v.ContentNegotiatingViewResolver : Selected '*/*' given [*/*]
+2026-06-21T15:46:32.383+05:30 DEBUG 5060 --- [nio-8080-exec-5] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-06-21T15:46:32.660+05:30 DEBUG 5060 --- [nio-8080-exec-6] org.hibernate.SQL                        : select a1_0.id,a1_0.password,a1_0.role,a1_0.username from admin a1_0 where a1_0.username=?
+Hibernate: select a1_0.id,a1_0.password,a1_0.role,a1_0.username from admin a1_0 where a1_0.username=?
+2026-06-21T15:47:25.607+05:30 DEBUG 5060 --- [nio-8080-exec-8] o.s.web.servlet.DispatcherServlet        : GET "/login", parameters={}
+2026-06-21T15:47:25.607+05:30 DEBUG 5060 --- [nio-8080-exec-8] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.college.controller.HomeController#login(Model)
+2026-06-21T15:47:25.609+05:30 DEBUG 5060 --- [nio-8080-exec-8] o.s.w.s.v.ContentNegotiatingViewResolver : Selected '*/*' given [*/*]
+2026-06-21T15:47:25.650+05:30 DEBUG 5060 --- [nio-8080-exec-8] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-06-21T15:47:25.717+05:30 DEBUG 5060 --- [nio-8080-exec-9] org.hibernate.SQL                        : select a1_0.id,a1_0.password,a1_0.role,a1_0.username from admin a1_0 where a1_0.username=?
+Hibernate: select a1_0.id,a1_0.password,a1_0.role,a1_0.username from admin a1_0 where a1_0.username=?
+2026-06-21T15:47:25.869+05:30 DEBUG 5060 --- [io-8080-exec-10] o.s.web.servlet.DispatcherServlet        : GET "/admin/dashboard", parameters={masked}
+2026-06-21T15:47:25.873+05:30 DEBUG 5060 --- [io-8080-exec-10] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.college.controller.AdminController#dashboard()
+2026-06-21T15:47:25.873+05:30 DEBUG 5060 --- [io-8080-exec-10] o.s.w.s.v.ContentNegotiatingViewResolver : Selected '*/*' given [*/*]
+2026-06-21T15:47:25.894+05:30 DEBUG 5060 --- [io-8080-exec-10] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-06-21T15:47:25.932+05:30 DEBUG 5060 --- [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : GET "/admin/dashboard", parameters={}
+2026-06-21T15:47:25.932+05:30 DEBUG 5060 --- [nio-8080-exec-1] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.college.controller.AdminController#dashboard()
+2026-06-21T15:47:25.932+05:30 DEBUG 5060 --- [nio-8080-exec-1] o.s.w.s.v.ContentNegotiatingViewResolver : Selected '*/*' given [*/*]
+2026-06-21T15:47:25.956+05:30 DEBUG 5060 --- [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-06-21T15:57:41.185+05:30 DEBUG 5060 --- [nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : GET "/login", parameters={}
+2026-06-21T15:57:41.185+05:30 DEBUG 5060 --- [nio-8080-exec-2] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.college.controller.HomeController#login(Model)
+2026-06-21T15:57:41.195+05:30 DEBUG 5060 --- [nio-8080-exec-2] o.s.w.s.v.ContentNegotiatingViewResolver : Selected 'text/html' given [text/html, application/xhtml+xml, image/avif, image/webp, image/apng, application/xml;q=0.9, */*;q=0.8, application/signed-exchange;v=b3;q=0.7]
+2026-06-21T15:57:41.244+05:30 DEBUG 5060 --- [nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-06-21T15:57:41.309+05:30 DEBUG 5060 --- [nio-8080-exec-4] o.s.web.servlet.DispatcherServlet        : GET "/images/site/admin-ambuj.jpeg", parameters={}
+2026-06-21T15:57:41.316+05:30 DEBUG 5060 --- [nio-8080-exec-4] o.s.w.s.handler.SimpleUrlHandlerMapping  : Mapped to ResourceHttpRequestHandler [classpath [META-INF/resources/], classpath [resources/], classpath [static/], classpath [public/], ServletContext [/]]
+2026-06-21T15:57:41.329+05:30 DEBUG 5060 --- [nio-8080-exec-4] o.s.web.servlet.DispatcherServlet        : Completed 304 NOT_MODIFIED
+2026-06-21T15:57:44.475+05:30 DEBUG 5060 --- [nio-8080-exec-5] org.hibernate.SQL                        : select a1_0.id,a1_0.password,a1_0.role,a1_0.username from admin a1_0 where a1_0.username=?
+Hibernate: select a1_0.id,a1_0.password,a1_0.role,a1_0.username from admin a1_0 where a1_0.username=?
+2026-06-21T15:57:44.809+05:30 DEBUG 5060 --- [nio-8080-exec-6] o.s.web.servlet.DispatcherServlet        : GET "/admin/dashboard", parameters={}
+2026-06-21T15:57:44.811+05:30 DEBUG 5060 --- [nio-8080-exec-6] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.college.controller.AdminController#dashboard()
+2026-06-21T15:57:44.811+05:30 DEBUG 5060 --- [nio-8080-exec-6] o.s.w.s.v.ContentNegotiatingViewResolver : Selected 'text/html' given [text/html, application/xhtml+xml, image/avif, image/webp, image/apng, application/xml;q=0.9, */*;q=0.8, application/signed-exchange;v=b3;q=0.7]
+2026-06-21T15:57:44.855+05:30 DEBUG 5060 --- [nio-8080-exec-6] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-06-21T15:57:53.047+05:30 DEBUG 5060 --- [nio-8080-exec-7] o.s.web.servlet.DispatcherServlet        : GET "/login", parameters={}
+2026-06-21T15:57:53.048+05:30 DEBUG 5060 --- [nio-8080-exec-7] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.college.controller.HomeController#login(Model)
+2026-06-21T15:57:53.048+05:30 DEBUG 5060 --- [nio-8080-exec-7] o.s.w.s.v.ContentNegotiatingViewResolver : Selected 'text/html' given [text/html, application/xhtml+xml, image/avif, image/webp, image/apng, application/xml;q=0.9, */*;q=0.8, application/signed-exchange;v=b3;q=0.7]
+2026-06-21T15:57:53.091+05:30 DEBUG 5060 --- [nio-8080-exec-7] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-06-21T15:58:01.112+05:30 DEBUG 5060 --- [nio-8080-exec-8] o.s.web.servlet.DispatcherServlet        : GET "/about", parameters={}
+2026-06-21T15:58:01.112+05:30 DEBUG 5060 --- [nio-8080-exec-8] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.college.controller.HomeController#about()
+2026-06-21T15:58:01.115+05:30 DEBUG 5060 --- [nio-8080-exec-8] o.s.w.s.v.ContentNegotiatingViewResolver : Selected 'text/html' given [text/html, application/xhtml+xml, image/avif, image/webp, image/apng, application/xml;q=0.9, */*;q=0.8, application/signed-exchange;v=b3;q=0.7]
+2026-06-21T15:58:01.138+05:30 DEBUG 5060 --- [nio-8080-exec-8] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-06-21T15:58:18.713+05:30 DEBUG 5060 --- [nio-8080-exec-9] o.s.web.servlet.DispatcherServlet        : GET "/admissions", parameters={}
+2026-06-21T15:58:18.713+05:30 DEBUG 5060 --- [nio-8080-exec-9] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.college.controller.AdmissionController#admissions(Model)
+2026-06-21T15:58:18.746+05:30 DEBUG 5060 --- [nio-8080-exec-9] org.hibernate.SQL                        : select a1_0.id,a1_0.admission_date,a1_0.course,a1_0.student_name from admission a1_0
+Hibernate: select a1_0.id,a1_0.admission_date,a1_0.course,a1_0.student_name from admission a1_0
+2026-06-21T15:58:18.771+05:30 DEBUG 5060 --- [nio-8080-exec-9] o.s.w.s.v.ContentNegotiatingViewResolver : Selected 'text/html' given [text/html, application/xhtml+xml, image/avif, image/webp, image/apng, application/xml;q=0.9, */*;q=0.8, application/signed-exchange;v=b3;q=0.7]
+2026-06-21T15:58:18.807+05:30 DEBUG 5060 --- [nio-8080-exec-9] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-06-21T15:58:24.754+05:30 DEBUG 5060 --- [io-8080-exec-10] o.s.web.servlet.DispatcherServlet        : GET "/courses", parameters={}
+2026-06-21T15:58:24.757+05:30 DEBUG 5060 --- [io-8080-exec-10] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.college.controller.HomeController#courses(Model)
+2026-06-21T15:58:24.765+05:30 DEBUG 5060 --- [io-8080-exec-10] org.hibernate.SQL                        : select c1_0.id,c1_0.description,c1_0.duration_months,c1_0.name from course c1_0
+Hibernate: select c1_0.id,c1_0.description,c1_0.duration_months,c1_0.name from course c1_0
+2026-06-21T15:58:24.775+05:30 DEBUG 5060 --- [io-8080-exec-10] o.s.w.s.v.ContentNegotiatingViewResolver : Selected 'text/html' given [text/html, application/xhtml+xml, image/avif, image/webp, image/apng, application/xml;q=0.9, */*;q=0.8, application/signed-exchange;v=b3;q=0.7]
+2026-06-21T15:58:24.849+05:30 DEBUG 5060 --- [io-8080-exec-10] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-06-21T15:58:30.135+05:30 DEBUG 5060 --- [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : GET "/login", parameters={}
+2026-06-21T15:58:30.136+05:30 DEBUG 5060 --- [nio-8080-exec-1] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.college.controller.HomeController#login(Model)
+2026-06-21T15:58:30.137+05:30 DEBUG 5060 --- [nio-8080-exec-1] o.s.w.s.v.ContentNegotiatingViewResolver : Selected 'text/html' given [text/html, application/xhtml+xml, image/avif, image/webp, image/apng, application/xml;q=0.9, */*;q=0.8, application/signed-exchange;v=b3;q=0.7]
+2026-06-21T15:58:30.193+05:30 DEBUG 5060 --- [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-06-21T15:58:33.878+05:30 DEBUG 5060 --- [nio-8080-exec-3] org.hibernate.SQL                        : select a1_0.id,a1_0.password,a1_0.role,a1_0.username from admin a1_0 where a1_0.username=?
+Hibernate: select a1_0.id,a1_0.password,a1_0.role,a1_0.username from admin a1_0 where a1_0.username=?
+2026-06-21T15:58:34.140+05:30 DEBUG 5060 --- [nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : GET "/admin/dashboard", parameters={}
+2026-06-21T15:58:34.140+05:30 DEBUG 5060 --- [nio-8080-exec-2] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.college.controller.AdminController#dashboard()
+2026-06-21T15:58:34.140+05:30 DEBUG 5060 --- [nio-8080-exec-2] o.s.w.s.v.ContentNegotiatingViewResolver : Selected 'text/html' given [text/html, application/xhtml+xml, image/avif, image/webp, image/apng, application/xml;q=0.9, */*;q=0.8, application/signed-exchange;v=b3;q=0.7]
+2026-06-21T15:58:34.163+05:30 DEBUG 5060 --- [nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-06-21T15:58:46.984+05:30 DEBUG 5060 --- [nio-8080-exec-5] o.s.web.servlet.DispatcherServlet        : GET "/teachers", parameters={}
+2026-06-21T15:58:46.987+05:30 DEBUG 5060 --- [nio-8080-exec-5] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.college.controller.TeacherController#list(Model)
+2026-06-21T15:58:46.998+05:30 DEBUG 5060 --- [nio-8080-exec-5] org.hibernate.SQL                        : select t1_0.id,t1_0.department,t1_0.email,t1_0.name from teacher t1_0
+Hibernate: select t1_0.id,t1_0.department,t1_0.email,t1_0.name from teacher t1_0
+2026-06-21T15:58:47.018+05:30 DEBUG 5060 --- [nio-8080-exec-5] o.s.w.s.v.ContentNegotiatingViewResolver : Selected 'text/html' given [text/html, application/xhtml+xml, image/avif, image/webp, image/apng, application/xml;q=0.9, */*;q=0.8, application/signed-exchange;v=b3;q=0.7]
+2026-06-21T15:58:47.120+05:30 DEBUG 5060 --- [nio-8080-exec-5] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-06-21T15:58:54.366+05:30 DEBUG 5060 --- [nio-8080-exec-6] o.s.web.servlet.DispatcherServlet        : GET "/login", parameters={}
+2026-06-21T15:58:54.367+05:30 DEBUG 5060 --- [nio-8080-exec-6] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.college.controller.HomeController#login(Model)
+2026-06-21T15:58:54.370+05:30 DEBUG 5060 --- [nio-8080-exec-6] o.s.w.s.v.ContentNegotiatingViewResolver : Selected 'text/html' given [text/html, application/xhtml+xml, image/avif, image/webp, image/apng, application/xml;q=0.9, */*;q=0.8, application/signed-exchange;v=b3;q=0.7]
+2026-06-21T15:58:54.410+05:30 DEBUG 5060 --- [nio-8080-exec-6] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-06-21T15:58:57.248+05:30 DEBUG 5060 --- [nio-8080-exec-7] org.hibernate.SQL                        : select a1_0.id,a1_0.password,a1_0.role,a1_0.username from admin a1_0 where a1_0.username=?
+Hibernate: select a1_0.id,a1_0.password,a1_0.role,a1_0.username from admin a1_0 where a1_0.username=?
+2026-06-21T15:58:57.463+05:30 DEBUG 5060 --- [nio-8080-exec-8] o.s.web.servlet.DispatcherServlet        : GET "/admin/dashboard", parameters={}
+2026-06-21T15:58:57.463+05:30 DEBUG 5060 --- [nio-8080-exec-8] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.college.controller.AdminController#dashboard()
+2026-06-21T15:58:57.466+05:30 DEBUG 5060 --- [nio-8080-exec-8] o.s.w.s.v.ContentNegotiatingViewResolver : Selected 'text/html' given [text/html, application/xhtml+xml, image/avif, image/webp, image/apng, application/xml;q=0.9, */*;q=0.8, application/signed-exchange;v=b3;q=0.7]
+2026-06-21T15:58:57.487+05:30 DEBUG 5060 --- [nio-8080-exec-8] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-06-21T15:59:00.694+05:30 DEBUG 5060 --- [nio-8080-exec-9] o.s.web.servlet.DispatcherServlet        : GET "/admin/results", parameters={}
+2026-06-21T15:59:00.700+05:30 DEBUG 5060 --- [nio-8080-exec-9] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.college.controller.ResultController#list(Model)
+2026-06-21T15:59:00.770+05:30 DEBUG 5060 --- [nio-8080-exec-9] org.hibernate.SQL                        : select r1_0.id,r1_0.course,r1_0.grade,s1_0.id,s1_0.dob,s1_0.email,s1_0.first_name,s1_0.last_name,s1_0.phone,r1_0.student_id from result r1_0 left join student s1_0 on s1_0.id=r1_0.student_id order by r1_0.id desc
+Hibernate: select r1_0.id,r1_0.course,r1_0.grade,s1_0.id,s1_0.dob,s1_0.email,s1_0.first_name,s1_0.last_name,s1_0.phone,r1_0.student_id from result r1_0 left join student s1_0 on s1_0.id=r1_0.student_id order by r1_0.id desc
+2026-06-21T15:59:00.786+05:30 DEBUG 5060 --- [nio-8080-exec-9] o.s.w.s.v.ContentNegotiatingViewResolver : Selected 'text/html' given [text/html, application/xhtml+xml, image/avif, image/webp, image/apng, application/xml;q=0.9, */*;q=0.8, application/signed-exchange;v=b3;q=0.7]
+2026-06-21T15:59:00.842+05:30 DEBUG 5060 --- [nio-8080-exec-9] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-06-21T15:59:09.016+05:30 DEBUG 5060 --- [io-8080-exec-10] o.s.web.servlet.DispatcherServlet        : GET "/admin/results/add", parameters={}
+2026-06-21T15:59:09.017+05:30 DEBUG 5060 --- [io-8080-exec-10] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.college.controller.ResultController#addForm(Model)
+2026-06-21T15:59:09.025+05:30 DEBUG 5060 --- [io-8080-exec-10] org.hibernate.SQL                        : select s1_0.id,s1_0.dob,s1_0.email,s1_0.first_name,s1_0.last_name,s1_0.phone from student s1_0
+Hibernate: select s1_0.id,s1_0.dob,s1_0.email,s1_0.first_name,s1_0.last_name,s1_0.phone from student s1_0
+2026-06-21T15:59:09.041+05:30 DEBUG 5060 --- [io-8080-exec-10] o.s.w.s.v.ContentNegotiatingViewResolver : Selected 'text/html' given [text/html, application/xhtml+xml, image/avif, image/webp, image/apng, application/xml;q=0.9, */*;q=0.8, application/signed-exchange;v=b3;q=0.7]
+2026-06-21T15:59:09.117+05:30 DEBUG 5060 --- [io-8080-exec-10] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-06-21T16:00:37.445+05:30 DEBUG 5060 --- [nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : GET "/", parameters={}
+2026-06-21T16:00:37.445+05:30 DEBUG 5060 --- [nio-8080-exec-2] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.college.controller.HomeController#home(Model)
+2026-06-21T16:00:37.454+05:30 DEBUG 5060 --- [nio-8080-exec-2] org.hibernate.SQL                        : select c1_0.id,c1_0.description,c1_0.duration_months,c1_0.name from course c1_0
+Hibernate: select c1_0.id,c1_0.description,c1_0.duration_months,c1_0.name from course c1_0
+2026-06-21T16:00:37.484+05:30 DEBUG 5060 --- [nio-8080-exec-2] org.hibernate.SQL                        : select n1_0.id,n1_0.content,n1_0.date,n1_0.title from notice n1_0 order by n1_0.date desc
+Hibernate: select n1_0.id,n1_0.content,n1_0.date,n1_0.title from notice n1_0 order by n1_0.date desc
+2026-06-21T16:00:37.500+05:30 DEBUG 5060 --- [nio-8080-exec-2] org.hibernate.SQL                        : select g1_0.id,g1_0.title,g1_0.type,g1_0.uploaded_at,g1_0.url from gallery g1_0
+Hibernate: select g1_0.id,g1_0.title,g1_0.type,g1_0.uploaded_at,g1_0.url from gallery g1_0
+2026-06-21T16:00:37.510+05:30 DEBUG 5060 --- [nio-8080-exec-2] o.s.w.s.v.ContentNegotiatingViewResolver : Selected 'text/html' given [text/html, application/xhtml+xml, image/avif, image/webp, image/apng, application/xml;q=0.9, */*;q=0.8, application/signed-exchange;v=b3;q=0.7]
+2026-06-21T16:00:37.582+05:30 DEBUG 5060 --- [nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-06-21T16:05:55.867+05:30 DEBUG 5060 --- [nio-8080-exec-7] o.s.web.servlet.DispatcherServlet        : POST "/admin/results/save", parameters={masked}
+2026-06-21T16:05:55.867+05:30 DEBUG 5060 --- [nio-8080-exec-7] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.college.controller.ResultController#save(Result)
+2026-06-21T16:05:55.917+05:30 DEBUG 5060 --- [nio-8080-exec-7] org.hibernate.SQL                        : insert into result (course,grade,student_id) values (?,?,?)
+Hibernate: insert into result (course,grade,student_id) values (?,?,?)
+2026-06-21T16:05:55.980+05:30 DEBUG 5060 --- [nio-8080-exec-7] o.s.web.servlet.view.RedirectView        : View name [redirect:], model {}
+2026-06-21T16:05:55.984+05:30 DEBUG 5060 --- [nio-8080-exec-7] o.s.web.servlet.DispatcherServlet        : Completed 302 FOUND
+2026-06-21T16:05:56.016+05:30 DEBUG 5060 --- [nio-8080-exec-8] o.s.web.servlet.DispatcherServlet        : GET "/admin/results?saved", parameters={masked}
+2026-06-21T16:05:56.016+05:30 DEBUG 5060 --- [nio-8080-exec-8] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.college.controller.ResultController#list(Model)
+2026-06-21T16:05:56.025+05:30 DEBUG 5060 --- [nio-8080-exec-8] org.hibernate.SQL                        : select r1_0.id,r1_0.course,r1_0.grade,s1_0.id,s1_0.dob,s1_0.email,s1_0.first_name,s1_0.last_name,s1_0.phone,r1_0.student_id from result r1_0 left join student s1_0 on s1_0.id=r1_0.student_id order by r1_0.id desc
+Hibernate: select r1_0.id,r1_0.course,r1_0.grade,s1_0.id,s1_0.dob,s1_0.email,s1_0.first_name,s1_0.last_name,s1_0.phone,r1_0.student_id from result r1_0 left join student s1_0 on s1_0.id=r1_0.student_id order by r1_0.id desc
+2026-06-21T16:05:56.036+05:30 DEBUG 5060 --- [nio-8080-exec-8] o.s.w.s.v.ContentNegotiatingViewResolver : Selected 'text/html' given [text/html, application/xhtml+xml, image/avif, image/webp, image/apng, application/xml;q=0.9, */*;q=0.8, application/signed-exchange;v=b3;q=0.7]
+2026-06-21T16:05:56.081+05:30 DEBUG 5060 --- [nio-8080-exec-8] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-06-21T16:06:22.466+05:30 DEBUG 5060 --- [nio-8080-exec-9] o.s.web.servlet.DispatcherServlet        : GET "/events", parameters={}
+2026-06-21T16:06:22.466+05:30 DEBUG 5060 --- [nio-8080-exec-9] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.college.controller.HomeController#events()
+2026-06-21T16:06:22.474+05:30 DEBUG 5060 --- [nio-8080-exec-9] o.s.w.s.v.ContentNegotiatingViewResolver : Selected 'text/html' given [text/html, application/xhtml+xml, image/avif, image/webp, image/apng, application/xml;q=0.9, */*;q=0.8, application/signed-exchange;v=b3;q=0.7]
+2026-06-21T16:06:22.514+05:30 DEBUG 5060 --- [nio-8080-exec-9] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-06-21T16:06:28.674+05:30 DEBUG 5060 --- [io-8080-exec-10] o.s.web.servlet.DispatcherServlet        : GET "/results", parameters={}
+2026-06-21T16:06:28.675+05:30 DEBUG 5060 --- [io-8080-exec-10] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.college.controller.HomeController#results(Long, String, LocalDate, Model)
+2026-06-21T16:06:28.686+05:30 DEBUG 5060 --- [io-8080-exec-10] o.s.w.s.v.ContentNegotiatingViewResolver : Selected 'text/html' given [text/html, application/xhtml+xml, image/avif, image/webp, image/apng, application/xml;q=0.9, */*;q=0.8, application/signed-exchange;v=b3;q=0.7]
+2026-06-21T16:06:28.732+05:30 DEBUG 5060 --- [io-8080-exec-10] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-06-21T16:06:53.690+05:30 DEBUG 5060 --- [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : GET "/results?studentId=1&dob=2026-05-05&course=Class+3", parameters={masked}
+2026-06-21T16:06:53.691+05:30 DEBUG 5060 --- [nio-8080-exec-1] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.college.controller.HomeController#results(Long, String, LocalDate, Model)
+2026-06-21T16:06:53.721+05:30 DEBUG 5060 --- [nio-8080-exec-1] org.hibernate.SQL                        : select r1_0.id,r1_0.course,r1_0.grade,s2_0.id,s2_0.dob,s2_0.email,s2_0.first_name,s2_0.last_name,s2_0.phone,r1_0.student_id from result r1_0 left join student s1_0 on s1_0.id=r1_0.student_id left join student s2_0 on s2_0.id=r1_0.student_id where r1_0.student_id=? and upper(r1_0.course)=upper(?) and s1_0.dob=? order by r1_0.id desc
+Hibernate: select r1_0.id,r1_0.course,r1_0.grade,s2_0.id,s2_0.dob,s2_0.email,s2_0.first_name,s2_0.last_name,s2_0.phone,r1_0.student_id from result r1_0 left join student s1_0 on s1_0.id=r1_0.student_id left join student s2_0 on s2_0.id=r1_0.student_id where r1_0.student_id=? and upper(r1_0.course)=upper(?) and s1_0.dob=? order by r1_0.id desc
+2026-06-21T16:06:53.726+05:30 DEBUG 5060 --- [nio-8080-exec-1] o.s.w.s.v.ContentNegotiatingViewResolver : Selected 'text/html' given [text/html, application/xhtml+xml, image/avif, image/webp, image/apng, application/xml;q=0.9, */*;q=0.8, application/signed-exchange;v=b3;q=0.7]
+2026-06-21T16:06:53.753+05:30 DEBUG 5060 --- [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-06-21T16:07:05.505+05:30 DEBUG 5060 --- [nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : GET "/results?studentId=1&dob=2026-05-05&course=Class+3", parameters={masked}
+2026-06-21T16:07:05.505+05:30 DEBUG 5060 --- [nio-8080-exec-2] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.college.controller.HomeController#results(Long, String, LocalDate, Model)
+2026-06-21T16:07:05.510+05:30 DEBUG 5060 --- [nio-8080-exec-2] org.hibernate.SQL                        : select r1_0.id,r1_0.course,r1_0.grade,s2_0.id,s2_0.dob,s2_0.email,s2_0.first_name,s2_0.last_name,s2_0.phone,r1_0.student_id from result r1_0 left join student s1_0 on s1_0.id=r1_0.student_id left join student s2_0 on s2_0.id=r1_0.student_id where r1_0.student_id=? and upper(r1_0.course)=upper(?) and s1_0.dob=? order by r1_0.id desc
+Hibernate: select r1_0.id,r1_0.course,r1_0.grade,s2_0.id,s2_0.dob,s2_0.email,s2_0.first_name,s2_0.last_name,s2_0.phone,r1_0.student_id from result r1_0 left join student s1_0 on s1_0.id=r1_0.student_id left join student s2_0 on s2_0.id=r1_0.student_id where r1_0.student_id=? and upper(r1_0.course)=upper(?) and s1_0.dob=? order by r1_0.id desc
+2026-06-21T16:07:05.510+05:30 DEBUG 5060 --- [nio-8080-exec-2] o.s.w.s.v.ContentNegotiatingViewResolver : Selected 'text/html' given [text/html, application/xhtml+xml, image/avif, image/webp, image/apng, application/xml;q=0.9, */*;q=0.8, application/signed-exchange;v=b3;q=0.7]
+2026-06-21T16:07:05.536+05:30 DEBUG 5060 --- [nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-06-21T16:07:12.755+05:30 DEBUG 5060 --- [nio-8080-exec-4] o.s.web.servlet.DispatcherServlet        : GET "/contact", parameters={}
+2026-06-21T16:07:12.756+05:30 DEBUG 5060 --- [nio-8080-exec-4] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.college.controller.ContactController#contactForm(Model)
+2026-06-21T16:07:12.758+05:30 DEBUG 5060 --- [nio-8080-exec-4] o.s.w.s.v.ContentNegotiatingViewResolver : Selected 'text/html' given [text/html, application/xhtml+xml, image/avif, image/webp, image/apng, application/xml;q=0.9, */*;q=0.8, application/signed-exchange;v=b3;q=0.7]
+2026-06-21T16:07:12.789+05:30 DEBUG 5060 --- [nio-8080-exec-4] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-06-21T16:07:41.285+05:30 DEBUG 5060 --- [nio-8080-exec-5] o.s.web.servlet.DispatcherServlet        : POST "/contact/send", parameters={masked}
+2026-06-21T16:07:41.285+05:30 DEBUG 5060 --- [nio-8080-exec-5] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.college.controller.ContactController#send(ContactMessage, BindingResult)
+2026-06-21T16:07:41.303+05:30 DEBUG 5060 --- [nio-8080-exec-5] o.s.web.method.HandlerMethod             : Could not resolve parameter [0] in public java.lang.String com.college.controller.ContactController.send(com.college.model.ContactMessage,org.springframework.validation.BindingResult): Failed to convert value of type 'java.lang.String' to required type 'com.college.model.ContactMessage'; Failed to convert from type [java.lang.String] to type [java.lang.Long] for value [my result  fund  is fail]
+2026-06-21T16:07:41.305+05:30  WARN 5060 --- [nio-8080-exec-5] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.beans.TypeMismatchException: Failed to convert value of type 'java.lang.String' to required type 'com.college.model.ContactMessage'; Failed to convert from type [java.lang.String] to type [java.lang.Long] for value [my result  fund  is fail]]
+2026-06-21T16:07:41.305+05:30 DEBUG 5060 --- [nio-8080-exec-5] o.s.web.servlet.DispatcherServlet        : Completed 400 BAD_REQUEST
+2026-06-21T16:07:41.313+05:30 DEBUG 5060 --- [nio-8080-exec-5] o.s.web.servlet.DispatcherServlet        : "ERROR" dispatch for POST "/error", parameters={masked}
+2026-06-21T16:07:41.314+05:30 DEBUG 5060 --- [nio-8080-exec-5] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to org.springframework.boot.autoconfigure.web.servlet.error.BasicErrorController#errorHtml(HttpServletRequest, HttpServletResponse)
+2026-06-21T16:07:41.317+05:30 DEBUG 5060 --- [nio-8080-exec-5] o.s.w.s.v.ContentNegotiatingViewResolver : Selected 'text/html' given [text/html, text/html;q=0.8]
+2026-06-21T16:07:41.329+05:30 DEBUG 5060 --- [nio-8080-exec-5] o.s.web.servlet.DispatcherServlet        : Exiting from "ERROR" dispatch, status 400
+2026-06-21T16:07:41.365+05:30 DEBUG 5060 --- [nio-8080-exec-6] o.s.web.servlet.DispatcherServlet        : GET "/favicon.ico", parameters={}
+2026-06-21T16:07:41.365+05:30 DEBUG 5060 --- [nio-8080-exec-6] o.s.w.s.handler.SimpleUrlHandlerMapping  : Mapped to ResourceHttpRequestHandler [classpath [META-INF/resources/], classpath [resources/], classpath [static/], classpath [public/], ServletContext [/]]
+2026-06-21T16:07:41.365+05:30 DEBUG 5060 --- [nio-8080-exec-6] o.s.w.s.r.ResourceHttpRequestHandler     : Resource not found
+2026-06-21T16:07:41.365+05:30 DEBUG 5060 --- [nio-8080-exec-6] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.web.servlet.resource.NoResourceFoundException: No static resource favicon.ico.]
+2026-06-21T16:07:41.365+05:30 DEBUG 5060 --- [nio-8080-exec-6] o.s.web.servlet.DispatcherServlet        : Completed 404 NOT_FOUND
+2026-06-21T16:07:41.365+05:30 DEBUG 5060 --- [nio-8080-exec-6] o.s.web.servlet.DispatcherServlet        : "ERROR" dispatch for GET "/error", parameters={}
+2026-06-21T16:07:41.365+05:30 DEBUG 5060 --- [nio-8080-exec-6] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to org.springframework.boot.autoconfigure.web.servlet.error.BasicErrorController#error(HttpServletRequest)
+2026-06-21T16:07:41.394+05:30 DEBUG 5060 --- [nio-8080-exec-6] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json;q=0.8', given [image/avif, image/webp, image/apng, image/svg+xml, image/*, */*;q=0.8] and supported [application/json, application/*+json]
+2026-06-21T16:07:41.397+05:30 DEBUG 5060 --- [nio-8080-exec-6] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [{timestamp=Sun Jun 21 16:07:41 IST 2026, status=404, error=Not Found, path=/favicon.ico}]
+2026-06-21T16:07:41.457+05:30 DEBUG 5060 --- [nio-8080-exec-6] o.s.web.servlet.DispatcherServlet        : Exiting from "ERROR" dispatch, status 404
+2026-06-21T16:08:09.792+05:30 DEBUG 5060 --- [nio-8080-exec-8] o.s.web.servlet.DispatcherServlet        : GET "/login", parameters={}
+2026-06-21T16:08:09.794+05:30 DEBUG 5060 --- [nio-8080-exec-8] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.college.controller.HomeController#login(Model)
+2026-06-21T16:08:09.796+05:30 DEBUG 5060 --- [nio-8080-exec-8] o.s.w.s.v.ContentNegotiatingViewResolver : Selected 'text/html' given [text/html, application/xhtml+xml, image/avif, image/webp, image/apng, application/xml;q=0.9, */*;q=0.8, application/signed-exchange;v=b3;q=0.7]
+2026-06-21T16:08:09.841+05:30 DEBUG 5060 --- [nio-8080-exec-8] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-06-21T16:08:14.589+05:30 DEBUG 5060 --- [nio-8080-exec-9] org.hibernate.SQL                        : select a1_0.id,a1_0.password,a1_0.role,a1_0.username from admin a1_0 where a1_0.username=?
+Hibernate: select a1_0.id,a1_0.password,a1_0.role,a1_0.username from admin a1_0 where a1_0.username=?
+2026-06-21T16:08:14.739+05:30 DEBUG 5060 --- [io-8080-exec-10] o.s.web.servlet.DispatcherServlet        : GET "/admin/dashboard", parameters={}
+2026-06-21T16:08:14.739+05:30 DEBUG 5060 --- [io-8080-exec-10] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.college.controller.AdminController#dashboard()
+2026-06-21T16:08:14.744+05:30 DEBUG 5060 --- [io-8080-exec-10] o.s.w.s.v.ContentNegotiatingViewResolver : Selected 'text/html' given [text/html, application/xhtml+xml, image/avif, image/webp, image/apng, application/xml;q=0.9, */*;q=0.8, application/signed-exchange;v=b3;q=0.7]
+2026-06-21T16:08:14.756+05:30 DEBUG 5060 --- [io-8080-exec-10] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-06-21T16:08:21.775+05:30 DEBUG 5060 --- [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : GET "/admin/messages", parameters={}
+2026-06-21T16:08:21.776+05:30 DEBUG 5060 --- [nio-8080-exec-1] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.college.controller.AdminMessageController#list(Model)
+2026-06-21T16:08:21.778+05:30 DEBUG 5060 --- [nio-8080-exec-1] org.hibernate.SQL                        : select cm1_0.id,cm1_0.email,cm1_0.message,cm1_0.name,cm1_0.sent_at from contact_message cm1_0 order by cm1_0.sent_at desc
+Hibernate: select cm1_0.id,cm1_0.email,cm1_0.message,cm1_0.name,cm1_0.sent_at from contact_message cm1_0 order by cm1_0.sent_at desc
+2026-06-21T16:08:21.786+05:30 DEBUG 5060 --- [nio-8080-exec-1] o.s.w.s.v.ContentNegotiatingViewResolver : Selected 'text/html' given [text/html, application/xhtml+xml, image/avif, image/webp, image/apng, application/xml;q=0.9, */*;q=0.8, application/signed-exchange;v=b3;q=0.7]
+2026-06-21T16:08:21.811+05:30 DEBUG 5060 --- [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-06-21T16:08:34.810+05:30 DEBUG 5060 --- [nio-8080-exec-3] o.s.web.servlet.DispatcherServlet        : GET "/contact", parameters={}
+2026-06-21T16:08:34.810+05:30 DEBUG 5060 --- [nio-8080-exec-3] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.college.controller.ContactController#contactForm(Model)
+2026-06-21T16:08:34.810+05:30 DEBUG 5060 --- [nio-8080-exec-3] o.s.w.s.v.ContentNegotiatingViewResolver : Selected 'text/html' given [text/html, application/xhtml+xml, image/avif, image/webp, image/apng, application/xml;q=0.9, */*;q=0.8, application/signed-exchange;v=b3;q=0.7]
+2026-06-21T16:08:34.844+05:30 DEBUG 5060 --- [nio-8080-exec-3] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-06-21T16:08:42.328+05:30 DEBUG 5060 --- [nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : GET "/contact", parameters={}
+2026-06-21T16:08:42.329+05:30 DEBUG 5060 --- [nio-8080-exec-2] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.college.controller.ContactController#contactForm(Model)
+2026-06-21T16:08:42.329+05:30 DEBUG 5060 --- [nio-8080-exec-2] o.s.w.s.v.ContentNegotiatingViewResolver : Selected 'text/html' given [text/html, application/xhtml+xml, image/avif, image/webp, image/apng, application/xml;q=0.9, */*;q=0.8, application/signed-exchange;v=b3;q=0.7]
+2026-06-21T16:08:42.360+05:30 DEBUG 5060 --- [nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-06-21T16:09:02.174+05:30 DEBUG 5060 --- [nio-8080-exec-4] o.s.web.servlet.DispatcherServlet        : POST "/contact/send", parameters={masked}
+2026-06-21T16:09:02.174+05:30 DEBUG 5060 --- [nio-8080-exec-4] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.college.controller.ContactController#send(ContactMessage, BindingResult)
+2026-06-21T16:09:02.177+05:30 DEBUG 5060 --- [nio-8080-exec-4] o.s.web.method.HandlerMethod             : Could not resolve parameter [0] in public java.lang.String com.college.controller.ContactController.send(com.college.model.ContactMessage,org.springframework.validation.BindingResult): Failed to convert value of type 'java.lang.String' to required type 'com.college.model.ContactMessage'; Failed to convert from type [java.lang.String] to type [java.lang.Long] for value [free kya hai]
+2026-06-21T16:09:02.177+05:30  WARN 5060 --- [nio-8080-exec-4] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.beans.TypeMismatchException: Failed to convert value of type 'java.lang.String' to required type 'com.college.model.ContactMessage'; Failed to convert from type [java.lang.String] to type [java.lang.Long] for value [free kya hai]]
+2026-06-21T16:09:02.177+05:30 DEBUG 5060 --- [nio-8080-exec-4] o.s.web.servlet.DispatcherServlet        : Completed 400 BAD_REQUEST
+2026-06-21T16:09:02.179+05:30 DEBUG 5060 --- [nio-8080-exec-4] o.s.web.servlet.DispatcherServlet        : "ERROR" dispatch for POST "/error", parameters={masked}
+2026-06-21T16:09:02.179+05:30 DEBUG 5060 --- [nio-8080-exec-4] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to org.springframework.boot.autoconfigure.web.servlet.error.BasicErrorController#errorHtml(HttpServletRequest, HttpServletResponse)
+2026-06-21T16:09:02.182+05:30 DEBUG 5060 --- [nio-8080-exec-4] o.s.w.s.v.ContentNegotiatingViewResolver : Selected 'text/html' given [text/html, text/html;q=0.8]
+2026-06-21T16:09:02.185+05:30 DEBUG 5060 --- [nio-8080-exec-4] o.s.web.servlet.DispatcherServlet        : Exiting from "ERROR" dispatch, status 400
+2026-06-21T16:09:20.643+05:30 DEBUG 5060 --- [nio-8080-exec-6] o.s.web.servlet.DispatcherServlet        : GET "/login", parameters={}
+2026-06-21T16:09:20.647+05:30 DEBUG 5060 --- [nio-8080-exec-6] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.college.controller.HomeController#login(Model)
+2026-06-21T16:09:20.649+05:30 DEBUG 5060 --- [nio-8080-exec-6] o.s.w.s.v.ContentNegotiatingViewResolver : Selected 'text/html' given [text/html, application/xhtml+xml, image/avif, image/webp, image/apng, application/xml;q=0.9, */*;q=0.8, application/signed-exchange;v=b3;q=0.7]
+2026-06-21T16:09:20.660+05:30 DEBUG 5060 --- [nio-8080-exec-6] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-06-21T16:09:22.856+05:30 DEBUG 5060 --- [nio-8080-exec-7] org.hibernate.SQL                        : select a1_0.id,a1_0.password,a1_0.role,a1_0.username from admin a1_0 where a1_0.username=?
+Hibernate: select a1_0.id,a1_0.password,a1_0.role,a1_0.username from admin a1_0 where a1_0.username=?
+2026-06-21T16:09:23.039+05:30 DEBUG 5060 --- [nio-8080-exec-8] o.s.web.servlet.DispatcherServlet        : GET "/admin/dashboard", parameters={}
+2026-06-21T16:09:23.039+05:30 DEBUG 5060 --- [nio-8080-exec-8] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.college.controller.AdminController#dashboard()
+2026-06-21T16:09:23.039+05:30 DEBUG 5060 --- [nio-8080-exec-8] o.s.w.s.v.ContentNegotiatingViewResolver : Selected 'text/html' given [text/html, application/xhtml+xml, image/avif, image/webp, image/apng, application/xml;q=0.9, */*;q=0.8, application/signed-exchange;v=b3;q=0.7]
+2026-06-21T16:09:23.052+05:30 DEBUG 5060 --- [nio-8080-exec-8] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-06-21T16:09:27.467+05:30 DEBUG 5060 --- [nio-8080-exec-9] o.s.web.servlet.DispatcherServlet        : GET "/admin/messages", parameters={}
+2026-06-21T16:09:27.467+05:30 DEBUG 5060 --- [nio-8080-exec-9] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.college.controller.AdminMessageController#list(Model)
+2026-06-21T16:09:27.478+05:30 DEBUG 5060 --- [nio-8080-exec-9] org.hibernate.SQL                        : select cm1_0.id,cm1_0.email,cm1_0.message,cm1_0.name,cm1_0.sent_at from contact_message cm1_0 order by cm1_0.sent_at desc
+Hibernate: select cm1_0.id,cm1_0.email,cm1_0.message,cm1_0.name,cm1_0.sent_at from contact_message cm1_0 order by cm1_0.sent_at desc
+2026-06-21T16:09:27.486+05:30 DEBUG 5060 --- [nio-8080-exec-9] o.s.w.s.v.ContentNegotiatingViewResolver : Selected 'text/html' given [text/html, application/xhtml+xml, image/avif, image/webp, image/apng, application/xml;q=0.9, */*;q=0.8, application/signed-exchange;v=b3;q=0.7]
+2026-06-21T16:09:27.517+05:30 DEBUG 5060 --- [nio-8080-exec-9] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-06-21T16:10:33.006+05:30 DEBUG 5060 --- [nio-8080-exec-3] o.s.web.servlet.DispatcherServlet        : GET "/contact", parameters={}
+2026-06-21T16:10:33.007+05:30 DEBUG 5060 --- [nio-8080-exec-3] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.college.controller.ContactController#contactForm(Model)
+2026-06-21T16:10:33.009+05:30 DEBUG 5060 --- [nio-8080-exec-3] o.s.w.s.v.ContentNegotiatingViewResolver : Selected 'text/html' given [text/html, application/xhtml+xml, image/avif, image/webp, image/apng, application/xml;q=0.9, */*;q=0.8, application/signed-exchange;v=b3;q=0.7]
+2026-06-21T16:10:33.029+05:30 DEBUG 5060 --- [nio-8080-exec-3] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-06-21T16:10:51.727+05:30 DEBUG 5060 --- [nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : POST "/contact/send", parameters={masked}
+2026-06-21T16:10:51.729+05:30 DEBUG 5060 --- [nio-8080-exec-2] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.college.controller.ContactController#send(ContactMessage, BindingResult)
+2026-06-21T16:10:51.729+05:30 DEBUG 5060 --- [nio-8080-exec-2] o.s.web.method.HandlerMethod             : Could not resolve parameter [0] in public java.lang.String com.college.controller.ContactController.send(com.college.model.ContactMessage,org.springframework.validation.BindingResult): Failed to convert value of type 'java.lang.String' to required type 'com.college.model.ContactMessage'; Failed to convert from type [java.lang.String] to type [java.lang.Long] for value [hiiii good morning]
+2026-06-21T16:10:51.729+05:30  WARN 5060 --- [nio-8080-exec-2] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.beans.TypeMismatchException: Failed to convert value of type 'java.lang.String' to required type 'com.college.model.ContactMessage'; Failed to convert from type [java.lang.String] to type [java.lang.Long] for value [hiiii good morning]]
+2026-06-21T16:10:51.729+05:30 DEBUG 5060 --- [nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Completed 400 BAD_REQUEST
+2026-06-21T16:10:51.733+05:30 DEBUG 5060 --- [nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : "ERROR" dispatch for POST "/error", parameters={masked}
+2026-06-21T16:10:51.733+05:30 DEBUG 5060 --- [nio-8080-exec-2] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to org.springframework.boot.autoconfigure.web.servlet.error.BasicErrorController#errorHtml(HttpServletRequest, HttpServletResponse)
+2026-06-21T16:10:51.733+05:30 DEBUG 5060 --- [nio-8080-exec-2] o.s.w.s.v.ContentNegotiatingViewResolver : Selected 'text/html' given [text/html, text/html;q=0.8]
+2026-06-21T16:10:51.739+05:30 DEBUG 5060 --- [nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Exiting from "ERROR" dispatch, status 400
+2026-06-21T16:35:49.930+05:30 DEBUG 5060 --- [nio-8080-exec-5] o.s.web.servlet.DispatcherServlet        : GET "/", parameters={}
+2026-06-21T16:35:49.930+05:30 DEBUG 5060 --- [nio-8080-exec-5] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.college.controller.HomeController#home(Model)
+2026-06-21T16:35:49.940+05:30 DEBUG 5060 --- [nio-8080-exec-5] org.hibernate.SQL                        : select c1_0.id,c1_0.description,c1_0.duration_months,c1_0.name from course c1_0
+Hibernate: select c1_0.id,c1_0.description,c1_0.duration_months,c1_0.name from course c1_0
+2026-06-21T16:35:49.953+05:30 DEBUG 5060 --- [nio-8080-exec-5] org.hibernate.SQL                        : select n1_0.id,n1_0.content,n1_0.date,n1_0.title from notice n1_0 order by n1_0.date desc
+Hibernate: select n1_0.id,n1_0.content,n1_0.date,n1_0.title from notice n1_0 order by n1_0.date desc
+2026-06-21T16:35:49.960+05:30 DEBUG 5060 --- [nio-8080-exec-5] org.hibernate.SQL                        : select g1_0.id,g1_0.title,g1_0.type,g1_0.uploaded_at,g1_0.url from gallery g1_0
+Hibernate: select g1_0.id,g1_0.title,g1_0.type,g1_0.uploaded_at,g1_0.url from gallery g1_0
+2026-06-21T16:35:49.965+05:30 DEBUG 5060 --- [nio-8080-exec-5] o.s.w.s.v.ContentNegotiatingViewResolver : Selected 'text/html' given [text/html, application/xhtml+xml, image/avif, image/webp, image/apng, application/xml;q=0.9, */*;q=0.8, application/signed-exchange;v=b3;q=0.7]
+2026-06-21T16:35:49.997+05:30 DEBUG 5060 --- [nio-8080-exec-5] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-06-21T16:35:58.668+05:30 DEBUG 5060 --- [nio-8080-exec-6] o.s.web.servlet.DispatcherServlet        : GET "/login", parameters={}
+2026-06-21T16:35:58.668+05:30 DEBUG 5060 --- [nio-8080-exec-6] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.college.controller.HomeController#login(Model)
+2026-06-21T16:35:58.670+05:30 DEBUG 5060 --- [nio-8080-exec-6] o.s.w.s.v.ContentNegotiatingViewResolver : Selected 'text/html' given [text/html, application/xhtml+xml, image/avif, image/webp, image/apng, application/xml;q=0.9, */*;q=0.8, application/signed-exchange;v=b3;q=0.7]
+2026-06-21T16:35:58.687+05:30 DEBUG 5060 --- [nio-8080-exec-6] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-06-21T16:36:01.997+05:30 DEBUG 5060 --- [nio-8080-exec-7] org.hibernate.SQL                        : select a1_0.id,a1_0.password,a1_0.role,a1_0.username from admin a1_0 where a1_0.username=?
+Hibernate: select a1_0.id,a1_0.password,a1_0.role,a1_0.username from admin a1_0 where a1_0.username=?
+2026-06-21T16:36:02.204+05:30 DEBUG 5060 --- [nio-8080-exec-8] o.s.web.servlet.DispatcherServlet        : GET "/admin/dashboard", parameters={}
+2026-06-21T16:36:02.204+05:30 DEBUG 5060 --- [nio-8080-exec-8] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.college.controller.AdminController#dashboard()
+2026-06-21T16:36:02.204+05:30 DEBUG 5060 --- [nio-8080-exec-8] o.s.w.s.v.ContentNegotiatingViewResolver : Selected 'text/html' given [text/html, application/xhtml+xml, image/avif, image/webp, image/apng, application/xml;q=0.9, */*;q=0.8, application/signed-exchange;v=b3;q=0.7]
+2026-06-21T16:36:02.221+05:30 DEBUG 5060 --- [nio-8080-exec-8] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-06-21T16:36:04.813+05:30 DEBUG 5060 --- [nio-8080-exec-9] o.s.web.servlet.DispatcherServlet        : GET "/admin/messages", parameters={}
+2026-06-21T16:36:04.813+05:30 DEBUG 5060 --- [nio-8080-exec-9] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.college.controller.AdminMessageController#list(Model)
+2026-06-21T16:36:04.821+05:30 DEBUG 5060 --- [nio-8080-exec-9] org.hibernate.SQL                        : select cm1_0.id,cm1_0.email,cm1_0.message,cm1_0.name,cm1_0.sent_at from contact_message cm1_0 order by cm1_0.sent_at desc
+Hibernate: select cm1_0.id,cm1_0.email,cm1_0.message,cm1_0.name,cm1_0.sent_at from contact_message cm1_0 order by cm1_0.sent_at desc
+2026-06-21T16:36:04.833+05:30 DEBUG 5060 --- [nio-8080-exec-9] o.s.w.s.v.ContentNegotiatingViewResolver : Selected 'text/html' given [text/html, application/xhtml+xml, image/avif, image/webp, image/apng, application/xml;q=0.9, */*;q=0.8, application/signed-exchange;v=b3;q=0.7]
+2026-06-21T16:36:04.874+05:30 DEBUG 5060 --- [nio-8080-exec-9] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-06-21T16:36:42.113+05:30 DEBUG 5060 --- [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : GET "/.well-known/change-password", parameters={}
+2026-06-21T16:36:42.113+05:30 DEBUG 5060 --- [nio-8080-exec-1] o.s.w.s.handler.SimpleUrlHandlerMapping  : Mapped to ResourceHttpRequestHandler [classpath [META-INF/resources/], classpath [resources/], classpath [static/], classpath [public/], ServletContext [/]]
+2026-06-21T16:36:42.121+05:30 DEBUG 5060 --- [nio-8080-exec-1] o.s.w.s.r.ResourceHttpRequestHandler     : Resource not found
+2026-06-21T16:36:42.121+05:30 DEBUG 5060 --- [nio-8080-exec-1] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.web.servlet.resource.NoResourceFoundException: No static resource .well-known/change-password.]
+2026-06-21T16:36:42.121+05:30 DEBUG 5060 --- [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed 404 NOT_FOUND
+2026-06-21T16:36:42.130+05:30 DEBUG 5060 --- [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : "ERROR" dispatch for GET "/error", parameters={}
+2026-06-21T16:36:42.130+05:30 DEBUG 5060 --- [nio-8080-exec-1] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to org.springframework.boot.autoconfigure.web.servlet.error.BasicErrorController#errorHtml(HttpServletRequest, HttpServletResponse)
+2026-06-21T16:36:42.137+05:30 DEBUG 5060 --- [nio-8080-exec-1] o.s.w.s.v.ContentNegotiatingViewResolver : Selected 'text/html' given [text/html, text/html;q=0.8]
+2026-06-21T16:36:42.153+05:30 DEBUG 5060 --- [nio-8080-exec-3] o.s.web.servlet.DispatcherServlet        : GET "/login", parameters={}
+2026-06-21T16:36:42.153+05:30 DEBUG 5060 --- [nio-8080-exec-3] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.college.controller.HomeController#login(Model)
+2026-06-21T16:36:42.161+05:30 DEBUG 5060 --- [nio-8080-exec-3] o.s.w.s.v.ContentNegotiatingViewResolver : Selected '*/*' given [*/*]
+2026-06-21T16:36:42.161+05:30 DEBUG 5060 --- [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Exiting from "ERROR" dispatch, status 404
+2026-06-21T16:36:42.188+05:30 DEBUG 5060 --- [nio-8080-exec-3] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-06-21T16:36:42.215+05:30 DEBUG 5060 --- [nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : GET "/", parameters={}
+2026-06-21T16:36:42.215+05:30 DEBUG 5060 --- [nio-8080-exec-2] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.college.controller.HomeController#home(Model)
+2026-06-21T16:36:42.215+05:30 DEBUG 5060 --- [nio-8080-exec-2] org.hibernate.SQL                        : select c1_0.id,c1_0.description,c1_0.duration_months,c1_0.name from course c1_0
+Hibernate: select c1_0.id,c1_0.description,c1_0.duration_months,c1_0.name from course c1_0
+2026-06-21T16:36:42.227+05:30 DEBUG 5060 --- [nio-8080-exec-2] org.hibernate.SQL                        : select n1_0.id,n1_0.content,n1_0.date,n1_0.title from notice n1_0 order by n1_0.date desc
+Hibernate: select n1_0.id,n1_0.content,n1_0.date,n1_0.title from notice n1_0 order by n1_0.date desc
+2026-06-21T16:36:42.232+05:30 DEBUG 5060 --- [nio-8080-exec-2] org.hibernate.SQL                        : select g1_0.id,g1_0.title,g1_0.type,g1_0.uploaded_at,g1_0.url from gallery g1_0
+Hibernate: select g1_0.id,g1_0.title,g1_0.type,g1_0.uploaded_at,g1_0.url from gallery g1_0
+2026-06-21T16:36:42.235+05:30 DEBUG 5060 --- [nio-8080-exec-2] o.s.w.s.v.ContentNegotiatingViewResolver : Selected 'text/html' given [text/html, application/xhtml+xml, image/avif, image/webp, image/apng, application/xml;q=0.9, */*;q=0.8, application/signed-exchange;v=b3;q=0.7]
+2026-06-21T16:36:42.257+05:30 DEBUG 5060 --- [nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-06-21T16:36:46.186+05:30 DEBUG 5060 --- [nio-8080-exec-4] o.s.web.servlet.DispatcherServlet        : GET "/login", parameters={}
+2026-06-21T16:36:46.191+05:30 DEBUG 5060 --- [nio-8080-exec-4] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.college.controller.HomeController#login(Model)
+2026-06-21T16:36:46.194+05:30 DEBUG 5060 --- [nio-8080-exec-4] o.s.w.s.v.ContentNegotiatingViewResolver : Selected 'text/html' given [text/html, application/xhtml+xml, image/avif, image/webp, image/apng, application/xml;q=0.9, */*;q=0.8, application/signed-exchange;v=b3;q=0.7]
+2026-06-21T16:36:46.222+05:30 DEBUG 5060 --- [nio-8080-exec-4] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-06-21T16:36:49.652+05:30 DEBUG 5060 --- [nio-8080-exec-5] org.hibernate.SQL                        : select a1_0.id,a1_0.password,a1_0.role,a1_0.username from admin a1_0 where a1_0.username=?
+Hibernate: select a1_0.id,a1_0.password,a1_0.role,a1_0.username from admin a1_0 where a1_0.username=?
+2026-06-21T16:36:50.019+05:30 DEBUG 5060 --- [nio-8080-exec-7] o.s.web.servlet.DispatcherServlet        : GET "/admin/dashboard", parameters={}
+2026-06-21T16:36:50.019+05:30 DEBUG 5060 --- [nio-8080-exec-7] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.college.controller.AdminController#dashboard()
+2026-06-21T16:36:50.019+05:30 DEBUG 5060 --- [nio-8080-exec-7] o.s.w.s.v.ContentNegotiatingViewResolver : Selected 'text/html' given [text/html, application/xhtml+xml, image/avif, image/webp, image/apng, application/xml;q=0.9, */*;q=0.8, application/signed-exchange;v=b3;q=0.7]
+2026-06-21T16:36:50.029+05:30 DEBUG 5060 --- [nio-8080-exec-7] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-06-21T16:36:57.844+05:30 DEBUG 5060 --- [nio-8080-exec-8] o.s.web.servlet.DispatcherServlet        : GET "/students", parameters={}
+2026-06-21T16:36:57.844+05:30 DEBUG 5060 --- [nio-8080-exec-8] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.college.controller.StudentController#list(Model)
+2026-06-21T16:36:57.850+05:30 DEBUG 5060 --- [nio-8080-exec-8] org.hibernate.SQL                        : select s1_0.id,s1_0.dob,s1_0.email,s1_0.first_name,s1_0.last_name,s1_0.phone from student s1_0
+Hibernate: select s1_0.id,s1_0.dob,s1_0.email,s1_0.first_name,s1_0.last_name,s1_0.phone from student s1_0
+2026-06-21T16:36:57.850+05:30 DEBUG 5060 --- [nio-8080-exec-8] o.s.w.s.v.ContentNegotiatingViewResolver : Selected 'text/html' given [text/html, application/xhtml+xml, image/avif, image/webp, image/apng, application/xml;q=0.9, */*;q=0.8, application/signed-exchange;v=b3;q=0.7]
+2026-06-21T16:36:57.872+05:30 DEBUG 5060 --- [nio-8080-exec-8] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-06-21T16:37:27.491+05:30 DEBUG 5060 --- [nio-8080-exec-9] o.s.web.servlet.DispatcherServlet        : GET "/courses", parameters={}
+2026-06-21T16:37:27.491+05:30 DEBUG 5060 --- [nio-8080-exec-9] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.college.controller.HomeController#courses(Model)
+2026-06-21T16:37:27.498+05:30 DEBUG 5060 --- [nio-8080-exec-9] org.hibernate.SQL                        : select c1_0.id,c1_0.description,c1_0.duration_months,c1_0.name from course c1_0
+Hibernate: select c1_0.id,c1_0.description,c1_0.duration_months,c1_0.name from course c1_0
+2026-06-21T16:37:27.507+05:30 DEBUG 5060 --- [nio-8080-exec-9] o.s.w.s.v.ContentNegotiatingViewResolver : Selected 'text/html' given [text/html, application/xhtml+xml, image/avif, image/webp, image/apng, application/xml;q=0.9, */*;q=0.8, application/signed-exchange;v=b3;q=0.7]
+2026-06-21T16:37:27.538+05:30 DEBUG 5060 --- [nio-8080-exec-9] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-06-21T16:37:32.117+05:30 DEBUG 5060 --- [io-8080-exec-10] o.s.web.servlet.DispatcherServlet        : GET "/admissions", parameters={}
+2026-06-21T16:37:32.117+05:30 DEBUG 5060 --- [io-8080-exec-10] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.college.controller.AdmissionController#admissions(Model)
+2026-06-21T16:37:32.122+05:30 DEBUG 5060 --- [io-8080-exec-10] org.hibernate.SQL                        : select a1_0.id,a1_0.admission_date,a1_0.course,a1_0.student_name from admission a1_0
+Hibernate: select a1_0.id,a1_0.admission_date,a1_0.course,a1_0.student_name from admission a1_0
+2026-06-21T16:37:32.129+05:30 DEBUG 5060 --- [io-8080-exec-10] o.s.w.s.v.ContentNegotiatingViewResolver : Selected 'text/html' given [text/html, application/xhtml+xml, image/avif, image/webp, image/apng, application/xml;q=0.9, */*;q=0.8, application/signed-exchange;v=b3;q=0.7]
+2026-06-21T16:37:32.141+05:30 DEBUG 5060 --- [io-8080-exec-10] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-06-21T16:37:35.349+05:30 DEBUG 5060 --- [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : GET "/admissions/apply", parameters={}
+2026-06-21T16:37:35.349+05:30 DEBUG 5060 --- [nio-8080-exec-1] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.college.controller.AdmissionController#applyForm(Model)
+2026-06-21T16:37:35.351+05:30 DEBUG 5060 --- [nio-8080-exec-1] o.s.w.s.v.ContentNegotiatingViewResolver : Selected 'text/html' given [text/html, application/xhtml+xml, image/avif, image/webp, image/apng, application/xml;q=0.9, */*;q=0.8, application/signed-exchange;v=b3;q=0.7]
+2026-06-21T16:37:35.384+05:30 DEBUG 5060 --- [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-06-21T16:38:05.029+05:30 DEBUG 5060 --- [nio-8080-exec-4] o.s.web.servlet.DispatcherServlet        : POST "/admissions/save", parameters={masked}
+2026-06-21T16:38:05.029+05:30 DEBUG 5060 --- [nio-8080-exec-4] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.college.controller.AdmissionController#save(Admission, BindingResult)
+2026-06-21T16:38:05.075+05:30 DEBUG 5060 --- [nio-8080-exec-4] org.hibernate.SQL                        : insert into admission (admission_date,course,student_name) values (?,?,?)
+Hibernate: insert into admission (admission_date,course,student_name) values (?,?,?)
+2026-06-21T16:38:05.078+05:30 DEBUG 5060 --- [nio-8080-exec-4] o.s.web.servlet.view.RedirectView        : View name [redirect:], model {}
+2026-06-21T16:38:05.089+05:30 DEBUG 5060 --- [nio-8080-exec-4] o.s.web.servlet.DispatcherServlet        : Completed 302 FOUND
+2026-06-21T16:38:05.096+05:30 DEBUG 5060 --- [nio-8080-exec-5] o.s.web.servlet.DispatcherServlet        : GET "/admissions/apply?success", parameters={masked}
+2026-06-21T16:38:05.096+05:30 DEBUG 5060 --- [nio-8080-exec-5] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.college.controller.AdmissionController#applyForm(Model)
+2026-06-21T16:38:05.096+05:30 DEBUG 5060 --- [nio-8080-exec-5] o.s.w.s.v.ContentNegotiatingViewResolver : Selected 'text/html' given [text/html, application/xhtml+xml, image/avif, image/webp, image/apng, application/xml;q=0.9, */*;q=0.8, application/signed-exchange;v=b3;q=0.7]
+2026-06-21T16:38:05.126+05:30 DEBUG 5060 --- [nio-8080-exec-5] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-06-21T16:38:11.781+05:30 DEBUG 5060 --- [nio-8080-exec-6] o.s.web.servlet.DispatcherServlet        : GET "/login", parameters={}
+2026-06-21T16:38:11.781+05:30 DEBUG 5060 --- [nio-8080-exec-6] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.college.controller.HomeController#login(Model)
+2026-06-21T16:38:11.781+05:30 DEBUG 5060 --- [nio-8080-exec-6] o.s.w.s.v.ContentNegotiatingViewResolver : Selected 'text/html' given [text/html, application/xhtml+xml, image/avif, image/webp, image/apng, application/xml;q=0.9, */*;q=0.8, application/signed-exchange;v=b3;q=0.7]
+2026-06-21T16:38:11.800+05:30 DEBUG 5060 --- [nio-8080-exec-6] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-06-21T16:38:13.946+05:30 DEBUG 5060 --- [nio-8080-exec-7] org.hibernate.SQL                        : select a1_0.id,a1_0.password,a1_0.role,a1_0.username from admin a1_0 where a1_0.username=?
+Hibernate: select a1_0.id,a1_0.password,a1_0.role,a1_0.username from admin a1_0 where a1_0.username=?
+2026-06-21T16:38:14.179+05:30 DEBUG 5060 --- [nio-8080-exec-8] o.s.web.servlet.DispatcherServlet        : GET "/admin/dashboard", parameters={}
+2026-06-21T16:38:14.179+05:30 DEBUG 5060 --- [nio-8080-exec-8] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.college.controller.AdminController#dashboard()
+2026-06-21T16:38:14.179+05:30 DEBUG 5060 --- [nio-8080-exec-8] o.s.w.s.v.ContentNegotiatingViewResolver : Selected 'text/html' given [text/html, application/xhtml+xml, image/avif, image/webp, image/apng, application/xml;q=0.9, */*;q=0.8, application/signed-exchange;v=b3;q=0.7]
+2026-06-21T16:38:14.199+05:30 DEBUG 5060 --- [nio-8080-exec-8] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-06-21T16:38:20.636+05:30 DEBUG 5060 --- [nio-8080-exec-9] o.s.web.servlet.DispatcherServlet        : GET "/students", parameters={}
+2026-06-21T16:38:20.637+05:30 DEBUG 5060 --- [nio-8080-exec-9] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.college.controller.StudentController#list(Model)
+2026-06-21T16:38:20.642+05:30 DEBUG 5060 --- [nio-8080-exec-9] org.hibernate.SQL                        : select s1_0.id,s1_0.dob,s1_0.email,s1_0.first_name,s1_0.last_name,s1_0.phone from student s1_0
+Hibernate: select s1_0.id,s1_0.dob,s1_0.email,s1_0.first_name,s1_0.last_name,s1_0.phone from student s1_0
+2026-06-21T16:38:20.650+05:30 DEBUG 5060 --- [nio-8080-exec-9] o.s.w.s.v.ContentNegotiatingViewResolver : Selected 'text/html' given [text/html, application/xhtml+xml, image/avif, image/webp, image/apng, application/xml;q=0.9, */*;q=0.8, application/signed-exchange;v=b3;q=0.7]
+2026-06-21T16:38:20.697+05:30 DEBUG 5060 --- [nio-8080-exec-9] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-06-21T16:38:36.203+05:30 DEBUG 5060 --- [io-8080-exec-10] o.s.web.servlet.DispatcherServlet        : GET "/admissions", parameters={}
+2026-06-21T16:38:36.203+05:30 DEBUG 5060 --- [io-8080-exec-10] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.college.controller.AdmissionController#admissions(Model)
+2026-06-21T16:38:36.209+05:30 DEBUG 5060 --- [io-8080-exec-10] org.hibernate.SQL                        : select a1_0.id,a1_0.admission_date,a1_0.course,a1_0.student_name from admission a1_0
+Hibernate: select a1_0.id,a1_0.admission_date,a1_0.course,a1_0.student_name from admission a1_0
+2026-06-21T16:38:36.216+05:30 DEBUG 5060 --- [io-8080-exec-10] o.s.w.s.v.ContentNegotiatingViewResolver : Selected 'text/html' given [text/html, application/xhtml+xml, image/avif, image/webp, image/apng, application/xml;q=0.9, */*;q=0.8, application/signed-exchange;v=b3;q=0.7]
+2026-06-21T16:38:36.240+05:30 DEBUG 5060 --- [io-8080-exec-10] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-06-21T16:38:40.144+05:30 DEBUG 5060 --- [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : GET "/login", parameters={}
+2026-06-21T16:38:40.145+05:30 DEBUG 5060 --- [nio-8080-exec-1] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.college.controller.HomeController#login(Model)
+2026-06-21T16:38:40.148+05:30 DEBUG 5060 --- [nio-8080-exec-1] o.s.w.s.v.ContentNegotiatingViewResolver : Selected 'text/html' given [text/html, application/xhtml+xml, image/avif, image/webp, image/apng, application/xml;q=0.9, */*;q=0.8, application/signed-exchange;v=b3;q=0.7]
+2026-06-21T16:38:40.181+05:30 DEBUG 5060 --- [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-06-21T16:38:42.993+05:30 DEBUG 5060 --- [nio-8080-exec-3] org.hibernate.SQL                        : select a1_0.id,a1_0.password,a1_0.role,a1_0.username from admin a1_0 where a1_0.username=?
+Hibernate: select a1_0.id,a1_0.password,a1_0.role,a1_0.username from admin a1_0 where a1_0.username=?
+2026-06-21T16:38:43.370+05:30 DEBUG 5060 --- [nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : GET "/admin/dashboard", parameters={}
+2026-06-21T16:38:43.370+05:30 DEBUG 5060 --- [nio-8080-exec-2] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.college.controller.AdminController#dashboard()
+2026-06-21T16:38:43.372+05:30 DEBUG 5060 --- [nio-8080-exec-2] o.s.w.s.v.ContentNegotiatingViewResolver : Selected 'text/html' given [text/html, application/xhtml+xml, image/avif, image/webp, image/apng, application/xml;q=0.9, */*;q=0.8, application/signed-exchange;v=b3;q=0.7]
+2026-06-21T16:38:43.401+05:30 DEBUG 5060 --- [nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-06-21T16:38:51.883+05:30 DEBUG 5060 --- [nio-8080-exec-4] o.s.web.servlet.DispatcherServlet        : GET "/students", parameters={}
+2026-06-21T16:38:51.883+05:30 DEBUG 5060 --- [nio-8080-exec-4] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.college.controller.StudentController#list(Model)
+2026-06-21T16:38:51.888+05:30 DEBUG 5060 --- [nio-8080-exec-4] org.hibernate.SQL                        : select s1_0.id,s1_0.dob,s1_0.email,s1_0.first_name,s1_0.last_name,s1_0.phone from student s1_0
+Hibernate: select s1_0.id,s1_0.dob,s1_0.email,s1_0.first_name,s1_0.last_name,s1_0.phone from student s1_0
+2026-06-21T16:38:51.892+05:30 DEBUG 5060 --- [nio-8080-exec-4] o.s.w.s.v.ContentNegotiatingViewResolver : Selected 'text/html' given [text/html, application/xhtml+xml, image/avif, image/webp, image/apng, application/xml;q=0.9, */*;q=0.8, application/signed-exchange;v=b3;q=0.7]
+2026-06-21T16:38:51.902+05:30 DEBUG 5060 --- [nio-8080-exec-4] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-06-21T16:38:58.396+05:30 DEBUG 5060 --- [nio-8080-exec-5] o.s.web.servlet.DispatcherServlet        : GET "/students/add", parameters={}
+2026-06-21T16:38:58.396+05:30 DEBUG 5060 --- [nio-8080-exec-5] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.college.controller.StudentController#addForm(Model)
+2026-06-21T16:38:58.399+05:30 DEBUG 5060 --- [nio-8080-exec-5] o.s.w.s.v.ContentNegotiatingViewResolver : Selected 'text/html' given [text/html, application/xhtml+xml, image/avif, image/webp, image/apng, application/xml;q=0.9, */*;q=0.8, application/signed-exchange;v=b3;q=0.7]
+2026-06-21T16:38:58.428+05:30 DEBUG 5060 --- [nio-8080-exec-5] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-06-21T16:39:28.579+05:30 DEBUG 5060 --- [nio-8080-exec-7] o.s.web.servlet.DispatcherServlet        : POST "/students/save", parameters={masked}
+2026-06-21T16:39:28.580+05:30 DEBUG 5060 --- [nio-8080-exec-7] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.college.controller.StudentController#save(Student, BindingResult)
+2026-06-21T16:39:28.626+05:30 DEBUG 5060 --- [nio-8080-exec-7] org.hibernate.SQL                        : insert into student (dob,email,first_name,last_name,phone) values (?,?,?,?,?)
+Hibernate: insert into student (dob,email,first_name,last_name,phone) values (?,?,?,?,?)
+2026-06-21T16:39:28.642+05:30 DEBUG 5060 --- [nio-8080-exec-7] o.s.web.servlet.view.RedirectView        : View name [redirect:], model {}
+2026-06-21T16:39:28.643+05:30 DEBUG 5060 --- [nio-8080-exec-7] o.s.web.servlet.DispatcherServlet        : Completed 302 FOUND
+2026-06-21T16:39:28.644+05:30 DEBUG 5060 --- [nio-8080-exec-8] o.s.web.servlet.DispatcherServlet        : GET "/students?saved", parameters={masked}
+2026-06-21T16:39:28.644+05:30 DEBUG 5060 --- [nio-8080-exec-8] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.college.controller.StudentController#list(Model)
+2026-06-21T16:39:28.654+05:30 DEBUG 5060 --- [nio-8080-exec-8] org.hibernate.SQL                        : select s1_0.id,s1_0.dob,s1_0.email,s1_0.first_name,s1_0.last_name,s1_0.phone from student s1_0
+Hibernate: select s1_0.id,s1_0.dob,s1_0.email,s1_0.first_name,s1_0.last_name,s1_0.phone from student s1_0
+2026-06-21T16:39:28.661+05:30 DEBUG 5060 --- [nio-8080-exec-8] o.s.w.s.v.ContentNegotiatingViewResolver : Selected 'text/html' given [text/html, application/xhtml+xml, image/avif, image/webp, image/apng, application/xml;q=0.9, */*;q=0.8, application/signed-exchange;v=b3;q=0.7]
+2026-06-21T16:39:28.686+05:30 DEBUG 5060 --- [nio-8080-exec-8] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-06-21T16:39:42.473+05:30 DEBUG 5060 --- [nio-8080-exec-9] o.s.web.servlet.DispatcherServlet        : GET "/login", parameters={}
+2026-06-21T16:39:42.473+05:30 DEBUG 5060 --- [nio-8080-exec-9] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.college.controller.HomeController#login(Model)
+2026-06-21T16:39:42.479+05:30 DEBUG 5060 --- [nio-8080-exec-9] o.s.w.s.v.ContentNegotiatingViewResolver : Selected 'text/html' given [text/html, application/xhtml+xml, image/avif, image/webp, image/apng, application/xml;q=0.9, */*;q=0.8, application/signed-exchange;v=b3;q=0.7]
+2026-06-21T16:39:42.516+05:30 DEBUG 5060 --- [nio-8080-exec-9] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-06-21T16:39:46.012+05:30 DEBUG 5060 --- [io-8080-exec-10] org.hibernate.SQL                        : select a1_0.id,a1_0.password,a1_0.role,a1_0.username from admin a1_0 where a1_0.username=?
+Hibernate: select a1_0.id,a1_0.password,a1_0.role,a1_0.username from admin a1_0 where a1_0.username=?
+2026-06-21T16:39:46.291+05:30 DEBUG 5060 --- [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : GET "/admin/dashboard", parameters={}
+2026-06-21T16:39:46.291+05:30 DEBUG 5060 --- [nio-8080-exec-1] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.college.controller.AdminController#dashboard()
+2026-06-21T16:39:46.291+05:30 DEBUG 5060 --- [nio-8080-exec-1] o.s.w.s.v.ContentNegotiatingViewResolver : Selected 'text/html' given [text/html, application/xhtml+xml, image/avif, image/webp, image/apng, application/xml;q=0.9, */*;q=0.8, application/signed-exchange;v=b3;q=0.7]
+2026-06-21T16:39:46.310+05:30 DEBUG 5060 --- [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-06-21T16:39:51.687+05:30 DEBUG 5060 --- [nio-8080-exec-3] o.s.web.servlet.DispatcherServlet        : GET "/students", parameters={}
+2026-06-21T16:39:51.687+05:30 DEBUG 5060 --- [nio-8080-exec-3] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.college.controller.StudentController#list(Model)
+2026-06-21T16:39:51.702+05:30 DEBUG 5060 --- [nio-8080-exec-3] org.hibernate.SQL                        : select s1_0.id,s1_0.dob,s1_0.email,s1_0.first_name,s1_0.last_name,s1_0.phone from student s1_0
+Hibernate: select s1_0.id,s1_0.dob,s1_0.email,s1_0.first_name,s1_0.last_name,s1_0.phone from student s1_0
+2026-06-21T16:39:51.706+05:30 DEBUG 5060 --- [nio-8080-exec-3] o.s.w.s.v.ContentNegotiatingViewResolver : Selected 'text/html' given [text/html, application/xhtml+xml, image/avif, image/webp, image/apng, application/xml;q=0.9, */*;q=0.8, application/signed-exchange;v=b3;q=0.7]
+2026-06-21T16:39:51.722+05:30 DEBUG 5060 --- [nio-8080-exec-3] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-06-21T16:40:00.261+05:30 DEBUG 5060 --- [nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : GET "/admissions", parameters={}
+2026-06-21T16:40:00.261+05:30 DEBUG 5060 --- [nio-8080-exec-2] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.college.controller.AdmissionController#admissions(Model)
+2026-06-21T16:40:00.268+05:30 DEBUG 5060 --- [nio-8080-exec-2] org.hibernate.SQL                        : select a1_0.id,a1_0.admission_date,a1_0.course,a1_0.student_name from admission a1_0
+Hibernate: select a1_0.id,a1_0.admission_date,a1_0.course,a1_0.student_name from admission a1_0
+2026-06-21T16:40:00.275+05:30 DEBUG 5060 --- [nio-8080-exec-2] o.s.w.s.v.ContentNegotiatingViewResolver : Selected 'text/html' given [text/html, application/xhtml+xml, image/avif, image/webp, image/apng, application/xml;q=0.9, */*;q=0.8, application/signed-exchange;v=b3;q=0.7]
+2026-06-21T16:40:00.292+05:30 DEBUG 5060 --- [nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-06-21T16:40:01.642+05:30 DEBUG 5060 --- [nio-8080-exec-4] o.s.web.servlet.DispatcherServlet        : GET "/admissions", parameters={}
+2026-06-21T16:40:01.642+05:30 DEBUG 5060 --- [nio-8080-exec-4] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.college.controller.AdmissionController#admissions(Model)
+2026-06-21T16:40:01.652+05:30 DEBUG 5060 --- [nio-8080-exec-4] org.hibernate.SQL                        : select a1_0.id,a1_0.admission_date,a1_0.course,a1_0.student_name from admission a1_0
+Hibernate: select a1_0.id,a1_0.admission_date,a1_0.course,a1_0.student_name from admission a1_0
+2026-06-21T16:40:01.660+05:30 DEBUG 5060 --- [nio-8080-exec-4] o.s.w.s.v.ContentNegotiatingViewResolver : Selected 'text/html' given [text/html, application/xhtml+xml, image/avif, image/webp, image/apng, application/xml;q=0.9, */*;q=0.8, application/signed-exchange;v=b3;q=0.7]
+2026-06-21T16:40:01.689+05:30 DEBUG 5060 --- [nio-8080-exec-4] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-06-21T16:40:04.567+05:30 DEBUG 5060 --- [nio-8080-exec-5] o.s.web.servlet.DispatcherServlet        : GET "/admissions/apply", parameters={}
+2026-06-21T16:40:04.567+05:30 DEBUG 5060 --- [nio-8080-exec-5] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.college.controller.AdmissionController#applyForm(Model)
+2026-06-21T16:40:04.581+05:30 DEBUG 5060 --- [nio-8080-exec-5] o.s.w.s.v.ContentNegotiatingViewResolver : Selected 'text/html' given [text/html, application/xhtml+xml, image/avif, image/webp, image/apng, application/xml;q=0.9, */*;q=0.8, application/signed-exchange;v=b3;q=0.7]
+2026-06-21T16:40:04.600+05:30 DEBUG 5060 --- [nio-8080-exec-5] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-06-21T16:41:04.895+05:30 DEBUG 5060 --- [nio-8080-exec-7] o.s.web.servlet.DispatcherServlet        : POST "/admissions/save", parameters={masked}
+2026-06-21T16:41:04.898+05:30 DEBUG 5060 --- [nio-8080-exec-7] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.college.controller.AdmissionController#save(Admission, BindingResult)
+2026-06-21T16:41:04.902+05:30 DEBUG 5060 --- [nio-8080-exec-7] org.hibernate.SQL                        : insert into admission (admission_date,course,student_name) values (?,?,?)
+Hibernate: insert into admission (admission_date,course,student_name) values (?,?,?)
+2026-06-21T16:41:04.910+05:30 DEBUG 5060 --- [nio-8080-exec-7] o.s.web.servlet.view.RedirectView        : View name [redirect:], model {}
+2026-06-21T16:41:04.910+05:30 DEBUG 5060 --- [nio-8080-exec-7] o.s.web.servlet.DispatcherServlet        : Completed 302 FOUND
+2026-06-21T16:41:04.926+05:30 DEBUG 5060 --- [nio-8080-exec-8] o.s.web.servlet.DispatcherServlet        : GET "/admissions/apply?success", parameters={masked}
+2026-06-21T16:41:04.926+05:30 DEBUG 5060 --- [nio-8080-exec-8] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.college.controller.AdmissionController#applyForm(Model)
+2026-06-21T16:41:04.926+05:30 DEBUG 5060 --- [nio-8080-exec-8] o.s.w.s.v.ContentNegotiatingViewResolver : Selected 'text/html' given [text/html, application/xhtml+xml, image/avif, image/webp, image/apng, application/xml;q=0.9, */*;q=0.8, application/signed-exchange;v=b3;q=0.7]
+2026-06-21T16:41:04.948+05:30 DEBUG 5060 --- [nio-8080-exec-8] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-06-21T16:41:07.758+05:30 DEBUG 5060 --- [nio-8080-exec-9] o.s.web.servlet.DispatcherServlet        : GET "/login", parameters={}
+2026-06-21T16:41:07.758+05:30 DEBUG 5060 --- [nio-8080-exec-9] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.college.controller.HomeController#login(Model)
+2026-06-21T16:41:07.758+05:30 DEBUG 5060 --- [nio-8080-exec-9] o.s.w.s.v.ContentNegotiatingViewResolver : Selected 'text/html' given [text/html, application/xhtml+xml, image/avif, image/webp, image/apng, application/xml;q=0.9, */*;q=0.8, application/signed-exchange;v=b3;q=0.7]
+2026-06-21T16:41:07.806+05:30 DEBUG 5060 --- [nio-8080-exec-9] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-06-21T16:41:10.122+05:30 DEBUG 5060 --- [io-8080-exec-10] org.hibernate.SQL                        : select a1_0.id,a1_0.password,a1_0.role,a1_0.username from admin a1_0 where a1_0.username=?
+Hibernate: select a1_0.id,a1_0.password,a1_0.role,a1_0.username from admin a1_0 where a1_0.username=?
+2026-06-21T16:41:10.542+05:30 DEBUG 5060 --- [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : GET "/admin/dashboard", parameters={}
+2026-06-21T16:41:10.542+05:30 DEBUG 5060 --- [nio-8080-exec-1] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.college.controller.AdminController#dashboard()
+2026-06-21T16:41:10.544+05:30 DEBUG 5060 --- [nio-8080-exec-1] o.s.w.s.v.ContentNegotiatingViewResolver : Selected 'text/html' given [text/html, application/xhtml+xml, image/avif, image/webp, image/apng, application/xml;q=0.9, */*;q=0.8, application/signed-exchange;v=b3;q=0.7]
+2026-06-21T16:41:10.560+05:30 DEBUG 5060 --- [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-06-21T16:41:16.284+05:30 DEBUG 5060 --- [nio-8080-exec-3] o.s.web.servlet.DispatcherServlet        : GET "/admin/notices", parameters={}
+2026-06-21T16:41:16.285+05:30 DEBUG 5060 --- [nio-8080-exec-3] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.college.controller.NoticeController#list(Model)
+2026-06-21T16:41:16.289+05:30 DEBUG 5060 --- [nio-8080-exec-3] org.hibernate.SQL                        : select n1_0.id,n1_0.content,n1_0.date,n1_0.title from notice n1_0 order by n1_0.date desc
+Hibernate: select n1_0.id,n1_0.content,n1_0.date,n1_0.title from notice n1_0 order by n1_0.date desc
+2026-06-21T16:41:16.302+05:30 DEBUG 5060 --- [nio-8080-exec-3] o.s.w.s.v.ContentNegotiatingViewResolver : Selected 'text/html' given [text/html, application/xhtml+xml, image/avif, image/webp, image/apng, application/xml;q=0.9, */*;q=0.8, application/signed-exchange;v=b3;q=0.7]
+2026-06-21T16:41:16.320+05:30 DEBUG 5060 --- [nio-8080-exec-3] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-06-21T16:41:23.649+05:30 DEBUG 5060 --- [nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : GET "/admin/messages", parameters={}
+2026-06-21T16:41:23.649+05:30 DEBUG 5060 --- [nio-8080-exec-2] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.college.controller.AdminMessageController#list(Model)
+2026-06-21T16:41:23.655+05:30 DEBUG 5060 --- [nio-8080-exec-2] org.hibernate.SQL                        : select cm1_0.id,cm1_0.email,cm1_0.message,cm1_0.name,cm1_0.sent_at from contact_message cm1_0 order by cm1_0.sent_at desc
+Hibernate: select cm1_0.id,cm1_0.email,cm1_0.message,cm1_0.name,cm1_0.sent_at from contact_message cm1_0 order by cm1_0.sent_at desc
+2026-06-21T16:41:23.657+05:30 DEBUG 5060 --- [nio-8080-exec-2] o.s.w.s.v.ContentNegotiatingViewResolver : Selected 'text/html' given [text/html, application/xhtml+xml, image/avif, image/webp, image/apng, application/xml;q=0.9, */*;q=0.8, application/signed-exchange;v=b3;q=0.7]
+2026-06-21T16:41:23.682+05:30 DEBUG 5060 --- [nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-06-21T16:41:40.933+05:30 DEBUG 5060 --- [nio-8080-exec-4] o.s.web.servlet.DispatcherServlet        : POST "/admin/messages/delete/6", parameters={masked}
+2026-06-21T16:41:40.934+05:30 DEBUG 5060 --- [nio-8080-exec-4] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.college.controller.AdminMessageController#delete(Long)
+2026-06-21T16:41:40.941+05:30 DEBUG 5060 --- [nio-8080-exec-4] org.hibernate.SQL                        : select cm1_0.id,cm1_0.email,cm1_0.message,cm1_0.name,cm1_0.sent_at from contact_message cm1_0 where cm1_0.id=?
+Hibernate: select cm1_0.id,cm1_0.email,cm1_0.message,cm1_0.name,cm1_0.sent_at from contact_message cm1_0 where cm1_0.id=?
+2026-06-21T16:41:40.954+05:30 DEBUG 5060 --- [nio-8080-exec-4] org.hibernate.SQL                        : delete from contact_message where id=?
+Hibernate: delete from contact_message where id=?
+2026-06-21T16:41:40.974+05:30 DEBUG 5060 --- [nio-8080-exec-4] o.s.web.servlet.view.RedirectView        : View name [redirect:], model {}
+2026-06-21T16:41:40.974+05:30 DEBUG 5060 --- [nio-8080-exec-4] o.s.web.servlet.DispatcherServlet        : Completed 302 FOUND
+2026-06-21T16:41:40.984+05:30 DEBUG 5060 --- [nio-8080-exec-5] o.s.web.servlet.DispatcherServlet        : GET "/admin/messages?deleted", parameters={masked}
+2026-06-21T16:41:40.984+05:30 DEBUG 5060 --- [nio-8080-exec-5] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.college.controller.AdminMessageController#list(Model)
+2026-06-21T16:41:40.989+05:30 DEBUG 5060 --- [nio-8080-exec-5] org.hibernate.SQL                        : select cm1_0.id,cm1_0.email,cm1_0.message,cm1_0.name,cm1_0.sent_at from contact_message cm1_0 order by cm1_0.sent_at desc
+Hibernate: select cm1_0.id,cm1_0.email,cm1_0.message,cm1_0.name,cm1_0.sent_at from contact_message cm1_0 order by cm1_0.sent_at desc
+2026-06-21T16:41:40.994+05:30 DEBUG 5060 --- [nio-8080-exec-5] o.s.w.s.v.ContentNegotiatingViewResolver : Selected 'text/html' given [text/html, application/xhtml+xml, image/avif, image/webp, image/apng, application/xml;q=0.9, */*;q=0.8, application/signed-exchange;v=b3;q=0.7]
+2026-06-21T16:41:41.014+05:30 DEBUG 5060 --- [nio-8080-exec-5] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-06-21T16:41:47.907+05:30 DEBUG 5060 --- [nio-8080-exec-6] o.s.web.servlet.DispatcherServlet        : GET "/contact", parameters={}
+2026-06-21T16:41:47.907+05:30 DEBUG 5060 --- [nio-8080-exec-6] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.college.controller.ContactController#contactForm(Model)
+2026-06-21T16:41:47.907+05:30 DEBUG 5060 --- [nio-8080-exec-6] o.s.w.s.v.ContentNegotiatingViewResolver : Selected 'text/html' given [text/html, application/xhtml+xml, image/avif, image/webp, image/apng, application/xml;q=0.9, */*;q=0.8, application/signed-exchange;v=b3;q=0.7]
+2026-06-21T16:41:47.934+05:30 DEBUG 5060 --- [nio-8080-exec-6] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-06-21T16:42:33.423+05:30 DEBUG 5060 --- [nio-8080-exec-8] o.s.web.servlet.DispatcherServlet        : POST "/contact/send", parameters={masked}
+2026-06-21T16:42:33.423+05:30 DEBUG 5060 --- [nio-8080-exec-8] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.college.controller.ContactController#send(ContactMessage, BindingResult)
+2026-06-21T16:42:33.423+05:30 DEBUG 5060 --- [nio-8080-exec-8] o.s.web.method.HandlerMethod             : Could not resolve parameter [0] in public java.lang.String com.college.controller.ContactController.send(com.college.model.ContactMessage,org.springframework.validation.BindingResult): Failed to convert value of type 'java.lang.String' to required type 'com.college.model.ContactMessage'; Failed to convert from type [java.lang.String] to type [java.lang.Long] for value [school is very nice
+]
+2026-06-21T16:42:33.423+05:30  WARN 5060 --- [nio-8080-exec-8] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.beans.TypeMismatchException: Failed to convert value of type 'java.lang.String' to required type 'com.college.model.ContactMessage'; Failed to convert from type [java.lang.String] to type [java.lang.Long] for value [school is very nice<EOL><EOL>]]
+2026-06-21T16:42:33.423+05:30 DEBUG 5060 --- [nio-8080-exec-8] o.s.web.servlet.DispatcherServlet        : Completed 400 BAD_REQUEST
+2026-06-21T16:42:33.430+05:30 DEBUG 5060 --- [nio-8080-exec-8] o.s.web.servlet.DispatcherServlet        : "ERROR" dispatch for POST "/error", parameters={masked}
+2026-06-21T16:42:33.430+05:30 DEBUG 5060 --- [nio-8080-exec-8] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to org.springframework.boot.autoconfigure.web.servlet.error.BasicErrorController#errorHtml(HttpServletRequest, HttpServletResponse)
+2026-06-21T16:42:33.439+05:30 DEBUG 5060 --- [nio-8080-exec-8] o.s.w.s.v.ContentNegotiatingViewResolver : Selected 'text/html' given [text/html, text/html;q=0.8]
+2026-06-21T16:42:33.441+05:30 DEBUG 5060 --- [nio-8080-exec-8] o.s.web.servlet.DispatcherServlet        : Exiting from "ERROR" dispatch, status 400
+2026-06-21T16:42:33.493+05:30 DEBUG 5060 --- [nio-8080-exec-9] o.s.web.servlet.DispatcherServlet        : GET "/favicon.ico", parameters={}
+2026-06-21T16:42:33.495+05:30 DEBUG 5060 --- [nio-8080-exec-9] o.s.w.s.handler.SimpleUrlHandlerMapping  : Mapped to ResourceHttpRequestHandler [classpath [META-INF/resources/], classpath [resources/], classpath [static/], classpath [public/], ServletContext [/]]
+2026-06-21T16:42:33.503+05:30 DEBUG 5060 --- [nio-8080-exec-9] o.s.w.s.r.ResourceHttpRequestHandler     : Resource not found
+2026-06-21T16:42:33.503+05:30 DEBUG 5060 --- [nio-8080-exec-9] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.web.servlet.resource.NoResourceFoundException: No static resource favicon.ico.]
+2026-06-21T16:42:33.503+05:30 DEBUG 5060 --- [nio-8080-exec-9] o.s.web.servlet.DispatcherServlet        : Completed 404 NOT_FOUND
+2026-06-21T16:42:33.505+05:30 DEBUG 5060 --- [nio-8080-exec-9] o.s.web.servlet.DispatcherServlet        : "ERROR" dispatch for GET "/error", parameters={}
+2026-06-21T16:42:33.505+05:30 DEBUG 5060 --- [nio-8080-exec-9] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to org.springframework.boot.autoconfigure.web.servlet.error.BasicErrorController#error(HttpServletRequest)
+2026-06-21T16:42:33.506+05:30 DEBUG 5060 --- [nio-8080-exec-9] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json;q=0.8', given [image/avif, image/webp, image/apng, image/svg+xml, image/*, */*;q=0.8] and supported [application/json, application/*+json]
+2026-06-21T16:42:33.506+05:30 DEBUG 5060 --- [nio-8080-exec-9] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [{timestamp=Sun Jun 21 16:42:33 IST 2026, status=404, error=Not Found, path=/favicon.ico}]
+2026-06-21T16:42:33.508+05:30 DEBUG 5060 --- [nio-8080-exec-9] o.s.web.servlet.DispatcherServlet        : Exiting from "ERROR" dispatch, status 404
+2026-06-21T16:42:47.754+05:30 DEBUG 5060 --- [io-8080-exec-10] o.s.web.servlet.DispatcherServlet        : GET "/placements", parameters={}
+2026-06-21T16:42:47.754+05:30 DEBUG 5060 --- [io-8080-exec-10] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.college.controller.HomeController#placements()
+2026-06-21T16:42:47.754+05:30 DEBUG 5060 --- [io-8080-exec-10] o.s.w.s.v.ContentNegotiatingViewResolver : Selected 'text/html' given [text/html, application/xhtml+xml, image/avif, image/webp, image/apng, application/xml;q=0.9, */*;q=0.8, application/signed-exchange;v=b3;q=0.7]
+2026-06-21T16:42:47.776+05:30 DEBUG 5060 --- [io-8080-exec-10] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-06-21T16:47:24.122+05:30 DEBUG 5060 --- [nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : GET "/login", parameters={}
+2026-06-21T16:47:24.122+05:30 DEBUG 5060 --- [nio-8080-exec-2] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.college.controller.HomeController#login(Model)
+2026-06-21T16:47:24.128+05:30 DEBUG 5060 --- [nio-8080-exec-2] o.s.w.s.v.ContentNegotiatingViewResolver : Selected 'text/html' given [text/html, application/xhtml+xml, image/avif, image/webp, image/apng, application/xml;q=0.9, */*;q=0.8, application/signed-exchange;v=b3;q=0.7]
+2026-06-21T16:47:24.154+05:30 DEBUG 5060 --- [nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-06-21T16:47:28.379+05:30 DEBUG 5060 --- [nio-8080-exec-4] org.hibernate.SQL                        : select a1_0.id,a1_0.password,a1_0.role,a1_0.username from admin a1_0 where a1_0.username=?
+Hibernate: select a1_0.id,a1_0.password,a1_0.role,a1_0.username from admin a1_0 where a1_0.username=?
+2026-06-21T16:47:28.552+05:30 DEBUG 5060 --- [nio-8080-exec-5] o.s.web.servlet.DispatcherServlet        : GET "/admin/dashboard", parameters={}
+2026-06-21T16:47:28.552+05:30 DEBUG 5060 --- [nio-8080-exec-5] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.college.controller.AdminController#dashboard()
+2026-06-21T16:47:28.552+05:30 DEBUG 5060 --- [nio-8080-exec-5] o.s.w.s.v.ContentNegotiatingViewResolver : Selected 'text/html' given [text/html, application/xhtml+xml, image/avif, image/webp, image/apng, application/xml;q=0.9, */*;q=0.8, application/signed-exchange;v=b3;q=0.7]
+2026-06-21T16:47:28.564+05:30 DEBUG 5060 --- [nio-8080-exec-5] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-06-21T16:47:33.187+05:30 DEBUG 5060 --- [nio-8080-exec-6] o.s.web.servlet.DispatcherServlet        : GET "/admin/messages", parameters={}
+2026-06-21T16:47:33.194+05:30 DEBUG 5060 --- [nio-8080-exec-6] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.college.controller.AdminMessageController#list(Model)
+2026-06-21T16:47:33.202+05:30 DEBUG 5060 --- [nio-8080-exec-6] org.hibernate.SQL                        : select cm1_0.id,cm1_0.email,cm1_0.message,cm1_0.name,cm1_0.sent_at from contact_message cm1_0 order by cm1_0.sent_at desc
+Hibernate: select cm1_0.id,cm1_0.email,cm1_0.message,cm1_0.name,cm1_0.sent_at from contact_message cm1_0 order by cm1_0.sent_at desc
+2026-06-21T16:47:33.223+05:30 DEBUG 5060 --- [nio-8080-exec-6] o.s.w.s.v.ContentNegotiatingViewResolver : Selected 'text/html' given [text/html, application/xhtml+xml, image/avif, image/webp, image/apng, application/xml;q=0.9, */*;q=0.8, application/signed-exchange;v=b3;q=0.7]
+2026-06-21T16:47:33.262+05:30 DEBUG 5060 --- [nio-8080-exec-6] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-06-21T16:47:47.396+05:30 DEBUG 5060 --- [nio-8080-exec-7] o.s.web.servlet.DispatcherServlet        : GET "/contact", parameters={}
+2026-06-21T16:47:47.397+05:30 DEBUG 5060 --- [nio-8080-exec-7] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.college.controller.ContactController#contactForm(Model)
+2026-06-21T16:47:47.398+05:30 DEBUG 5060 --- [nio-8080-exec-7] o.s.w.s.v.ContentNegotiatingViewResolver : Selected 'text/html' given [text/html, application/xhtml+xml, image/avif, image/webp, image/apng, application/xml;q=0.9, */*;q=0.8, application/signed-exchange;v=b3;q=0.7]
+2026-06-21T16:47:47.416+05:30 DEBUG 5060 --- [nio-8080-exec-7] o.s.web.servlet.DispatcherServlet        : Completed 200 OK

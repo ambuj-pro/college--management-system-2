@@ -1,0 +1,156 @@
+﻿<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{fragments/header :: siteHead('Gallery')}"></head>
+<body>
+<header th:replace="~{fragments/header :: siteNav('gallery')}"></header>
+
+<main>
+  <section class="page-banner py-5">
+    <div class="container text-center py-4">
+      <h1 class="fw-bold">Gallery</h1>
+      <p class="lead mb-0">Photos from Little Flower Children School campus, programs, and activities.</p>
+    </div>
+  </section>
+
+  <section class="container py-5">
+    <div class="text-center mb-4">
+      <h2 class="section-title fw-bold">School Photos</h2>
+      <p class="text-muted mb-0">Real views from LFCS campus and school events.</p>
+    </div>
+
+    <div class="row g-4">
+      <div class="col-sm-6 col-lg-4">
+        <div class="card h-100 hover-zoom overflow-hidden">
+          <img class="gallery-img w-100" th:src="@{/images/site/school-modern-campus.png}" src="/images/site/school-modern-campus.png" alt="Modern school campus">
+          <div class="card-body">
+            <h5>Modern Green Campus</h5>
+            <p class="text-muted mb-0">A clean, green, and welcoming campus view.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-4">
+        <div class="card h-100 hover-zoom overflow-hidden">
+          <img class="gallery-img w-100" th:src="@{/images/site/school-playground-football.png}" src="/images/site/school-playground-football.png" alt="Children playing football">
+          <div class="card-body">
+            <h5>Playground Activities</h5>
+            <p class="text-muted mb-0">Children learning teamwork through games.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-4">
+        <div class="card h-100 hover-zoom overflow-hidden">
+          <img class="gallery-img w-100" th:src="@{/images/site/school-hockey-field.png}" src="/images/site/school-hockey-field.png" alt="School hockey field">
+          <div class="card-body">
+            <h5>Hockey Field</h5>
+            <p class="text-muted mb-0">Sports practice for discipline and confidence.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-4">
+        <div class="card h-100 hover-zoom overflow-hidden">
+          <img class="gallery-img w-100" th:src="@{/images/site/school-library.png}" src="/images/site/school-library.png" alt="School library">
+          <div class="card-body">
+            <h5>Library Room</h5>
+            <p class="text-muted mb-0">Reading, writing, and quiet study support.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-4">
+        <div class="card h-100 hover-zoom overflow-hidden">
+          <img class="gallery-img w-100" th:src="@{/images/site/school-garden-play-area.png}" src="/images/site/school-garden-play-area.png" alt="School garden play area">
+          <div class="card-body">
+            <h5>Garden Play Area</h5>
+            <p class="text-muted mb-0">Safe play space with a green campus feel.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-4">
+        <div class="card h-100 hover-zoom overflow-hidden">
+          <img class="gallery-img w-100 gallery-img-top" th:src="@{/images/site/admission-open.jpeg}" src="/images/site/admission-open.jpeg" alt="Admission open">
+          <div class="card-body">
+            <h5>Admission Open</h5>
+            <p class="text-muted mb-0">Admission open for session 2026-2027.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-4">
+        <div class="card h-100 hover-zoom overflow-hidden">
+          <img class="gallery-img w-100" th:src="@{/images/site/campus-main.jpeg}" src="/images/site/campus-main.jpeg" alt="Main campus">
+          <div class="card-body">
+            <h5>Main Campus</h5>
+            <p class="text-muted mb-0">School building and campus view.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-4">
+        <div class="card h-100 hover-zoom overflow-hidden">
+          <img class="gallery-img w-100" th:src="@{/images/site/staff-republic-day.png}" src="/images/site/staff-republic-day.png" alt="Republic day staff group">
+          <div class="card-body">
+            <h5>School Event</h5>
+            <p class="text-muted mb-0">Staff and school community celebration.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-4">
+        <div class="card h-100 hover-zoom overflow-hidden">
+          <img class="gallery-img w-100" th:src="@{/images/site/faculty-program.png}" src="/images/site/faculty-program.png" alt="Faculty program">
+          <div class="card-body">
+            <h5>Faculty Program</h5>
+            <p class="text-muted mb-0">Teachers and guests during a school program.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-4">
+        <div class="card h-100 hover-zoom overflow-hidden">
+          <img class="gallery-img w-100" th:src="@{/images/site/campus-side.jpeg}" src="/images/site/campus-side.jpeg" alt="Campus side view">
+          <div class="card-body">
+            <h5>Green Campus</h5>
+            <p class="text-muted mb-0">Campus side view with greenery and school building.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-4">
+        <div class="card h-100 hover-zoom overflow-hidden">
+          <img class="gallery-img w-100 gallery-img-top" th:src="@{/images/site/school-entrance.jpeg}" src="/images/site/school-entrance.jpeg" alt="School entrance">
+          <div class="card-body">
+            <h5>School Entrance</h5>
+            <p class="text-muted mb-0">Entrance and admission information view.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-4">
+        <div class="card h-100 hover-zoom overflow-hidden">
+          <img class="gallery-img w-100" th:src="@{/images/site/campus-collage.png}" src="/images/site/campus-collage.png" alt="Campus collage">
+          <div class="card-body">
+            <h5>Campus Facilities</h5>
+            <p class="text-muted mb-0">Administrative block, principal, and main campus.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="container pb-5" th:if="${!#lists.isEmpty(items)}">
+    <div class="text-center mb-4">
+      <h2 class="section-title fw-bold">More Gallery Items</h2>
+      <p class="text-muted mb-0">Photos uploaded from the admin panel.</p>
+    </div>
+
+    <div class="row g-4">
+      <div class="col-sm-6 col-lg-4" th:each="item : ${items}">
+        <div class="card h-100 hover-zoom overflow-hidden">
+          <img class="gallery-img w-100" th:src="${item.url}" src="/images/site/campus-main.jpeg" th:alt="${item.title}">
+          <div class="card-body">
+            <h5 th:text="${item.title}">Gallery title</h5>
+            <p class="text-muted mb-0" th:text="${item.type}">photo</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer th:replace="~{fragments/footer :: siteFooter}"></footer>
+<th:block th:replace="~{fragments/footer :: siteScripts}"></th:block>
+</body>
+</html>

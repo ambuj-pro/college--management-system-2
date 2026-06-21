@@ -1,0 +1,99 @@
+﻿<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{fragments/header :: siteHead('Gallery Form')}"></head>
+<body>
+<header th:replace="~{fragments/header :: siteNav('gallery')}"></header>
+
+<main>
+  <section class="page-banner py-5">
+    <div class="container text-center py-4">
+      <h1 class="fw-bold">Add Gallery Item</h1>
+      <p class="lead mb-0">Upload school photos or save video links for the gallery.</p>
+    </div>
+  </section>
+
+  <section class="admin-workspace container py-5">
+    <div class="form-visual-header form-visual-gallery mb-4">
+      <div>
+        <span class="badge badge-accent mb-3">Gallery Upload</span>
+        <h2>Save Photo Or Video</h2>
+        <p>Upload a school image, or paste an external video/photo URL and keep the gallery fresh.</p>
+      </div>
+      <img th:src="@{/images/site/campus-side.jpeg}" src="/images/site/campus-side.jpeg" alt="Gallery upload">
+    </div>
+
+    <div class="row g-4 justify-content-center align-items-stretch">
+      <div class="col-lg-4">
+        <div class="gallery-form-aside h-100">
+          <i class="bi bi-images"></i>
+          <h2 class="h4 mt-3">Gallery Details</h2>
+          <p>Add a clear title and choose media type before uploading.</p>
+          <ul class="list-unstyled mb-0">
+            <li><i class="bi bi-check-circle-fill me-2"></i>Use short title</li>
+            <li><i class="bi bi-check-circle-fill me-2"></i>Choose photo or video</li>
+            <li><i class="bi bi-check-circle-fill me-2"></i>Upload file or add URL</li>
+          </ul>
+        </div>
+      </div>
+      <div class="col-lg-8">
+        <div class="card management-form-card h-100">
+          <div class="card-body p-4">
+            <div class="alert alert-danger" th:if="${uploadError}" th:text="${uploadError}"></div>
+            <form th:action="@{/admin/gallery/save-file}" th:object="${item}" method="post" enctype="multipart/form-data">
+              <input type="hidden" th:name="${_csrf.parameterName}" th:value="${_csrf.token}">
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label for="title" class="form-label">Title</label>
+                  <div class="input-icon-wrap">
+                    <i class="bi bi-type"></i>
+                    <input id="title" class="form-control" th:classappend="${#fields.hasErrors('title')} ? ' is-invalid' : ''" th:field="*{title}" placeholder="Example: Annual Function" required>
+                  </div>
+                  <div class="invalid-feedback d-block" th:if="${#fields.hasErrors('title')}" th:errors="*{title}"></div>
+                </div>
+                <div class="col-md-6">
+                  <label for="type" class="form-label">Type</label>
+                  <div class="input-icon-wrap">
+                    <i class="bi bi-collection-play"></i>
+                    <select id="type" class="form-select" th:classappend="${#fields.hasErrors('type')} ? ' is-invalid' : ''" th:field="*{type}">
+                      <option value="photo">Photo</option>
+                      <option value="video">Video</option>
+                    </select>
+                  </div>
+                  <div class="invalid-feedback d-block" th:if="${#fields.hasErrors('type')}" th:errors="*{type}"></div>
+                </div>
+                <div class="col-md-6">
+                  <label for="uploadedAt" class="form-label">Upload Date</label>
+                  <div class="input-icon-wrap">
+                    <i class="bi bi-calendar-event"></i>
+                    <input id="uploadedAt" type="date" class="form-control" th:field="*{uploadedAt}">
+                  </div>
+                </div>
+                <div class="col-md-6">
+                  <label for="file" class="form-label">Upload File</label>
+                  <input id="file" type="file" name="file" class="form-control form-control-lg" accept=".jpg,.jpeg,.png,image/jpeg,image/png">
+                  <p class="field-note mt-2 mb-0">Allowed file types: JPG, JPEG, PNG. Max size: 2 MB.</p>
+                </div>
+                <div class="col-12">
+                  <label for="url" class="form-label">External URL (optional)</label>
+                  <div class="input-icon-wrap">
+                    <i class="bi bi-link-45deg"></i>
+                    <input id="url" class="form-control" th:field="*{url}" placeholder="Paste video/photo URL if no file is uploaded">
+                  </div>
+                </div>
+              </div>
+              <div class="management-form-actions d-flex flex-wrap gap-2 mt-4">
+                <button class="btn btn-primary" type="submit"><i class="bi bi-cloud-upload me-1"></i>Upload & Save</button>
+                <a class="btn btn-outline-secondary" th:href="@{/admin/gallery}"><i class="bi bi-arrow-left me-1"></i>Back to Gallery</a>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer th:replace="~{fragments/footer :: siteFooter}"></footer>
+<th:block th:replace="~{fragments/footer :: siteScripts}"></th:block>
+</body>
+</html>

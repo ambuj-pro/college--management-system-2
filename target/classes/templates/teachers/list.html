@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{fragments/header :: siteHead('Teachers')}"></head>
+<body>
+<header th:replace="~{fragments/header :: siteNav('teachers')}"></header>
+
+<main>
+  <section class="page-banner py-5">
+    <div class="container text-center py-4">
+      <h1 class="fw-bold">Teachers</h1>
+      <p class="lead mb-0">Manage faculty names, departments, and contact records.</p>
+    </div>
+  </section>
+
+  <section class="admin-workspace container py-5">
+    <div class="record-hero record-hero-teacher mb-4">
+      <div>
+        <span class="badge badge-accent mb-3">Faculty Management</span>
+        <h2>Teacher Records</h2>
+        <p>Manage faculty profiles, departments, and subject-wise teacher information for LFCS.</p>
+      </div>
+      <a class="btn btn-light btn-lg" th:href="@{/teachers/add}">
+        <i class="bi bi-person-plus me-1"></i>Add New Teacher
+      </a>
+    </div>
+
+    <div class="row g-3 mb-4">
+      <div class="col-md-4">
+        <div class="mini-stat-card mini-stat-teacher">
+          <i class="bi bi-person-video3"></i>
+          <div>
+            <strong th:text="${#lists.size(teachers)}">0</strong>
+            <span>Total Teachers</span>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="mini-stat-card mini-stat-teacher">
+          <i class="bi bi-journal-bookmark"></i>
+          <div>
+            <strong>Subject</strong>
+            <span>Wise Records</span>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="mini-stat-card mini-stat-teacher">
+          <i class="bi bi-award"></i>
+          <div>
+            <strong>Faculty</strong>
+            <span>School Team</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="admin-toolbar d-flex flex-wrap justify-content-between align-items-center gap-3 mb-4">
+      <div>
+        <h2 class="section-title fw-bold mb-1">Teacher Records</h2>
+        <p class="text-muted mb-0">Add, edit, and maintain school faculty records.</p>
+      </div>
+      <div class="d-flex flex-wrap align-items-center gap-2">
+        <span class="teacher-count-pill" th:text="${#lists.size(teachers)} + ' Records'">0 Records</span>
+        <a class="btn btn-primary" th:href="@{/teachers/add}">
+          <i class="bi bi-person-plus me-1"></i>Add Teacher
+        </a>
+      </div>
+    </div>
+
+    <div class="alert alert-success" th:if="${param.saved}">Teacher record saved successfully.</div>
+    <div class="alert alert-success" th:if="${param.deleted}">Teacher record deleted successfully.</div>
+    <div class="alert alert-warning" th:if="${param.missing}">Teacher record was not found.</div>
+
+    <div class="card teacher-panel">
+      <div class="card-body p-0">
+        <div class="table-responsive" th:if="${!#lists.isEmpty(teachers)}">
+          <table class="table teacher-table align-middle mb-0">
+            <thead>
+            <tr>
+              <th>ID</th>
+              <th>Teacher Name</th>
+              <th>Email</th>
+              <th>Department</th>
+              <th class="text-end">Actions</th>
+            </tr>
+            </thead>
+            <tbody>
+            <tr th:each="t : ${teachers}">
+              <td th:text="${t.id}">1</td>
+              <td>
+                <div class="teacher-name-cell">
+                  <span class="teacher-avatar"><i class="bi bi-person-video3"></i></span>
+                  <div>
+                    <strong th:text="${t.name}">Teacher Name</strong>
+                    <span>Faculty profile</span>
+                  </div>
+                </div>
+              </td>
+              <td><span class="table-soft-text" th:text="${t.email}">teacher@example.com</span></td>
+              <td><span class="department-pill" th:text="${t.department}">Science</span></td>
+              <td class="text-end">
+                <a class="btn btn-sm btn-light-action" th:href="@{/teachers/edit/{id}(id=${t.id})}">
+                  <i class="bi bi-pencil-square me-1"></i>Edit
+                </a>
+                <form class="d-inline" th:action="@{/teachers/delete/{id}(id=${t.id})}" method="post" onsubmit="return confirm('Delete this teacher record?')">
+                  <input type="hidden" th:name="${_csrf.parameterName}" th:value="${_csrf.token}">
+                  <button class="btn btn-sm btn-danger-soft" type="submit">
+                    <i class="bi bi-trash me-1"></i>Delete
+                  </button>
+                </form>
+              </td>
+            </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="empty-state text-center p-5" th:if="${#lists.isEmpty(teachers)}">
+          <i class="bi bi-person-video3 empty-state-icon"></i>
+          <h3 class="h5 mt-3">No teachers added yet</h3>
+          <p class="text-muted">Start by adding the first teacher record.</p>
+          <a class="btn btn-primary" th:href="@{/teachers/add}">Add Teacher</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer th:replace="~{fragments/footer :: siteFooter}"></footer>
+<th:block th:replace="~{fragments/footer :: siteScripts}"></th:block>
+</body>
+</html>

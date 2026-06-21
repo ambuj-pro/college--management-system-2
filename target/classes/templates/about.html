@@ -1,0 +1,90 @@
+﻿<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{fragments/header :: siteHead('About')}"></head>
+<body>
+<header th:replace="~{fragments/header :: siteNav('about')}"></header>
+
+<main>
+  <section class="page-banner py-5">
+    <div class="container text-center py-4">
+      <h1 class="fw-bold">About Our School</h1>
+      <p class="lead mb-0">A place where children learn with care, discipline, and confidence.</p>
+    </div>
+  </section>
+
+  <section class="container py-5">
+    <div class="about-story-panel">
+    <div class="row align-items-center gy-4">
+      <div class="col-lg-6">
+        <span class="badge badge-accent mb-3">About LFCS</span>
+        <h2 class="fw-bold">Learning with discipline, care, and a green campus feel</h2>
+        <p>Little Flower Children School, Kriharapur-Ballia, focuses on steady academic progress with values, confidence, communication, and activity-based learning. The school gives children a clean and supportive place to read, play, ask questions, and grow with guidance from teachers.</p>
+        <ul class="list-unstyled">
+          <li class="mb-2"><i class="bi bi-check-circle-fill me-2"></i>Quality classroom teaching with regular revision</li>
+          <li class="mb-2"><i class="bi bi-check-circle-fill me-2"></i>Library, sports, cultural programs, and student activities</li>
+          <li class="mb-2"><i class="bi bi-check-circle-fill me-2"></i>Parent communication, discipline, safety, and values</li>
+        </ul>
+      </div>
+      <div class="col-lg-6">
+        <img class="about-feature-img" th:src="@{/images/site/school-modern-campus.png}" src="/images/site/school-modern-campus.png" alt="Green school campus">
+      </div>
+    </div>
+    </div>
+  </section>
+
+  <section class="container py-5">
+    <div class="text-center mb-4">
+      <h2 class="section-title fw-bold">Facilities</h2>
+      <p class="text-muted mb-0">Facilities that support learning, confidence, and all-round growth.</p>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="facility-card h-100">
+          <i class="bi bi-book-half"></i>
+          <h5>Library And Reading</h5>
+          <p class="text-muted mb-0">Reading habits, quiet study, story books, reference support, and guided practice.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="facility-card h-100">
+          <i class="bi bi-trophy-fill"></i>
+          <h5>Sports And Games</h5>
+          <p class="text-muted mb-0">Playground activities, hockey practice, games, fitness, teamwork, and discipline.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="facility-card h-100">
+          <i class="bi bi-flower1"></i>
+          <h5>Green Campus</h5>
+          <p class="text-muted mb-0">Open areas, greenery, clean surroundings, and a calm environment for children.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="facility-card h-100">
+          <i class="bi bi-easel2-fill"></i>
+          <h5>Smart Classrooms</h5>
+          <p class="text-muted mb-0">Focused lessons, writing practice, project activities, and regular feedback.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="facility-card h-100">
+          <i class="bi bi-people-fill"></i>
+          <h5>Experienced Faculty</h5>
+          <p class="text-muted mb-0">Teachers guide students with patience, discipline, care, and subject support.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="facility-card h-100">
+          <i class="bi bi-shield-check"></i>
+          <h5>Safe Environment</h5>
+          <p class="text-muted mb-0">School routines, clean campus, office support, and parent communication.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer th:replace="~{fragments/footer :: siteFooter}"></footer>
+<th:block th:replace="~{fragments/footer :: siteScripts}"></th:block>
+</body>
+</html> 

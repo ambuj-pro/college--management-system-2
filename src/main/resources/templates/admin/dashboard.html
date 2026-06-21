@@ -1,0 +1,103 @@
+﻿<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{fragments/header :: siteHead('Admin Dashboard')}"></head>
+<body>
+<header th:replace="~{fragments/header :: siteNav('admin')}"></header>
+
+<main>
+  <section class="page-banner py-5">
+    <div class="container text-center py-4">
+      <h1 class="fw-bold">Admin Dashboard</h1>
+      <p class="lead mb-0">Manage school data from one place.</p>
+    </div>
+  </section>
+
+  <section class="container py-5">
+    <div class="admin-profile-strip mb-4">
+      <img th:src="@{/images/site/admin-ambuj.jpeg}" src="/images/site/admin-ambuj.jpeg" alt="Admin Ambuj">
+      <div>
+        <span class="badge badge-accent mb-2">Administrator</span>
+        <h2>Welcome, Ambuj Yadav</h2>
+        <p>Use these shortcuts to update students, teachers, courses, gallery, notices, and results.</p>
+      </div>
+      <div class="d-flex flex-wrap gap-2">
+        <a class="btn btn-light" th:href="@{/admin/change-password}"><i class="bi bi-key me-1"></i>Change Password</a>
+        <form th:action="@{/logout}" method="post">
+          <input type="hidden" th:name="${_csrf.parameterName}" th:value="${_csrf.token}">
+          <button class="btn btn-outline-light" type="submit"><i class="bi bi-box-arrow-right me-1"></i>Logout</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="row g-4">
+      <div class="col-sm-6 col-lg-4 col-xl">
+        <a class="card h-100 hover-zoom text-reset" th:href="@{/students}">
+          <div class="card-body">
+            <i class="bi bi-people-fill fs-2 text-success"></i>
+            <h5 class="mt-3">Students</h5>
+            <p class="text-muted mb-0">Add and manage student records.</p>
+          </div>
+        </a>
+      </div>
+      <div class="col-sm-6 col-lg-4 col-xl">
+        <a class="card h-100 hover-zoom text-reset" th:href="@{/teachers}">
+          <div class="card-body">
+            <i class="bi bi-person-video3 fs-2 text-success"></i>
+            <h5 class="mt-3">Teachers</h5>
+            <p class="text-muted mb-0">Manage teacher records.</p>
+          </div>
+        </a>
+      </div>
+      <div class="col-sm-6 col-lg-4 col-xl">
+        <a class="card h-100 hover-zoom text-reset" th:href="@{/courses-admin}">
+          <div class="card-body">
+            <i class="bi bi-journal-bookmark fs-2 text-success"></i>
+            <h5 class="mt-3">Courses</h5>
+            <p class="text-muted mb-0">Manage course details.</p>
+          </div>
+        </a>
+      </div>
+      <div class="col-sm-6 col-lg-4 col-xl">
+        <a class="card h-100 hover-zoom text-reset" th:href="@{/admin/gallery}">
+          <div class="card-body">
+            <i class="bi bi-images fs-2 text-success"></i>
+            <h5 class="mt-3">Gallery</h5>
+            <p class="text-muted mb-0">Manage gallery items.</p>
+          </div>
+        </a>
+      </div>
+      <div class="col-sm-6 col-lg-4 col-xl">
+        <a class="card h-100 hover-zoom text-reset" th:href="@{/admin/results}">
+          <div class="card-body">
+            <i class="bi bi-award-fill fs-2 text-success"></i>
+            <h5 class="mt-3">Results</h5>
+            <p class="text-muted mb-0">Add and publish student results.</p>
+          </div>
+        </a>
+      </div>
+      <div class="col-sm-6 col-lg-4 col-xl">
+        <a class="card h-100 hover-zoom text-reset" th:href="@{/admin/notices}">
+          <div class="card-body">
+            <i class="bi bi-megaphone fs-2 text-success"></i>
+            <h5 class="mt-3">Notices</h5>
+            <p class="text-muted mb-0">Add and manage notice board updates.</p>
+          </div>
+        </a>
+      </div>
+      <div class="col-sm-6 col-lg-4 col-xl">
+        <a class="card h-100 hover-zoom text-reset" th:href="@{/admin/messages}">
+          <div class="card-body">
+            <i class="bi bi-chat-dots fs-2 text-success"></i>
+            <h5 class="mt-3">Complaints</h5>
+            <p class="text-muted mb-0">Review contact messages and complaints.</p>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer th:replace="~{fragments/footer :: siteFooter}"></footer>
+<th:block th:replace="~{fragments/footer :: siteScripts}"></th:block>
+</body>
+</html>

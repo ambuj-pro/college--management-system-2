@@ -1,0 +1,91 @@
+﻿<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{fragments/header :: siteHead('Teacher Form')}"></head>
+<body>
+<header th:replace="~{fragments/header :: siteNav('teachers')}"></header>
+
+<main>
+  <section class="page-banner py-5">
+    <div class="container text-center py-4">
+      <h1 class="fw-bold" th:text="${teacher.id} == null ? 'Add Teacher' : 'Edit Teacher'">Teacher Form</h1>
+      <p class="lead mb-0">Create and update faculty records for the school office.</p>
+    </div>
+  </section>
+
+  <section class="admin-workspace container py-5">
+    <div class="form-visual-header form-visual-teacher mb-4">
+      <div>
+        <span class="badge badge-accent mb-3">Teacher Form</span>
+        <h2>Fill Teacher Information</h2>
+        <p>Add name, email, and department so faculty records stay neat and searchable.</p>
+      </div>
+      <img th:src="@{/images/site/faculty-program.png}" src="/images/site/faculty-program.png" alt="Faculty program">
+    </div>
+
+    <div class="row g-4 justify-content-center align-items-stretch">
+      <div class="col-lg-4">
+        <div class="teacher-form-aside h-100">
+          <i class="bi bi-person-video3"></i>
+          <h2 class="h4 mt-3">Teacher Details</h2>
+          <p>Add faculty name, email, and department so teacher records stay organized.</p>
+          <ul class="list-unstyled mb-0">
+            <li><i class="bi bi-check-circle-fill me-2"></i>Keep email address correct</li>
+            <li><i class="bi bi-check-circle-fill me-2"></i>Use department or subject name</li>
+            <li><i class="bi bi-check-circle-fill me-2"></i>Save to update teacher list</li>
+          </ul>
+        </div>
+      </div>
+      <div class="col-lg-8">
+        <div class="card teacher-form-card h-100">
+          <div class="card-body p-4">
+            <form th:action="@{/teachers/save}" th:object="${teacher}" method="post">
+              <input type="hidden" th:name="${_csrf.parameterName}" th:value="${_csrf.token}">
+              <input type="hidden" th:field="*{id}">
+
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label for="name" class="form-label">Teacher Name</label>
+                  <div class="input-icon-wrap">
+                    <i class="bi bi-person"></i>
+                    <input id="name" class="form-control" th:classappend="${#fields.hasErrors('name')} ? ' is-invalid' : ''" th:field="*{name}" placeholder="Enter teacher name" required>
+                  </div>
+                  <div class="invalid-feedback d-block" th:if="${#fields.hasErrors('name')}" th:errors="*{name}"></div>
+                </div>
+                <div class="col-md-6">
+                  <label for="email" class="form-label">Email</label>
+                  <div class="input-icon-wrap">
+                    <i class="bi bi-envelope"></i>
+                    <input id="email" type="email" class="form-control" th:classappend="${#fields.hasErrors('email')} ? ' is-invalid' : ''" th:field="*{email}" placeholder="teacher@example.com" required>
+                  </div>
+                  <div class="invalid-feedback d-block" th:if="${#fields.hasErrors('email')}" th:errors="*{email}"></div>
+                </div>
+                <div class="col-md-6">
+                  <label for="department" class="form-label">Department / Subject</label>
+                  <div class="input-icon-wrap">
+                    <i class="bi bi-journal-bookmark"></i>
+                    <input id="department" class="form-control" th:classappend="${#fields.hasErrors('department')} ? ' is-invalid' : ''" th:field="*{department}" placeholder="Example: Science" required>
+                  </div>
+                  <div class="invalid-feedback d-block" th:if="${#fields.hasErrors('department')}" th:errors="*{department}"></div>
+                </div>
+              </div>
+
+              <div class="teacher-form-actions d-flex flex-wrap gap-2 mt-4">
+                <button class="btn btn-primary" type="submit">
+                  <i class="bi bi-check-circle me-1"></i>Save Teacher
+                </button>
+                <a class="btn btn-outline-secondary" th:href="@{/teachers}">
+                  <i class="bi bi-arrow-left me-1"></i>Back to List
+                </a>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer th:replace="~{fragments/footer :: siteFooter}"></footer>
+<th:block th:replace="~{fragments/footer :: siteScripts}"></th:block>
+</body>
+</html>

@@ -1,0 +1,107 @@
+﻿<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{fragments/header :: siteHead('Course Form')}"></head>
+<body>
+<header th:replace="~{fragments/header :: siteNav('courses')}"></header>
+
+<main>
+  <section class="page-banner py-5">
+    <div class="container text-center py-4">
+      <h1 class="fw-bold" th:text="${course.id} == null ? 'Add Course' : 'Edit Course'">Course Form</h1>
+      <p class="lead mb-0">Create course details for classes, programs, and academic records.</p>
+    </div>
+  </section>
+
+  <section class="admin-workspace form-stage course-stage container py-5">
+    <div class="form-visual-header form-visual-course mb-4">
+      <div class="form-hero-copy">
+        <span class="badge badge-accent mb-3">Course Form</span>
+        <h2>Build Course Information</h2>
+        <p>Use a clear name, helpful description, and duration so parents understand the course quickly.</p>
+        <div class="form-step-strip mt-4">
+          <div class="form-step"><i class="bi bi-pencil-square"></i><span>Name</span></div>
+          <div class="form-step"><i class="bi bi-card-text"></i><span>Description</span></div>
+          <div class="form-step"><i class="bi bi-clock-history"></i><span>Duration</span></div>
+        </div>
+      </div>
+      <div class="form-hero-art">
+        <img th:src="@{/images/site/campus-collage.png}" src="/images/site/campus-collage.png" alt="Course planning">
+        <div class="floating-note">
+          <strong>CBSE</strong>
+          <span>Academic Records</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="row g-4 justify-content-center align-items-stretch">
+      <div class="col-lg-4">
+        <div class="course-form-aside h-100">
+          <i class="bi bi-journal-bookmark-fill"></i>
+          <h2 class="h4 mt-3">Course Details</h2>
+          <p>Course records appear on academic pages and help visitors understand school offerings.</p>
+          <ul class="list-unstyled mb-0">
+            <li><i class="bi bi-check-circle-fill me-2"></i>Use a short course name</li>
+            <li><i class="bi bi-check-circle-fill me-2"></i>Add useful description</li>
+            <li><i class="bi bi-check-circle-fill me-2"></i>Enter duration in months</li>
+          </ul>
+          <div class="aside-metric mt-4">
+            <strong>Clean</strong>
+            <span>Course records for public display</span>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-8">
+        <div class="card management-form-card h-100">
+          <div class="card-body p-4">
+            <div class="form-card-heading mb-4">
+              <i class="bi bi-mortarboard-fill"></i>
+              <div>
+                <h3 th:text="${course.id} == null ? 'Add Course Detail' : 'Update Course Detail'">Add Course Detail</h3>
+                <p>Keep course text short, readable, and useful for parents.</p>
+              </div>
+            </div>
+            <form th:action="@{/courses-admin/save}" th:object="${course}" method="post">
+              <input type="hidden" th:name="${_csrf.parameterName}" th:value="${_csrf.token}">
+              <input type="hidden" th:field="*{id}">
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label for="name" class="form-label">Course Name</label>
+                  <div class="input-icon-wrap">
+                    <i class="bi bi-book"></i>
+                    <input id="name" class="form-control" th:classappend="${#fields.hasErrors('name')} ? ' is-invalid' : ''" th:field="*{name}" placeholder="Example: Class 6" required>
+                  </div>
+                  <div class="invalid-feedback d-block" th:if="${#fields.hasErrors('name')}" th:errors="*{name}"></div>
+                </div>
+                <div class="col-md-6">
+                  <label for="durationMonths" class="form-label">Duration (months)</label>
+                  <div class="input-icon-wrap">
+                    <i class="bi bi-clock"></i>
+                    <input id="durationMonths" type="number" min="1" class="form-control" th:classappend="${#fields.hasErrors('durationMonths')} ? ' is-invalid' : ''" th:field="*{durationMonths}" placeholder="12" required>
+                  </div>
+                  <div class="invalid-feedback d-block" th:if="${#fields.hasErrors('durationMonths')}" th:errors="*{durationMonths}"></div>
+                </div>
+                <div class="col-12">
+                  <label for="description" class="form-label">Description</label>
+                  <div class="input-icon-wrap textarea-icon-wrap">
+                    <i class="bi bi-card-text"></i>
+                    <textarea id="description" class="form-control" th:field="*{description}" rows="5" placeholder="Write course details, subjects, or class information"></textarea>
+                  </div>
+                </div>
+              </div>
+              <p class="field-note mt-3 mb-0"><i class="bi bi-lightbulb me-1"></i>Example: Class 6, complete academic year, English medium curriculum.</p>
+              <div class="management-form-actions d-flex flex-wrap gap-2 mt-4">
+                <button class="btn btn-primary" type="submit"><i class="bi bi-check-circle me-1"></i>Save Course</button>
+                <a class="btn btn-outline-secondary" th:href="@{/courses-admin}"><i class="bi bi-arrow-left me-1"></i>Back to List</a>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer th:replace="~{fragments/footer :: siteFooter}"></footer>
+<th:block th:replace="~{fragments/footer :: siteScripts}"></th:block>
+</body>
+</html>

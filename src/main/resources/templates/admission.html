@@ -1,0 +1,41 @@
+﻿<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{fragments/header :: siteHead('Admissions')}"></head>
+<body>
+<header th:replace="~{fragments/header :: siteNav('admissions')}"></header>
+
+<main>
+  <section class="page-banner py-5">
+    <div class="container text-center py-4">
+      <h1 class="fw-bold">Admissions</h1>
+      <p class="lead mb-0">Start your child's admission process with a simple application.</p>
+    </div>
+  </section>
+
+  <section class="container py-5">
+    <div class="row g-4 align-items-start">
+      <div class="col-lg-6">
+        <div class="card">
+          <div class="card-body p-4">
+            <h3 class="h4">Admission Highlights</h3>
+            <ul class="list-group list-group-flush">
+              <li class="list-group-item px-0">Clear admission process for parents</li>
+              <li class="list-group-item px-0">Guidance from the school office</li>
+              <li class="list-group-item px-0">Balanced focus on academics and activities</li>
+              <li class="list-group-item px-0">Regular communication with parents</li>
+            </ul>
+            <a class="btn btn-primary mt-4" th:href="@{/admissions/apply}">Open Admission Form</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-6">
+        <img class="img-fluid rounded shadow-sm admission-info-img" th:src="@{/images/site/school-garden-play-area.png}" src="/images/site/school-garden-play-area.png" alt="School garden play area">
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer th:replace="~{fragments/footer :: siteFooter}"></footer>
+<th:block th:replace="~{fragments/footer :: siteScripts}"></th:block>
+</body>
+</html>

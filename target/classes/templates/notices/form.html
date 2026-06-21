@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{fragments/header :: siteHead('Notice Form')}"></head>
+<body>
+<header th:replace="~{fragments/header :: siteNav('notices')}"></header>
+
+<main>
+  <section class="page-banner py-5">
+    <div class="container text-center py-4">
+      <h1 class="fw-bold" th:text="${notice.id} == null ? 'Add Notice' : 'Edit Notice'">Notice Form</h1>
+      <p class="lead mb-0">Save school notice details for the public notice board.</p>
+    </div>
+  </section>
+
+  <section class="admin-workspace form-stage container py-5">
+    <div class="row g-4 justify-content-center align-items-stretch">
+      <div class="col-lg-4">
+        <div class="course-form-aside h-100">
+          <i class="bi bi-megaphone-fill"></i>
+          <h2 class="h4 mt-3">Notice Help</h2>
+          <p>Use short, clear wording for parents and students.</p>
+          <ul class="list-unstyled mb-0">
+            <li><i class="bi bi-check-circle-fill me-2"></i>Add clear title</li>
+            <li><i class="bi bi-check-circle-fill me-2"></i>Select notice date</li>
+            <li><i class="bi bi-check-circle-fill me-2"></i>Keep content easy to read</li>
+          </ul>
+        </div>
+      </div>
+      <div class="col-lg-8">
+        <div class="card management-form-card h-100">
+          <div class="card-body p-4">
+            <div class="form-card-heading mb-4">
+              <i class="bi bi-megaphone"></i>
+              <div>
+                <h3 th:text="${notice.id} == null ? 'Add Notice' : 'Update Notice'">Add Notice</h3>
+                <p>Saved notices appear on the public notice board.</p>
+              </div>
+            </div>
+
+            <form th:action="@{/admin/notices/save}" th:object="${notice}" method="post">
+              <input type="hidden" th:name="${_csrf.parameterName}" th:value="${_csrf.token}">
+              <input type="hidden" th:field="*{id}">
+              <div class="row g-3">
+                <div class="col-md-8">
+                  <label for="title" class="form-label">Title</label>
+                  <div class="input-icon-wrap">
+                    <i class="bi bi-type"></i>
+                    <input id="title" class="form-control" th:classappend="${#fields.hasErrors('title')} ? ' is-invalid' : ''" th:field="*{title}" placeholder="Example: Holiday Notice" required>
+                  </div>
+                  <div class="invalid-feedback d-block" th:if="${#fields.hasErrors('title')}" th:errors="*{title}"></div>
+                </div>
+                <div class="col-md-4">
+                  <label for="date" class="form-label">Date</label>
+                  <div class="input-icon-wrap">
+                    <i class="bi bi-calendar-event"></i>
+                    <input id="date" type="date" class="form-control" th:field="*{date}">
+                  </div>
+                </div>
+                <div class="col-12">
+                  <label for="content" class="form-label">Content</label>
+                  <div class="input-icon-wrap textarea-icon-wrap">
+                    <i class="bi bi-card-text"></i>
+                    <textarea id="content" class="form-control" th:classappend="${#fields.hasErrors('content')} ? ' is-invalid' : ''" th:field="*{content}" rows="5" placeholder="Write notice details" required></textarea>
+                  </div>
+                  <div class="invalid-feedback d-block" th:if="${#fields.hasErrors('content')}" th:errors="*{content}"></div>
+                </div>
+              </div>
+              <div class="management-form-actions d-flex flex-wrap gap-2 mt-4">
+                <button class="btn btn-primary" type="submit"><i class="bi bi-check-circle me-1"></i>Save Notice</button>
+                <a class="btn btn-outline-secondary" th:href="@{/admin/notices}"><i class="bi bi-arrow-left me-1"></i>Back to List</a>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer th:replace="~{fragments/footer :: siteFooter}"></footer>
+<th:block th:replace="~{fragments/footer :: siteScripts}"></th:block>
+</body>
+</html>

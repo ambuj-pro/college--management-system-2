@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{fragments/header :: siteHead('Result Form')}"></head>
+<body>
+<header th:replace="~{fragments/header :: siteNav('results')}"></header>
+
+<main>
+  <section class="page-banner py-5">
+    <div class="container text-center py-4">
+      <h1 class="fw-bold" th:text="${result.id} == null ? 'Add Result' : 'Edit Result'">Result Form</h1>
+      <p class="lead mb-0">Save student result details to the database.</p>
+    </div>
+  </section>
+
+  <section class="admin-workspace form-stage container py-5">
+    <div class="form-visual-header form-visual-course mb-4">
+      <div>
+        <span class="badge badge-accent mb-3">Result Form</span>
+        <h2>Publish Student Result</h2>
+        <p>Enter the student ID, class/course, and grade. The result will appear on the public result page.</p>
+      </div>
+      <div class="result-hero-card">
+        <i class="bi bi-award-fill"></i>
+        <strong>LFCS</strong>
+        <span>Result Desk</span>
+      </div>
+    </div>
+
+    <div class="row g-4 justify-content-center align-items-stretch">
+      <div class="col-lg-4">
+        <div class="course-form-aside h-100">
+          <i class="bi bi-file-earmark-check-fill"></i>
+          <h2 class="h4 mt-3">Result Details</h2>
+          <p>Student ID should match the ID shown in the student records list.</p>
+          <ul class="list-unstyled mb-0">
+            <li><i class="bi bi-check-circle-fill me-2"></i>Add student first if needed</li>
+            <li><i class="bi bi-check-circle-fill me-2"></i>Use the same class text</li>
+            <li><i class="bi bi-check-circle-fill me-2"></i>Save to publish instantly</li>
+          </ul>
+          <div class="aside-metric mt-4">
+            <strong th:text="${#lists.size(students)}">0</strong>
+            <span>students available</span>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-8">
+        <div class="card management-form-card h-100">
+          <div class="card-body p-4">
+            <div class="form-card-heading mb-4">
+              <i class="bi bi-award-fill"></i>
+              <div>
+                <h3 th:text="${result.id} == null ? 'Add Result Record' : 'Update Result Record'">Add Result Record</h3>
+                <p>Saved records are searched by student ID and class/course.</p>
+              </div>
+            </div>
+
+            <form th:action="@{/admin/results/save}" th:object="${result}" method="post">
+              <input type="hidden" th:name="${_csrf.parameterName}" th:value="${_csrf.token}">
+              <input type="hidden" th:field="*{id}">
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label for="studentId" class="form-label">Student ID</label>
+                  <div class="input-icon-wrap">
+                    <i class="bi bi-person-vcard"></i>
+                    <input id="studentId" type="number" min="1" class="form-control" th:field="*{studentId}" list="studentIds" placeholder="Example: 101" required>
+                  </div>
+                  <datalist id="studentIds">
+                    <option th:each="s : ${students}" th:value="${s.id}" th:label="${s.firstName + ' ' + s.lastName}"></option>
+                  </datalist>
+                </div>
+                <div class="col-md-6">
+                  <label for="course" class="form-label">Class / Course</label>
+                  <div class="input-icon-wrap">
+                    <i class="bi bi-journal-bookmark"></i>
+                    <select id="course" class="form-select" th:field="*{course}" required>
+                      <option value="">Select class</option>
+                      <option value="Nursery">Nursery</option>
+                      <option value="LKG">LKG</option>
+                      <option value="UKG">UKG</option>
+                      <option value="Class 1">Class 1</option>
+                      <option value="Class 2">Class 2</option>
+                      <option value="Class 3">Class 3</option>
+                      <option value="Class 4">Class 4</option>
+                      <option value="Class 5">Class 5</option>
+                      <option value="Class 6">Class 6</option>
+                      <option value="Class 7">Class 7</option>
+                      <option value="Class 8">Class 8</option>
+                      <option value="Class 9">Class 9</option>
+                      <option value="Class 10">Class 10</option>
+                      <option value="Class 11">Class 11</option>
+                      <option value="Class 12">Class 12</option>
+                    </select>
+                  </div>
+                </div>
+                <div class="col-md-6">
+                  <label for="grade" class="form-label">Grade / Result</label>
+                  <div class="input-icon-wrap">
+                    <i class="bi bi-stars"></i>
+                    <input id="grade" class="form-control" th:field="*{grade}" placeholder="Example: A+ or Pass" required>
+                  </div>
+                </div>
+              </div>
+
+              <p class="field-note mt-3 mb-0"><i class="bi bi-lightbulb me-1"></i>Example: Student ID 101, Class 10, Grade A+.</p>
+              <div class="management-form-actions d-flex flex-wrap gap-2 mt-4">
+                <button class="btn btn-primary" type="submit"><i class="bi bi-check-circle me-1"></i>Save Result</button>
+                <a class="btn btn-outline-secondary" th:href="@{/admin/results}"><i class="bi bi-arrow-left me-1"></i>Back to List</a>
+                <a class="btn btn-outline-secondary" th:href="@{/students/add}"><i class="bi bi-person-plus me-1"></i>Add Student</a>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer th:replace="~{fragments/footer :: siteFooter}"></footer>
+<th:block th:replace="~{fragments/footer :: siteScripts}"></th:block>
+</body>
+</html>

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{fragments/header :: siteHead('Notices')}"></head>
+<body>
+<header th:replace="~{fragments/header :: siteNav('notices')}"></header>
+
+<main>
+  <section class="page-banner py-5">
+    <div class="container text-center py-4">
+      <h1 class="fw-bold">Notice Board</h1>
+      <p class="lead mb-0">Important announcements for students and parents.</p>
+    </div>
+  </section>
+
+  <section class="container py-5">
+    <div class="holiday-notice mb-4">
+      <div class="holiday-icon"><i class="bi bi-calendar-heart"></i></div>
+      <div>
+        <span class="badge badge-accent mb-2">Holiday Notice</span>
+        <h2>One Month School Holiday</h2>
+        <p class="mb-1">School holiday will run from <strong>June 21, 2026</strong> to <strong>July 20, 2026</strong>.</p>
+        <p class="mb-0">Classes will reopen on <strong>July 21, 2026</strong>. The school office may be contacted for admission and urgent parent queries during office hours.</p>
+      </div>
+    </div>
+
+    <div class="card notice-panel">
+      <div class="card-body p-4">
+        <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-3">
+          <div>
+            <h2 class="h4 mb-1">Latest Notices</h2>
+            <p class="text-muted mb-0">Important updates for students and parents.</p>
+          </div>
+          <span class="notice-count-pill" th:text="${#lists.size(notices)} + ' Updates'">0 Updates</span>
+        </div>
+        <div class="list-group list-group-flush" th:if="${!#lists.isEmpty(notices)}">
+          <div class="list-group-item px-0" th:each="notice : ${notices}">
+            <div class="d-flex flex-wrap justify-content-between gap-2">
+              <h5 class="mb-1" th:text="${notice.title}">Notice title</h5>
+              <small class="text-muted" th:text="${notice.date}">2026-06-19</small>
+            </div>
+            <p class="mb-0 text-muted" th:text="${notice.content}">Notice content</p>
+          </div>
+        </div>
+        <div class="empty-state text-center p-4" th:if="${#lists.isEmpty(notices)}">
+          <i class="bi bi-megaphone empty-state-icon"></i>
+          <h3 class="h5 mt-3">No extra notices added yet</h3>
+          <p class="text-muted mb-0">Holiday notice is shown above. New updates added by the office will appear here.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer th:replace="~{fragments/footer :: siteFooter}"></footer>
+<th:block th:replace="~{fragments/footer :: siteScripts}"></th:block>
+</body>
+</html>

@@ -1,0 +1,70 @@
+﻿<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{fragments/header :: siteHead('Achievements')}"></head>
+<body>
+<header th:replace="~{fragments/header :: siteNav('placements')}"></header>
+
+<main>
+  <section class="page-banner py-5">
+    <div class="container text-center py-4">
+      <h1 class="fw-bold">Achievements</h1>
+      <p class="lead mb-0">Celebrating student success in academics and activities.</p>
+    </div>
+  </section>
+
+  <section class="container py-5">
+    <div class="achievement-hero row align-items-center gy-4">
+      <div class="col-lg-6">
+        <span class="badge badge-accent mb-3">Student Growth</span>
+        <h2 class="fw-bold">Achievements, guidance, and confidence building</h2>
+        <p>Our school encourages students to participate in competitions, cultural programs, sports, reading activities, classroom projects, and future guidance sessions.</p>
+        <ul class="list-unstyled">
+          <li class="mb-2"><i class="bi bi-check-circle-fill me-2"></i>Academic excellence awards and regular feedback</li>
+          <li class="mb-2"><i class="bi bi-check-circle-fill me-2"></i>Sports, hockey, cultural, and field participation</li>
+          <li class="mb-2"><i class="bi bi-check-circle-fill me-2"></i>Confidence building, communication, and career awareness</li>
+        </ul>
+      </div>
+      <div class="col-lg-6">
+        <img class="achievement-img" th:src="@{/images/site/school-playground-football.png}" src="/images/site/school-playground-football.png" alt="Students playing sports">
+      </div>
+    </div>
+  </section>
+
+  <section class="container pb-5">
+    <div class="row row-cols-1 row-cols-md-2 row-cols-xl-4 g-4">
+      <div class="col">
+        <div class="achievement-card h-100">
+          <i class="bi bi-award-fill"></i>
+          <h5>Academic Awards</h5>
+          <p class="text-muted mb-0">Recognition for regular study, improvement, discipline, and exam performance.</p>
+        </div>
+      </div>
+      <div class="col">
+        <div class="achievement-card h-100">
+          <i class="bi bi-trophy-fill"></i>
+          <h5>Sports Practice</h5>
+          <p class="text-muted mb-0">Outdoor games and hockey practice help students learn teamwork and focus.</p>
+        </div>
+      </div>
+      <div class="col">
+        <div class="achievement-card h-100">
+          <i class="bi bi-mic-fill"></i>
+          <h5>Stage Confidence</h5>
+          <p class="text-muted mb-0">Cultural activities, speaking tasks, and events improve confidence.</p>
+        </div>
+      </div>
+      <div class="col">
+        <div class="achievement-card h-100">
+          <i class="bi bi-compass-fill"></i>
+          <h5>Future Guidance</h5>
+          <p class="text-muted mb-0">Teachers guide students on habits, subject choices, and personal growth.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer th:replace="~{fragments/footer :: siteFooter}"></footer>
+<th:block th:replace="~{fragments/footer :: siteScripts}"></th:block>
+</body>
+</html>

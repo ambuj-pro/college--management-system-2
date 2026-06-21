@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{fragments/header :: siteHead('Server Error')}"></head>
+<body>
+<header th:replace="~{fragments/header :: siteNav('home')}"></header>
+
+<main>
+  <section class="page-banner py-5">
+    <div class="container text-center py-4">
+      <h1 class="fw-bold">500 Server Error</h1>
+      <p class="lead mb-0">Something went wrong while processing the request.</p>
+    </div>
+  </section>
+
+  <section class="container py-5 text-center">
+    <a class="btn btn-primary" th:href="@{/}"><i class="bi bi-house me-1"></i>Back to Home</a>
+    <a class="btn btn-outline-secondary ms-2" th:href="@{/contact}"><i class="bi bi-envelope me-1"></i>Contact Office</a>
+  </section>
+</main>
+
+<footer th:replace="~{fragments/footer :: siteFooter}"></footer>
+<th:block th:replace="~{fragments/footer :: siteScripts}"></th:block>
+</body>
+</html>

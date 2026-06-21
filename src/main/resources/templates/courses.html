@@ -1,0 +1,66 @@
+﻿<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{fragments/header :: siteHead('Courses')}"></head>
+<body>
+<header th:replace="~{fragments/header :: siteNav('courses')}"></header>
+
+<main>
+  <section class="page-banner py-5">
+    <div class="container text-center py-4">
+      <h1 class="fw-bold">Courses</h1>
+      <p class="lead mb-0">Academic programs for every stage of school learning.</p>
+    </div>
+  </section>
+
+  <section class="container py-5">
+    <div class="row g-4" th:if="${!#lists.isEmpty(courses)}">
+      <div class="col-md-4" th:each="course : ${courses}">
+        <div class="card h-100 hover-zoom">
+          <div class="card-body">
+            <h5 class="card-title" th:text="${course.name}">Course Name</h5>
+            <p class="card-text text-muted" th:text="${course.description}">Course description</p>
+            <span class="badge badge-accent" th:text="${course.durationMonths} + ' months'">12 months</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="row g-4" th:if="${#lists.isEmpty(courses)}">
+      <div class="col-md-4">
+        <div class="card h-100 hover-zoom">
+          <img class="card-img-top" th:src="@{/images/site/school-library.png}" src="/images/site/school-library.png" alt="Primary classes">
+          <div class="card-body">
+            <h5>Primary Classes</h5>
+            <p class="text-muted">Reading, writing, mathematics, environmental studies, and activity-based learning.</p>
+            <span class="badge badge-accent">Class 1-5</span>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card h-100 hover-zoom">
+          <img class="card-img-top" th:src="@{/images/site/school-modern-campus.png}" src="/images/site/school-modern-campus.png" alt="Middle school">
+          <div class="card-body">
+            <h5>Middle School</h5>
+            <p class="text-muted">Science, social studies, mathematics, languages, projects, and communication skills.</p>
+            <span class="badge badge-accent">Class 6-8</span>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card h-100 hover-zoom">
+          <img class="card-img-top" th:src="@{/images/site/school-hockey-field.png}" src="/images/site/school-hockey-field.png" alt="High school">
+          <div class="card-body">
+            <h5>High School</h5>
+            <p class="text-muted">Structured preparation for board exams with regular practice and feedback.</p>
+            <span class="badge badge-accent">Class 9-10</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer th:replace="~{fragments/footer :: siteFooter}"></footer>
+<th:block th:replace="~{fragments/footer :: siteScripts}"></th:block>
+</body>
+</html>

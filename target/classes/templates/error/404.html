@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{fragments/header :: siteHead('Page Not Found')}"></head>
+<body>
+<header th:replace="~{fragments/header :: siteNav('home')}"></header>
+
+<main>
+  <section class="page-banner py-5">
+    <div class="container text-center py-4">
+      <h1 class="fw-bold">404 Page Not Found</h1>
+      <p class="lead mb-0">The page you are looking for is not available.</p>
+    </div>
+  </section>
+
+  <section class="container py-5 text-center">
+    <a class="btn btn-primary" th:href="@{/}"><i class="bi bi-house me-1"></i>Back to Home</a>
+  </section>
+</main>
+
+<footer th:replace="~{fragments/footer :: siteFooter}"></footer>
+<th:block th:replace="~{fragments/footer :: siteScripts}"></th:block>
+</body>
+</html>

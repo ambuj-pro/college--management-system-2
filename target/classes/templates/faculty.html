@@ -1,0 +1,147 @@
+﻿<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{fragments/header :: siteHead('Faculty')}"></head>
+<body>
+<header th:replace="~{fragments/header :: siteNav('faculty')}"></header>
+
+<main>
+  <section class="page-banner py-5">
+    <div class="container text-center py-4">
+      <h1 class="fw-bold">Faculty</h1>
+      <p class="lead mb-0">Dedicated teachers guiding students with discipline, care, and values.</p>
+    </div>
+  </section>
+
+  <section class="container py-5">
+    <div class="row align-items-center g-4">
+      <div class="col-lg-7">
+        <img class="faculty-hero-img" th:src="@{/images/site/staff-republic-day.png}" src="/images/site/staff-republic-day.png" alt="Little Flower Children School faculty">
+      </div>
+      <div class="col-lg-5">
+        <div class="info-card p-4 h-100">
+          <span class="badge badge-accent mb-3">Our Teaching Team</span>
+          <h2 class="section-title fw-bold">Experienced And Caring Faculty</h2>
+          <p class="text-muted">Our teachers focus on classroom learning, discipline, regular practice, and individual guidance so every child can grow with confidence.</p>
+          <div class="row g-3 mt-2">
+            <div class="col-6">
+              <div class="faculty-stat">
+                <strong>40+</strong>
+                <span>Teachers</span>
+              </div>
+            </div>
+            <div class="col-6">
+              <div class="faculty-stat">
+                <strong>10+</strong>
+                <span>Subjects</span>
+              </div>
+            </div>
+            <div class="col-6">
+              <div class="faculty-stat">
+                <strong>Nursery-10+2</strong>
+                <span>Classes</span>
+              </div>
+            </div>
+            <div class="col-6">
+              <div class="faculty-stat">
+                <strong>CBSE</strong>
+                <span>Pattern</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="container py-5">
+    <div class="text-center mb-4">
+      <h2 class="section-title fw-bold">Academic Departments</h2>
+      <p class="text-muted mb-0">Subject-wise faculty support for complete academic development.</p>
+    </div>
+
+    <div class="row row-cols-1 row-cols-md-4 g-4">
+      <div class="col">
+        <div class="card h-100 text-center faculty-card">
+          <div class="card-body">
+            <i class="bi bi-book-half faculty-icon"></i>
+            <h5>Languages</h5>
+            <p class="text-muted mb-0">English, Hindi, Social science, writing, Mathematics, and communication skills.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card h-100 text-center faculty-card">
+          <div class="card-body">
+            <i class="bi bi-calculator faculty-icon"></i>
+            <h5>Mathematics</h5>
+            <p class="text-muted mb-0">Concept clarity, regular practice, problem solving, and exam preparation.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card h-100 text-center faculty-card">
+          <div class="card-body">
+            <i class="bi bi-lightbulb faculty-icon"></i>
+            <h5>Science</h5>
+            <p class="text-muted mb-0">Physics, chemistry, biology, practical thinking, and project learning.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card h-100 text-center faculty-card">
+          <div class="card-body">
+            <i class="bi bi-globe2 faculty-icon"></i>
+            <h5>Social Studies</h5>
+            <p class="text-muted mb-0">History, geography, civics, general awareness, and current affairs.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="container py-5">
+    <div class="row g-4 align-items-stretch">
+      <div class="col-lg-5">
+        <div class="card h-100 overflow-hidden">
+          <img class="faculty-program-img" th:src="@{/images/site/faculty-program.png}" src="/images/site/faculty-program.png" alt="Faculty program">
+          <div class="card-body">
+            <h3 class="h4">Faculty Development</h3>
+            <p class="text-muted mb-0">Programs, meetings, and training activities help teachers improve classroom delivery and student support.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-7">
+        <div class="card h-100">
+          <div class="card-body p-4">
+            <h3 class="h4 mb-3">Faculty Directory</h3>
+            <div class="table-responsive">
+              <table class="table table-hover align-middle mb-0">
+                <thead>
+                <tr>
+                  <th>Name</th>
+                  <th>Role</th>
+                  <th>Subject</th>
+                </tr>
+                </thead>
+                <tbody>
+                <tr><td>Principal / Head Office</td><td>Leadership</td><td>Administration</td></tr>
+                <tr><td>Primary Section Teachers</td><td>Class Teachers</td><td>Primary Subjects</td></tr>
+                <tr><td>Maths Faculty</td><td>Subject Teacher</td><td>Mathematics</td></tr>
+                <tr><td>Science Faculty</td><td>Subject Teacher</td><td>Science</td></tr>
+                <tr><td>Language Faculty</td><td>Subject Teacher</td><td>English / Hindi</td></tr>
+                <tr><td>Activity Teachers</td><td>Co-curricular</td><td>Sports / Art / Music</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="small text-muted mt-3 mb-0">Names can be updated later from the admin teacher records when final staff details are available.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer th:replace="~{fragments/footer :: siteFooter}"></footer>
+<th:block th:replace="~{fragments/footer :: siteScripts}"></th:block>
+</body>
+</html>

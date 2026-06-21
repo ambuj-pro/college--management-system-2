@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{fragments/header :: siteHead('Results')}"></head>
+<body>
+<header th:replace="~{fragments/header :: siteNav('results')}"></header>
+
+<main>
+  <section class="page-banner result-banner py-5">
+    <div class="container text-center py-4">
+      <span class="badge badge-accent mb-3">Academic Result Portal</span>
+      <h1 class="fw-bold">Student Results</h1>
+      <p class="lead mb-0">Search student result by student ID, date of birth, and class/course.</p>
+    </div>
+  </section>
+
+  <section class="container py-5">
+    <div class="result-hero mb-4">
+      <div>
+        <span class="badge badge-accent mb-3">Session 2026-2027</span>
+        <h2>Check Your Result</h2>
+        <p>Enter student ID, date of birth, and class/course to find the matching academic result record.</p>
+      </div>
+      <div class="result-hero-card">
+        <i class="bi bi-award-fill"></i>
+        <strong>LFCS</strong>
+        <span>Result Desk</span>
+      </div>
+    </div>
+
+    <div class="row g-4 mb-4">
+      <div class="col-lg-4">
+        <div class="result-search-panel h-100">
+          <i class="bi bi-search-heart-fill"></i>
+          <h2 class="h4 mt-3">Find Result</h2>
+          <p>Type student ID, date of birth, choose class/course, then press search.</p>
+          <form class="result-search-form mt-4" th:action="@{/results}" method="get">
+            <label class="form-label" for="studentIdSearch">Student ID</label>
+            <div class="input-icon-wrap mb-3">
+              <i class="bi bi-person-vcard"></i>
+              <input id="studentIdSearch" class="form-control" name="studentId" th:value="${studentId}" type="number" min="1" placeholder="Example: 101" required>
+            </div>
+            <label class="form-label" for="dobSearch">Date of Birth</label>
+            <div class="input-icon-wrap mb-3">
+              <i class="bi bi-calendar-event"></i>
+              <input id="dobSearch" class="form-control" name="dob" th:value="${dob}" type="date" required>
+            </div>
+            <label class="form-label" for="courseSearch">Class / Course</label>
+            <div class="input-icon-wrap mb-3">
+              <i class="bi bi-journal-bookmark"></i>
+              <select id="courseSearch" class="form-select" name="course" required>
+                <option value="">Select class</option>
+                <option value="Nursery" th:selected="${course == 'Nursery'}">Nursery</option>
+                <option value="LKG" th:selected="${course == 'LKG'}">LKG</option>
+                <option value="UKG" th:selected="${course == 'UKG'}">UKG</option>
+                <option value="Class 1" th:selected="${course == 'Class 1'}">Class 1</option>
+                <option value="Class 2" th:selected="${course == 'Class 2'}">Class 2</option>
+                <option value="Class 3" th:selected="${course == 'Class 3'}">Class 3</option>
+                <option value="Class 4" th:selected="${course == 'Class 4'}">Class 4</option>
+                <option value="Class 5" th:selected="${course == 'Class 5'}">Class 5</option>
+                <option value="Class 6" th:selected="${course == 'Class 6'}">Class 6</option>
+                <option value="Class 7" th:selected="${course == 'Class 7'}">Class 7</option>
+                <option value="Class 8" th:selected="${course == 'Class 8'}">Class 8</option>
+                <option value="Class 9" th:selected="${course == 'Class 9'}">Class 9</option>
+                <option value="Class 10" th:selected="${course == 'Class 10'}">Class 10</option>
+                <option value="Class 11" th:selected="${course == 'Class 11'}">Class 11</option>
+                <option value="Class 12" th:selected="${course == 'Class 12'}">Class 12</option>
+              </select>
+            </div>
+            <div class="d-flex flex-wrap gap-2">
+              <button class="btn btn-primary" type="submit"><i class="bi bi-search me-1"></i>Search</button>
+              <a class="btn btn-outline-light" th:href="@{/results}"><i class="bi bi-arrow-counterclockwise me-1"></i>Reset</a>
+            </div>
+          </form>
+        </div>
+      </div>
+
+      <div class="col-lg-8">
+        <div class="row g-3 mb-4">
+          <div class="col-md-4">
+            <div class="mini-stat-card result-stat-card">
+              <i class="bi bi-file-earmark-check"></i>
+              <div><strong th:text="${#lists.size(results)}">0</strong><span>Matching Results</span></div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="mini-stat-card result-stat-card">
+              <i class="bi bi-calendar-check"></i>
+              <div><strong>DOB</strong><span>Verified Match</span></div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="mini-stat-card result-stat-card">
+              <i class="bi bi-calendar2-week"></i>
+              <div><strong>2026</strong><span>Academic Session</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card result-panel">
+          <div class="card-body p-0">
+            <div class="result-panel-head">
+              <div>
+                <h2>Result List</h2>
+                <p th:if="${searchSubmitted}">Matching result records are shown below.</p>
+                <p th:unless="${searchSubmitted}">Enter student ID, date of birth, and class/course to search result records.</p>
+              </div>
+              <span class="result-live-pill"><i class="bi bi-shield-check me-1"></i>Private Search</span>
+            </div>
+
+            <div class="table-responsive" th:if="${searchSubmitted and !#lists.isEmpty(results)}">
+              <table class="table result-table align-middle mb-0">
+                <thead>
+                <tr>
+                  <th>Student ID</th>
+                  <th>Student Name</th>
+                  <th>Class / Course</th>
+                  <th>Grade</th>
+                  <th>Status</th>
+                </tr>
+                </thead>
+                <tbody id="resultTableBody">
+                <tr th:each="r : ${results}">
+                  <td>
+                    <div class="result-student-cell">
+                      <span class="result-avatar"><i class="bi bi-person-badge"></i></span>
+                      <strong th:text="${r.studentId}">101</strong>
+                    </div>
+                  </td>
+                  <td>
+                    <span class="table-soft-text"
+                          th:text="${r.student != null ? r.student.firstName + ' ' + r.student.lastName : 'Student #' + r.studentId}">Student Name</span>
+                  </td>
+                  <td th:text="${r.course}">Class 10</td>
+                  <td><span class="result-grade" th:text="${r.grade}">A+</span></td>
+                  <td><span class="result-status"><i class="bi bi-check-circle-fill me-1"></i>Published</span></td>
+                </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div class="empty-state text-center p-5" th:if="${searchSubmitted and #lists.isEmpty(results)}">
+              <i class="bi bi-search empty-state-icon"></i>
+              <h3 class="h5 mt-3">No matching result found</h3>
+              <p class="text-muted">Please check student ID, date of birth, or class/course and try again.</p>
+              <a class="btn btn-outline-primary" th:href="@{/contact}">Send Result Complaint</a>
+            </div>
+
+            <div class="empty-state text-center p-5" th:unless="${searchSubmitted}">
+              <i class="bi bi-file-earmark-plus empty-state-icon"></i>
+              <h3 class="h5 mt-3">Search required</h3>
+              <p class="text-muted mb-0">Result records are not shown publicly as a full list.</p>
+              <a class="btn btn-outline-primary mt-3" th:href="@{/contact}">Contact Office</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer th:replace="~{fragments/footer :: siteFooter}"></footer>
+<th:block th:replace="~{fragments/footer :: siteScripts}"></th:block>
+</body>
+</html>
